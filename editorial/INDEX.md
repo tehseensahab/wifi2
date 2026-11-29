@@ -129,3 +129,5 @@ One row per post. Update with every daily run.
 | guides/asus-rt-be86u-vs-rt-be88u | ASUS RT-BE86U vs RT-BE88U: Which Wi-Fi 7 Router? | 2026-11-27 | routers, wifi-6e-7 | asus rt-be86u vs rt-be88u |
 | guides/mid-split-vs-high-split | Mid-Split vs. High-Split: Cable Upload Upgrades Explained | 2026-11-28 | internet-plans-isps, how-to-fixes | mid-split vs high-split |
 | guides/asus-rt-be58u-vs-rt-be86u | ASUS RT-BE58U vs RT-BE86U: Which Wi-Fi 7 Router? | 2026-11-28 | routers, wifi-6e-7 | asus rt-be58u vs rt-be86u |
+| guides/nintendo-switch-slow-download | Nintendo Switch Slow Download Speed: Nintendo's Fixes | 2026-11-29 | gaming-streaming, how-to-fixes | nintendo switch slow download speed |
+| guides/netgear-rs100-vs-asus-rt-be58u | NETGEAR RS100 vs ASUS RT-BE58U: Budget Wi-Fi 7 Compared | 2026-11-29 | routers, wifi-6e-7 | rs100 vs rt-be58u |
