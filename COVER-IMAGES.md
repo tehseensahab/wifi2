@@ -138,6 +138,8 @@ How covers are used:
 | `content/guides/asus-rt-be86u-vs-rt-be88u/` | [Yellow fiber patch cables plugged into rack-mounted network equipment](https://unsplash.com/photos/fiber-optic-cables-in-network-switch-eVWWr6nmDf8) | Kirill Sh |
 | `content/guides/mid-split-vs-high-split/` | [Wooden utility pole with a transformer, street light and overhead lines against a blue sky](https://unsplash.com/photos/a-telephone-pole-with-a-sky-background-2OrOt0QyNDk) | Greg Rosenke |
 | `content/guides/asus-rt-be58u-vs-rt-be86u/` | [Rack-mounted MikroTik switch and routers with Ethernet patch cables (cropped to landscape)](https://unsplash.com/photos/Jth4utoCVNo) | Denny Bú |
+| `content/guides/nintendo-switch-slow-download/` | [Original Nintendo Switch with blue and red Joy-Con showing its HOME Menu under blue and red light](https://unsplash.com/photos/PU1uYnZrAL0) | Yasin Hasan |
+| `content/guides/netgear-rs100-vs-asus-rt-be58u/` | [Loose coil of white cable in black and white on a black background (no free unused router photo left)](https://unsplash.com/photos/white-coated-wire-Z0tB7Rr4xx4) | Dennis Brekke |
 
 ## Adding a cover for a new post
 
