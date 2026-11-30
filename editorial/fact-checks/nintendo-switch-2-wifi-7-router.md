@@ -1,0 +1,19 @@
+# Fact-check record: guides/nintendo-switch-2-wifi-7-router (2026-11-30)
+
+## Research log (claim | verbatim quote | source | date | geography | qualification)
+1. Wi-Fi 6, dock LAN, wired in TV mode | "Wireless LAN (Wi-Fi 6)" ; dock ports list includes "LAN port" ; "In TV mode, Nintendo Switch 2 can be connected using the wired LAN port on the dock." | https://www.nintendo.com/us/gaming-systems/switch-2/tech-specs/ | undated | US
+2. Bands, modes, security (Switch 2 and Switch family) | Switch 2: "2.4 GHz, and 5 GHz" ; "802.11 a/b/g/n/ac/ax" ; "WPA-PSK(AES), WPA2-PSK(AES), WPA3-SAE(AES)" ; Not supported "WEP". Switch/OLED/Lite: "2.4 GHz, and 5 GHz" ; "802.11b, 802.11g, 802.11n, 802.11ac" ; "WEP, WPA-PSK(AES), WPA2-PSK (AES)" | https://en-americas-support.nintendo.com/app/answers/detail/a_id/498/~/compatible-wireless-modes-and-wireless-security-types | undated | Americas
+3. Docked for wired; also set up wireless | "The Nintendo Switch 2 console must be docked to be able to connect online using the wired connection type." ; "We also recommend setting up a wireless internet connection." ; "Wireless Frequencies: 2.4 GHz, 5 Ghz" | https://en-americas-support.nintendo.com/app/answers/detail/a_id/68460 | undated | Americas
+4. AU FAQ | "Yes, Nintendo Switch 2 consoles support both 2.4GHz and 5GHz Wi-Fi." ; "The Nintendo Switch 2 dock comes with a LAN port built in." ; "Nintendo Switch 2 consoles are compatible with most wireless routers." | https://www.nintendo.com/au/support/articles/nintendo-switch-2-internet-connection-faq/ | undated | Australia | Qualified
+5. Wi-Fi 7 | "Like previous standards, Wi-Fi 7 is backward compatible, so a Wi-Fi 7 router will still work with a Wi-Fi 6 device" ; "you just won't reap the Wi-Fi 7 benefits." ; "both your router and the device it's connecting to will require Wi-Fi 7 hardware." ; "Wi-Fi 7 still uses the same three bands as Wi-Fi 6E: 2.4GHz, 5GHz and 6GHz." ; "Wi-Fi 7 doubles the channel size of the 6-GHz band, going from 160MHz to 320MHz." ; "MLO allows Wi-Fi 7 devices to simultaneously connect on two bands." | https://wi-fi.org/media-content/what-is-wi-fi-7-what-the-new-wireless-standard-means-for-you | undated (c. 2023-24) | global
+6. 3/1 Mbps reference | from live post guides/nintendo-switch-slow-download (fact-checked 2026-11-29) citing Nintendo a_id 68370 | not re-fetched
+7. Inference (labelled "our reading"): Switch 2 can't use 6 GHz / 320 MHz / MLO.
+Failed: wi-fi.org Wi-Fi_CERTIFIED_7_Highlights_202401.pdf redirects to a sign-in page (WPA3-mandatory claim dropped).
+8. (re-fetch) a_id 68370: "Compare your speeds against the following speeds:" "3 Mbps download" "1 Mbps upload"; path System Settings > Internet > "Test Connection". a_id 68460: "This enables you to connect online even when your Nintendo Switch 2 is not placed in the dock."
+
+## Independent fact-check (separate subagent, 2026-11-30)
+- VERIFIED: title, description, summary, takeaways 1-5 (3 as labelled inference), comparison table, dock/wired lines, WPA3 note (hedged inference), 3/1 Mbps reference (re-fetched directly), Test Connection path, dual-band Wi-Fi 7 covers both bands, all 11 internal links.
+- QUALIFIED -> fixed: summary no longer calls 6 GHz a Wi-Fi 7 feature; "usually not about Wi-Fi speed" -> marked our view (NAT/network setup); "Wi-Fi 6 router or mesh does the same job" marked our view; 3/1 Mbps row now cites the Nintendo page directly.
+- QUALIFIED, kept: "Wired: varies by model" for Switch family (points to slow-download guide); "Wi-Fi 7 is 802.11be" (standard designation; Xfinity overview also says "WiFi 7 (802.11be)").
+- Owner note: Nintendo's Switch 2 slow-speed page does not call 3/1 Mbps "recommended"; live guides/nintendo-switch-slow-download says "Nintendo calls these recommended speeds" (loosely worded for the Switch 2 page). Not edited (existing post).
+- Result: publish.

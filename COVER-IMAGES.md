@@ -140,6 +140,8 @@ How covers are used:
 | `content/guides/asus-rt-be58u-vs-rt-be86u/` | [Rack-mounted MikroTik switch and routers with Ethernet patch cables (cropped to landscape)](https://unsplash.com/photos/Jth4utoCVNo) | Denny Bú |
 | `content/guides/nintendo-switch-slow-download/` | [Original Nintendo Switch with blue and red Joy-Con showing its HOME Menu under blue and red light](https://unsplash.com/photos/PU1uYnZrAL0) | Yasin Hasan |
 | `content/guides/netgear-rs100-vs-asus-rt-be58u/` | [Loose coil of white cable in black and white on a black background (no free unused router photo left)](https://unsplash.com/photos/white-coated-wire-Z0tB7Rr4xx4) | Dennis Brekke |
+| `content/guides/xfinity-x-class/` | [Technician with a handheld test meter beside equipment racks with round cable connectors and fiber patch panels](https://unsplash.com/photos/A-b2nPSSK6E) | Valentin Lacoste |
+| `content/guides/nintendo-switch-2-wifi-7-router/` | [Hands holding a Nintendo Switch 2 in handheld mode showing its game library](https://unsplash.com/photos/someone-is-playing-games-on-a-nintendo-switch-aTNDTjMi6jA) | Daniel Romero |
 
 ## Adding a cover for a new post
 

@@ -131,3 +131,5 @@ One row per post. Update with every daily run.
 | guides/asus-rt-be58u-vs-rt-be86u | ASUS RT-BE58U vs RT-BE86U: Which Wi-Fi 7 Router? | 2026-11-28 | routers, wifi-6e-7 | asus rt-be58u vs rt-be86u |
 | guides/nintendo-switch-slow-download | Nintendo Switch Slow Download Speed: Nintendo's Fixes | 2026-11-29 | gaming-streaming, how-to-fixes | nintendo switch slow download speed |
 | guides/netgear-rs100-vs-asus-rt-be58u | NETGEAR RS100 vs ASUS RT-BE58U: Budget Wi-Fi 7 Compared | 2026-11-29 | routers, wifi-6e-7 | rs100 vs rt-be58u |
+| guides/xfinity-x-class | Xfinity X-Class Internet: What It Is and What Modem You Need | 2026-11-30 | internet-plans-isps, routers | xfinity x-class |
+| guides/nintendo-switch-2-wifi-7-router | Does Nintendo Switch 2 Need a Wi-Fi 7 Router? | 2026-11-30 | gaming-streaming, routers, wifi-6e-7 | nintendo switch 2 wifi 7 router |
