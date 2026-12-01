@@ -133,3 +133,5 @@ One row per post. Update with every daily run.
 | guides/netgear-rs100-vs-asus-rt-be58u | NETGEAR RS100 vs ASUS RT-BE58U: Budget Wi-Fi 7 Compared | 2026-11-29 | routers, wifi-6e-7 | rs100 vs rt-be58u |
 | guides/xfinity-x-class | Xfinity X-Class Internet: What It Is and What Modem You Need | 2026-11-30 | internet-plans-isps, routers | xfinity x-class |
 | guides/nintendo-switch-2-wifi-7-router | Does Nintendo Switch 2 Need a Wi-Fi 7 Router? | 2026-11-30 | gaming-streaming, routers, wifi-6e-7 | nintendo switch 2 wifi 7 router |
+| guides/switch-network-settings-not-supported | This Network's Settings Are Not Supported on Switch: Fix | 2026-12-01 | gaming-streaming, how-to-fixes | this network's settings are not supported switch |
+| guides/asus-aiprotection-vs-aiprotection-pro | ASUS AiProtection vs AiProtection Pro: What's Different? | 2026-12-01 | security-privacy, routers | asus aiprotection vs aiprotection pro |

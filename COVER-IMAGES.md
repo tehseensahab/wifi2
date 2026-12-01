@@ -142,6 +142,8 @@ How covers are used:
 | `content/guides/netgear-rs100-vs-asus-rt-be58u/` | [Loose coil of white cable in black and white on a black background (no free unused router photo left)](https://unsplash.com/photos/white-coated-wire-Z0tB7Rr4xx4) | Dennis Brekke |
 | `content/guides/xfinity-x-class/` | [Technician with a handheld test meter beside equipment racks with round cable connectors and fiber patch panels](https://unsplash.com/photos/A-b2nPSSK6E) | Valentin Lacoste |
 | `content/guides/nintendo-switch-2-wifi-7-router/` | [Hands holding a Nintendo Switch 2 in handheld mode showing its game library](https://unsplash.com/photos/someone-is-playing-games-on-a-nintendo-switch-aTNDTjMi6jA) | Daniel Romero |
+| `content/guides/switch-network-settings-not-supported/` | [Close-up of an original Nintendo Switch with a red Joy-Con on a wooden surface](https://unsplash.com/photos/selective-focus-photography-of-red-nintendo-switch-1VCvpEvcsxc) | Compagnons |
+| `content/guides/asus-aiprotection-vs-aiprotection-pro/` | [Child tapping a tablet showing app icons, over-the-shoulder view](https://unsplash.com/photos/girl-operating-tablet-computer-s4GL0XwPSIU) | Igor Starkov |
 
 ## Adding a cover for a new post
 
