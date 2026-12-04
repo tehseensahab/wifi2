@@ -2,13 +2,13 @@
 
 Month 1 baseline (3-30 Oct 2026): 16 clicks, 2,400 impressions, 0.67% CTR, avg position ~27. 96 queries at positions 1-10. Impressions doubled week over week by late Oct; 27-30 Oct fell to ~0-2/day (check indexing if not recovered). Next month's target: 40+ clicks, 5,000+ impressions.
 
-## This week's plan (weekly Search Console review, 2026-11-14)
+## This week's plan (weekly Search Console review, 2026-12-04)
 
-Follow `content-plan/2026-W47.md` in order: article 1 on Mon 16 Nov through article 7 on Sun 22 Nov. The planned article is slot 1 of that day's run and replaces the "Tomorrow's opportunities" pick for that slot. Each entry lists the target query, what the page must contain, the source to check first, and the pages to link to and from. If its "check first" source fails, use the backup list in the same file and say so in the report.
+Follow `content-plan/2026-W50.md`. The site publishes Mon, Wed and Fri: the planned article for that day replaces the "Tomorrow's opportunities" pick, and the refresh listed for that run (R1 to R3, then R4 and R5 if time) is the day's quick win. Each refresh also adds 1 or 2 links from the refreshed page to related pages Google hasn't found yet.
 
-- Slot 2, if used, is News with a primary source or one item from editorial/IDEAS.md. No new "best X" guides this week.
-- Do not write a second page for "band steering on or off", "eero mlo on or off", "docsis 3.0 max speed" or "should i buy my own router": those were added to existing pages on 2026-11-14.
-- Search impressions dropped to near zero on 27 Oct and pages published since then were still unknown to Google on 13 Nov. Technical checks were clean. Do not change robots.txt, canonicals or the sitemap in a daily run; the owner is checking Manual actions and Page indexing in Search Console.
+- Most pages published since 27 Oct are still unknown to Google (four checked on 4 Dec). Do not change robots.txt, canonicals or the sitemaps in a daily run; the owner is working through Page indexing and URL inspection.
+- No new standalone "best X" guides. Do not write a second page for anything a refresh in W50 covers (eero 8, MLO network, eero Pro 7 vs Max 7, large-home router question, UX7 vs UDR7).
+- Previous plan: content-plan/2026-W47.md (done).
 
 ## Changes on 2026-11-20 (GSC 21 Oct to 17 Nov review)
 
