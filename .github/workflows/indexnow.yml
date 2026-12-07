@@ -32,12 +32,13 @@ jobs:
           BEFORE: ${{ github.event.before }}
           FULL: ${{ github.event.inputs.full }}
         run: |
+          set -e
           if [ "$FULL" = "true" ]; then
             curl -sf "https://$HOST/sitemap.xml" | grep -oE '<loc>[^<]+</loc>' | sed -E 's#</?loc>##g' > urls.txt
           else
             git diff --name-only --diff-filter=AMR "$BEFORE" "$GITHUB_SHA" -- content \
               | grep -E '\.md$' | grep -v '/_index\.md$' \
-              | sed -E 's#^content/##; s#/index\.md0#; s#\.md0#' \
+              | sed -E 's#^content/##; s#/index\.md$##; s#\.md$##' \
               | awk -v h="$HOST" '{print "https://" h "/" $0 "/"}' > urls.txt
           fi
           sort -u urls.txt -o urls.txt
