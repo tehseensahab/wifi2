@@ -1,6 +1,6 @@
 ---
 title: "About WiFi Weekly"
-description: "Independent router, mesh, and home internet coverage for US readers who want WiFi that just works."
+description: "WiFi Weekly is an independent US publication on routers, mesh Wi-Fi and home internet, with dated, sourced guides for people who want WiFi that just works."
 layout: static
 updated: 2026-10-02
 ---

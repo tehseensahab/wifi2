@@ -1,6 +1,6 @@
 ---
 title: "Corrections"
-description: "How to report an error, and how we fix and label corrections."
+description: "How to report an error on WiFi Weekly, how we check and fix it, and our public corrections log listing what changed on each article and when."
 layout: static
 updated: 2026-10-02
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Affiliate disclosure"
-description: "How WiFi Weekly makes money through ads and affiliate links, and why it doesn't change what we recommend."
+description: "How WiFi Weekly makes money through display ads and retailer affiliate links, how that applies to deals, and why it never changes what we recommend."
 layout: static
 updated: 2026-10-22
 ---
