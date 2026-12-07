@@ -148,7 +148,7 @@ On an ASUS router, turn MLO on if your main devices are Wi-Fi 7, and use ASUS's 
 - **eero:** in the eero app, go to Settings > Advanced networking > Wireless > Multi-link operation. eero lists app version 6.50 and recent firmware as requirements.
 - **ASUS:** in the web interface or ASUS Router app, open Network > Main network profile > Advanced Settings and turn on Multi-Link Operation (MLO). ASUS also lets you create a separate MLO network, which keeps older devices on your main network untouched.
 
-**Choosing a Wi-Fi 7 system?** See [best mesh Wi-Fi for a large house]({{< relref "best-mesh-wifi-for-large-house" >}}) for mesh options, and [Wi-Fi 6E vs Wi-Fi 7]({{< relref "wifi-6e-vs-wifi-7" >}}) to decide whether you need Wi-Fi 7 at all.
+**Choosing a Wi-Fi 7 system?** See [best mesh Wi-Fi for a large house]({{< relref "best-mesh-wifi-for-large-house" >}}) for mesh options, and [Wi-Fi 6E vs Wi-Fi 7]({{< relref "wifi-6e-vs-wifi-7" >}}) to decide whether you need Wi-Fi 7 at all; our [Wi-Fi 7 explainer](/guides/wifi-7-explained/) covers the other Wi-Fi 7 features.
 
 ## Bottom line
 

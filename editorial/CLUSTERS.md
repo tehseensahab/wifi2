@@ -1,0 +1,217 @@
+# WiFi Weekly topic clusters
+
+Created 2026-12-07 from editorial/INDEX.md and data/topics.yaml. Maintained by every daily run.
+
+Rules (from the daily prompt):
+- Each cluster has one PILLAR (comprehensive hub answering the head query) and 8-15+ SUPPORTING posts.
+- Deepen before widening: do not open a new cluster until the focus cluster has its pillar plus at least 5 supporting posts.
+- Pick order: focus cluster's pillar if missing; otherwise its highest-value unchecked [ ] supporting topic. Alternate commercial and informational.
+- Mark published rows `[x] <path>`; planned rows `[ ]`. Existing posts are listed under the cluster they most belong to (one cluster each).
+
+**Current focus cluster: 1. Wi-Fi 7 and 6 GHz.** Next pillar to build when that cluster's planned rows thin out: 2. Mesh Wi-Fi (pillar missing).
+
+## 1. Wi-Fi 7 and 6 GHz (FOCUS)
+Head query: "what is wifi 7" / "is wifi 7 worth it"
+
+PILLAR
+- [x] guides/wifi-7-explained (2026-12-07)
+
+SUPPORTING (published)
+- [x] guides/wifi-6e-vs-wifi-7 (commercial)
+- [x] guides/wifi-6-vs-wifi-6e (commercial)
+- [x] guides/dual-band-wifi-7 (informational)
+- [x] guides/2-4-ghz-vs-5-ghz-vs-6-ghz-wifi (informational)
+- [x] guides/wifi-7-mlo (informational, on/off)
+- [x] guides/wifi-7-mode-on-or-off (informational, on/off)
+- [x] guides/160mhz-on-or-off (informational, on/off)
+- [x] guides/ofdma-on-or-off (informational, on/off)
+- [x] guides/mu-mimo-on-or-off (informational, on/off)
+- [x] guides/check-6ghz-wifi-support (how-to)
+- [x] guides/6ghz-wifi-not-showing (troubleshooting)
+- [x] guides/wifi-7-not-working-windows-11 (troubleshooting)
+- [x] guides/best-wifi-7-adapter (commercial)
+- [x] guides/nintendo-switch-2-wifi-7-router (commercial/informational)
+- [x] guides/asus-rt-be58u-vs-rt-be86u (commercial)
+- [x] guides/asus-rt-be86u-vs-rt-be88u (commercial)
+- [x] guides/netgear-rs100-vs-rs200-vs-rs300 (commercial)
+- [x] guides/netgear-rs100-vs-asus-rt-be58u (commercial)
+- [x] guides/unifi-express-7-vs-dream-router-7 (commercial)
+- [x] news/wifi-8-routers-us-availability (news)
+- [x] news/fcc-6ghz-power-rules (news, sample-era)
+- [x] news/fcc-router-conditional-approvals-status (news, sample-era)
+- [x] reviews/asus-rt-be92u-review (research-based, noindex)
+
+SUPPORTING (planned)
+- [ ] Older devices can't connect to a Wi-Fi 7 router: how to fix it (troubleshooting; W50 plan #1; CableLabs, TP-Link FAQ 5068, ASUS 1042500, NETGEAR 000066695)
+- [ ] Wi-Fi 6 vs. Wi-Fi 7: is the upgrade worth it? (commercial; big head query with no page of its own; must not repeat wifi-6e-vs-wifi-7)
+- [ ] Is Wi-Fi 7 backward compatible? (informational; only if not folded into the "older devices" fix; shares sources)
+- [ ] Which phones and laptops support Wi-Fi 7? (informational; Apple deployment guide, Microsoft, Intel, Samsung spec pages)
+- [ ] 320 MHz channels: on or off, and which devices use them (informational; must not repeat 160mhz-on-or-off)
+- [ ] What do router speed ratings mean (BE3600, BE9300, BE19000)? (informational; ASUS/TP-Link spec sheets)
+- [ ] Wi-Fi 7 range: does it reach farther than Wi-Fi 6? (informational)
+- [ ] Best Wi-Fi 7 router by home size (commercial; only once the large-house money pages rank on page 1, per SEO-FOCUS)
+- [ ] MLO vs. band steering vs. Smart Connect (informational; links what-is-band-steering, asus-smart-connect-rules)
+
+## 2. Mesh Wi-Fi
+Head query: "mesh wifi" / "do I need mesh wifi"
+
+PILLAR
+- [ ] Mesh Wi-Fi explained: how it works, when you need it, how many nodes (planned; best-mesh-wifi-for-large-house is the commercial money page, not the hub)
+
+SUPPORTING (published)
+- [x] guides/best-mesh-wifi-for-large-house (commercial money page)
+- [x] guides/wifi-router-vs-mesh
+- [x] guides/access-point-vs-extender-vs-mesh
+- [x] guides/mesh-wifi-wired-vs-wireless-backhaul
+- [x] guides/tri-band-vs-dual-band-mesh
+- [x] guides/mix-mesh-wifi-brands
+- [x] guides/eero-truemesh
+- [x] guides/device-not-connecting-to-closest-eero
+- [x] guides/best-mesh-wifi-for-gigabit-internet
+- [x] guides/best-mesh-wifi-for-starlink
+- [x] guides/best-outdoor-mesh-wifi
+- [x] guides/most-durable-mesh-wifi
+- [x] guides/eero-vs-orbi
+- [x] guides/eero-7-vs-eero-pro-7-vs-eero-max-7
+- [x] guides/eero-6-plus-vs-eero-7
+- [x] guides/orbi-370-vs-770
+- [x] guides/orbi-370-vs-eero-7
+- [x] guides/orbi-770-vs-870-vs-970
+- [x] guides/unifi-whole-home-wifi-vs-eero-7
+- [x] guides/is-eero-plus-worth-it
+- [x] guides/eero-signal-4g-vs-5g
+- [x] guides/google-nest-wifi-support-status
+- [x] guides/google-nest-wifi-replacement
+- [x] guides/best-wifi-extenders
+- [x] guides/wifi-extender-placement-guide
+- [x] guides/are-powerline-adapters-worth-it
+- [x] guides/what-is-moca-ethernet-over-coax
+- [x] guides/best-moca-adapter
+- [x] reviews/netgear-orbi-970-review (research-based, noindex)
+- [x] deals/eero-vs-tplink-deal, deals/tp-link-deco-x50-price-check (sample-era)
+
+SUPPORTING (planned)
+- [ ] How many mesh nodes do I need? (informational; W50 plan #2; eero help center, maker coverage figures)
+- [ ] Where to place mesh nodes (how-to; maker placement guidance)
+- [ ] eero Pro 7 vs. eero Max 7 (commercial; W50 refresh R3 may cover it as a section first)
+- [ ] TP-Link Deco Wi-Fi 7 lineup compared (commercial; Deco BE US spec pages)
+
+## 3. Choosing a router (by home type and plan)
+Head query: "what router should I buy"
+
+PILLAR
+- [ ] How to choose a Wi-Fi router in 2026 (planned hub)
+
+SUPPORTING (published)
+- [x] guides/best-wifi-router-for-large-house (commercial money page)
+- [x] guides/best-router-for-apartment
+- [x] guides/buy-your-own-router-vs-isp-equipment
+- [x] guides/modem-vs-router-vs-gateway
+- [x] guides/do-you-need-a-multi-gig-router
+- [x] guides/do-you-need-a-gaming-router
+- [x] guides/best-travel-router
+- [x] guides/best-dual-wan-router
+- [x] guides/best-router-for-5g-home-internet
+- [x] guides/best-modem-router-combo
+- [x] guides/best-ups-for-router
+- [x] guides/use-old-router-as-access-point
+- [x] guides/ethernet-cable-cat5e-vs-cat6-vs-cat6a
+- [x] guides/can-cat6-handle-2-5-gbps
+- [x] guides/netgear-ms305-vs-tp-link-tl-sg105-m2
+
+## 4. Slow Wi-Fi and troubleshooting
+Head query: "why is my wifi slow"
+
+PILLAR
+- [x] guides/how-to-fix-slow-wifi (existing hub; needs a refresh to link every supporting post)
+
+SUPPORTING (published)
+- [x] guides/wifi-slow-but-internet-fast
+- [x] guides/wifi-keeps-disconnecting
+- [x] guides/find-and-fix-wifi-dead-zones
+- [x] guides/how-to-change-wifi-channel
+- [x] guides/what-is-band-steering
+- [x] guides/asus-smart-connect-rules
+- [x] guides/reset-router
+- [x] guides/change-router-dns-settings
+- [x] guides/should-you-enable-ipv6
+- [x] guides/dhcp-reservation-vs-static-ip
+- [x] guides/what-is-a-subnet-mask
+- [x] guides/smart-home-device-wont-connect-2-4-ghz
+- [x] guides/xfinity-gateway-lights, guides/xfinity-pro-wifi-extender-lights, guides/is-xfinity-down
+
+SUPPORTING (planned)
+- [ ] Wi-Fi connected but no internet: fix order (troubleshooting)
+- [ ] Router keeps rebooting / overheating (troubleshooting; maker KBs)
+
+## 5. Gaming, streaming and latency
+Head query: "how to reduce lag on wifi"
+
+PILLAR
+- [ ] Wi-Fi for gaming: ping, lag and NAT explained (planned hub)
+
+SUPPORTING (published)
+- [x] guides/high-ping-on-wifi
+- [x] guides/fix-bufferbloat-gaming-lag
+- [x] guides/nat-type-open-moderate-strict
+- [x] guides/how-to-set-up-port-forwarding
+- [x] guides/bridge-mode-double-nat-own-router
+- [x] guides/router-settings-for-video-calls
+- [x] guides/nintendo-switch-nat-type
+- [x] guides/nintendo-switch-slow-download
+- [x] guides/switch-network-settings-not-supported
+
+## 6. Home network security and smart home
+Head query: "how to secure home wifi"
+
+PILLAR
+- [x] guides/router-hardening-checklist (existing hub; NSA + FTC sourced)
+
+SUPPORTING (published)
+- [x] guides/wpa2-vs-wpa3
+- [x] guides/should-you-disable-wps-and-upnp
+- [x] guides/is-my-router-still-getting-security-updates
+- [x] guides/see-who-is-connected-to-my-wifi
+- [x] guides/private-wifi-address
+- [x] guides/guest-wifi-network-smart-home-devices
+- [x] guides/block-website-on-router
+- [x] guides/best-router-for-parental-controls
+- [x] guides/asus-aiprotection-vs-aiprotection-pro
+- [x] guides/is-netgear-armor-worth-it
+- [x] guides/matter-thread-smart-home-explained
+- [x] guides/thread-border-router
+- [x] news/tp-link-state-lawsuits-what-owners-should-know
+
+SUPPORTING (planned)
+- [ ] TP-Link HomeShield vs. ASUS AiProtection (commercial; W50 plan #3)
+
+## 7. Internet plans, ISPs and modems
+Head query: "what internet speed do I need" / "cable modem"
+
+PILLAR
+- [ ] Home internet in the US explained: fiber, cable, 5G, satellite and the equipment each needs (planned hub; fiber-vs-cable-vs-5g-home-internet is sample-era and thin)
+
+SUPPORTING (published)
+- [x] guides/how-much-internet-speed-do-i-need
+- [x] guides/good-upload-speed
+- [x] guides/why-is-my-upload-speed-slow
+- [x] guides/fiber-vs-cable-vs-5g-home-internet
+- [x] guides/5g-home-internet-vs-cable
+- [x] guides/what-is-cgnat
+- [x] guides/docsis-3-0-vs-3-1-vs-4-0-cable-modem
+- [x] guides/what-docsis-is-my-modem
+- [x] guides/mid-split-vs-high-split
+- [x] guides/should-i-buy-my-own-modem
+- [x] guides/best-modem-for-xfinity
+- [x] guides/surfboard-s33-vs-s34
+- [x] guides/netgear-cm2500-vs-cm3000
+- [x] guides/netgear-cm3000-vs-arris-s34
+- [x] guides/xfinity-xb10-vs-xb8
+- [x] guides/xfinity-x-class
+- [x] guides/xfinity-voice-modem
+- [x] guides/xfinity-storm-ready-wifi
+- [x] guides/t-mobile-home-internet-plans
+- [x] guides/t-mobile-home-internet-backup
+- [x] guides/starlink-bypass-mode
+- [x] guides/internet-power-outage
+- [x] guides/phone-backup-internet-router

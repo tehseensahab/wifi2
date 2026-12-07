@@ -20,6 +20,10 @@
   name: WiFi 6E / WiFi 7
   icon: wifi
   desc: "The standards, the upgrades, and what is actually worth paying for."
+  featured:
+    - "/guides/wifi-7-explained"
+    - "/guides/wifi-6e-vs-wifi-7"
+    - "/guides/wifi-7-mlo"
 - slug: internet-plans-isps
   name: Internet Plans & ISPs
   icon: globe

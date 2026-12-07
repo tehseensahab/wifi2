@@ -144,6 +144,7 @@ How covers are used:
 | `content/guides/nintendo-switch-2-wifi-7-router/` | [Hands holding a Nintendo Switch 2 in handheld mode showing its game library](https://unsplash.com/photos/someone-is-playing-games-on-a-nintendo-switch-aTNDTjMi6jA) | Daniel Romero |
 | `content/guides/switch-network-settings-not-supported/` | [Close-up of an original Nintendo Switch with a red Joy-Con on a wooden surface](https://unsplash.com/photos/selective-focus-photography-of-red-nintendo-switch-1VCvpEvcsxc) | Compagnons |
 | `content/guides/asus-aiprotection-vs-aiprotection-pro/` | [Child tapping a tablet showing app icons, over-the-shoulder view](https://unsplash.com/photos/girl-operating-tablet-computer-s4GL0XwPSIU) | Igor Starkov |
+| `content/guides/wifi-7-explained/` | [Person at a cafe table holding a smartphone while typing on a laptop](https://unsplash.com/photos/person-using-phone-and-laptop-gUIJ0YszPig) | Austin Distel |
 
 ## Adding a cover for a new post
 
