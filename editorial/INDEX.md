@@ -135,3 +135,4 @@ One row per post. Update with every daily run.
 | guides/nintendo-switch-2-wifi-7-router | Does Nintendo Switch 2 Need a Wi-Fi 7 Router? | 2026-11-30 | gaming-streaming, routers, wifi-6e-7 | nintendo switch 2 wifi 7 router |
 | guides/switch-network-settings-not-supported | This Network's Settings Are Not Supported on Switch: Fix | 2026-12-01 | gaming-streaming, how-to-fixes | this network's settings are not supported switch |
 | guides/asus-aiprotection-vs-aiprotection-pro | ASUS AiProtection vs AiProtection Pro: What's Different? | 2026-12-01 | security-privacy, routers | asus aiprotection vs aiprotection pro |
+| guides/wifi-7-explained | Wi-Fi 7 Explained: What It Is and Do You Need It? | 2026-12-07 | wifi-6e-7, routers, how-to-fixes | what is wifi 7 |

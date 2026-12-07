@@ -78,7 +78,7 @@ This is a research-based comparison. It draws on the IEEE standard, Wi-Fi Allian
 
 **Wi-Fi 6E** is Wi-Fi 6 extended into the 6 GHz band. The Wi-Fi Alliance, the industry group that certifies Wi-Fi products, opened its Wi-Fi 6E certification program on January 7, 2021. The underlying technology is the same as Wi-Fi 6 (see [Wi-Fi 6 vs. Wi-Fi 6E]({{< relref "/guides/wifi-6-vs-wifi-6e" >}})): channels up to 160 MHz wide and a data-encoding scheme called 1024 QAM. What changed was the extra spectrum.
 
-**Wi-Fi 7** is the consumer name for IEEE 802.11be. The Wi-Fi Alliance began certifying Wi-Fi 7 products on January 8, 2024. The IEEE approved the standard on September 26, 2024 and published it on July 22, 2025. It works on the 2.4 GHz, 5 GHz and 6 GHz bands and adds new features on top.
+**Wi-Fi 7** is the consumer name for IEEE 802.11be. The Wi-Fi Alliance began certifying Wi-Fi 7 products on January 8, 2024. The IEEE approved the standard on September 26, 2024 and published it on July 22, 2025. It works on the 2.4 GHz, 5 GHz and 6 GHz bands and adds new features on top, which our [Wi-Fi 7 explainer](/guides/wifi-7-explained/) covers one by one.
 
 | | Wi-Fi 6E | Wi-Fi 7 |
 |---|---|---|
