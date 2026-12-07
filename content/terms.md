@@ -1,6 +1,6 @@
 ---
 title: "Terms of use"
-description: "The rules for using WiFi Weekly."
+description: "Terms for using WiFi Weekly: our articles are information, not professional advice; how we handle prices, advertising and links; and who owns our content."
 layout: static
 updated: 2026-10-22
 ---

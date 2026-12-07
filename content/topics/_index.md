@@ -1,4 +1,4 @@
 ---
 title: "Topics"
-description: "Browse WiFi Weekly by what you want to fix, buy, or understand."
+description: "Browse WiFi Weekly by topic: routers, mesh Wi-Fi, Wi-Fi 6E and Wi-Fi 7, internet plans and ISPs, smart home, security, gaming and step-by-step fixes."
 ---

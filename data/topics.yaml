@@ -4,6 +4,7 @@
   name: Routers
   icon: router
   desc: "Best picks, reviews, and setup help for home routers."
+  meta: "Home router guides from WiFi Weekly: what to buy for your home and plan, owning vs renting ISP gear, and which router settings to turn on or off."
   featured:
     - "/guides/best-wifi-router-for-large-house"
     - "/guides/buy-your-own-router-vs-isp-equipment"
@@ -11,7 +12,8 @@
 - slug: mesh-wifi
   name: Mesh WiFi
   icon: mesh
-  desc: "Whole-home coverage systems, tested room by room."
+  desc: "Whole-home coverage systems, compared on specs, backhaul and setup."
+  meta: "Mesh Wi-Fi guides: how to cover a large or multi-floor home, eero vs Orbi compared on specs, wired vs wireless backhaul, and where to place nodes."
   featured:
     - "/guides/best-mesh-wifi-for-large-house"
     - "/guides/google-nest-wifi-support-status"
@@ -20,6 +22,7 @@
   name: WiFi 6E / WiFi 7
   icon: wifi
   desc: "The standards, the upgrades, and what is actually worth paying for."
+  meta: "Wi-Fi 6E and Wi-Fi 7 explained: what MLO, 6 GHz and wider channels do, which devices support them, and whether an upgrade is worth it for your home."
   featured:
     - "/guides/wifi-7-explained"
     - "/guides/wifi-6e-vs-wifi-7"
@@ -28,6 +31,7 @@
   name: Internet Plans & ISPs
   icon: globe
   desc: "Speeds, pricing, and fiber vs cable vs 5G home internet."
+  meta: "Internet plans and ISPs: fiber vs cable vs 5G home internet, DOCSIS modems, Xfinity and T-Mobile equipment, CGNAT, and how much speed you need."
   featured:
     - "/guides/docsis-3-0-vs-3-1-vs-4-0-cable-modem"
     - "/guides/how-much-internet-speed-do-i-need"
@@ -37,6 +41,7 @@
   name: Smart Home & IoT
   icon: home
   desc: "Devices, hubs, and what Matter and Thread mean for your network."
+  meta: "Smart home networking: why devices won't join 2.4 GHz, guest networks for smart devices, and Matter and Thread explained in plain English."
   featured:
     - "/guides/guest-wifi-network-smart-home-devices"
     - "/guides/smart-home-device-wont-connect-2-4-ghz"
@@ -44,10 +49,12 @@
   name: Security & Privacy
   icon: shield
   desc: "VPNs, firewalls, and router hardening in plain English."
+  meta: "Router security and privacy: firmware updates, WPA2 vs WPA3, WPS and UPnP, built-in security suites, and a router hardening checklist for home networks."
 - slug: gaming-streaming
   name: Gaming & Streaming
   icon: gamepad
   desc: "Latency, QoS, and bufferbloat, explained and fixed."
+  meta: "Gaming and streaming on home WiFi: fixing high ping, bufferbloat and strict NAT types, and router settings for consoles, video calls and streaming."
   featured:
     - "/guides/high-ping-on-wifi"
     - "/guides/fix-bufferbloat-gaming-lag"
@@ -58,6 +65,7 @@
   name: How-To & Fixes
   icon: wrench
   desc: "Troubleshooting, speed tests, and dead-zone fixes."
+  meta: "Step-by-step WiFi fixes: slow WiFi, dropping connections, dead zones, changing channels and DNS, port forwarding, and resetting your router."
   featured:
     - "/guides/wifi-7-mlo"
     - "/guides/what-is-band-steering"

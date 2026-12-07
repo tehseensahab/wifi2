@@ -1,0 +1,73 @@
+name: IndexNow
+
+# Tells Bing (and other IndexNow engines) about new or changed pages after each
+# push to main. Run it by hand with "full" to submit every URL in the sitemap.
+
+on:
+  push:
+    branches: [main]
+    paths: ["content/**"]
+  workflow_dispatch:
+    inputs:
+      full:
+        description: "Submit every URL in sitemap.xml"
+        type: boolean
+        default: true
+
+env:
+  HOST: wifiweekly.com
+  KEY: 73656128c2009ae7f0b8d4ec96aadf0e
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Collect URLs
+        id: urls
+        env:
+          BEFORE: ${{ github.event.before }}
+          FULL: ${{ github.event.inputs.full }}
+        run: |
+          if [ "$FULL" = "true" ]; then
+            curl -sf "https://$HOST/sitemap.xml" | grep -oE '<loc>[^<]+</loc>' | sed -E 's#</?loc>##g' > urls.txt
+          else
+            git diff --name-only --diff-filter=AMR "$BEFORE" "$GITHUB_SHA" -- content \
+              | grep -E '\.md$' | grep -v '/_index\.md$' \
+              | sed -E 's#^content/##; s#/index\.md0#; s#\.md0#' \
+              | awk -v h="$HOST" '{print "https://" h "/" $0 "/"}' > urls.txt
+          fi
+          sort -u urls.txt -o urls.txt
+          echo "count=$(wc -l < urls.txt)" >> "$GITHUB_OUTPUT"
+          cat urls.txt
+
+      - name: Wait for Cloudflare Pages deploy
+        if: steps.urls.outputs.count != '0' && github.event_name == 'push'
+        run: |
+          first=$(head -1 urls.txt)
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "$first")
+            [ "$code" = "200" ] && { sleep 30; exit 0; }
+            sleep 20
+          done
+          echo "Page not live after 10 minutes; submitting anyway"
+
+      - name: Submit to IndexNow
+        if: steps.urls.outputs.count != '0'
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          urls = [u for u in open("urls.txt").read().split() if u]
+          host, key = os.environ["HOST"], os.environ["KEY"]
+          for i in range(0, len(urls), 10000):
+              body = json.dumps({"host": host, "key": key,
+                                 "keyLocation": f"https://{host}/{key}.txt",
+                                 "urlList": urls[i:i+10000]}).encode()
+              req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                           headers={"Content-Type": "application/json; charset=utf-8"})
+              with urllib.request.urlopen(req) as r:
+                  print("IndexNow", r.status, len(urls[i:i+10000]), "URLs")
+          PY
