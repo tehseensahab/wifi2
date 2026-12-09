@@ -40,17 +40,19 @@ SUPPORTING (published)
 - [x] news/fcc-6ghz-power-rules (news, sample-era)
 - [x] news/fcc-router-conditional-approvals-status (news, sample-era)
 - [x] reviews/asus-rt-be92u-review (research-based, noindex)
+- [x] guides/wifi-6-vs-wifi-7 (commercial, 2026-12-09)
 
 SUPPORTING (planned)
 - [ ] Older devices can't connect to a Wi-Fi 7 router: how to fix it (troubleshooting; W50 plan #1; CableLabs, TP-Link FAQ 5068, ASUS 1042500, NETGEAR 000066695)
-- [ ] Wi-Fi 6 vs. Wi-Fi 7: is the upgrade worth it? (commercial; big head query with no page of its own; must not repeat wifi-6e-vs-wifi-7)
 - [ ] Is Wi-Fi 7 backward compatible? (informational; only if not folded into the "older devices" fix; shares sources)
 - [ ] Which phones and laptops support Wi-Fi 7? (informational; Apple deployment guide, Microsoft, Intel, Samsung spec pages)
 - [ ] 320 MHz channels: on or off, and which devices use them (informational; must not repeat 160mhz-on-or-off)
-- [ ] What do router speed ratings mean (BE3600, BE9300, BE19000)? (informational; ASUS/TP-Link spec sheets)
+- [ ] What do router speed ratings mean (AX1800, BE3600, BE9300, BE19000)? (informational; ASUS/TP-Link spec sheets; wifi-6-vs-wifi-7 has a short AX1800 vs BE3600 example, go deeper)
 - [ ] Wi-Fi 7 range: does it reach farther than Wi-Fi 6? (informational)
 - [ ] Best Wi-Fi 7 router by home size (commercial; only once the large-house money pages rank on page 1, per SEO-FOCUS)
 - [ ] MLO vs. band steering vs. Smart Connect (informational; links what-is-band-steering, asus-smart-connect-rules)
+- [ ] Does iPhone support Wi-Fi 7? iPhone Wi-Fi by model (informational; SERP gap 2026-12-09: Apple's deployment table lists Wi-Fi 7 iPhones at 2,400 Mbps / 160 MHz / MCS 11; no top result explains it)
+- [ ] Wi-Fi 7 device shows as Wi-Fi 6: RSN Override / WPA3 compatibility mode (troubleshooting; CableLabs 2026-08-18; could fold into the 'older devices' fix)
 
 ## 2. Mesh Wi-Fi
 Head query: "mesh wifi" / "do I need mesh wifi"
