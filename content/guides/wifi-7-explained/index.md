@@ -274,6 +274,7 @@ This page is the overview; these go deeper on one question each.
 **How it works**
 - [Wi-Fi 6E vs. Wi-Fi 7](/guides/wifi-6e-vs-wifi-7/): what Wi-Fi 7 adds to a 6 GHz router, and who benefits.
 - [Wi-Fi 6 vs. Wi-Fi 6E](/guides/wifi-6-vs-wifi-6e/): when the 6 GHz band is worth paying for.
+- [Wi-Fi 6 vs. Wi-Fi 7](/guides/wifi-6-vs-wifi-7/): the link-rate math for real phones and laptops, and when a Wi-Fi 6 router is worth replacing.
 - [Dual-band Wi-Fi 7](/guides/dual-band-wifi-7/): what you lose without 6 GHz.
 - [2.4 GHz vs. 5 GHz vs. 6 GHz](/guides/2-4-ghz-vs-5-ghz-vs-6-ghz-wifi/): what each band is good at.
 

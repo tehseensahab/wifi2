@@ -104,7 +104,7 @@ Three conditions have to line up.
 | Buying new and want the longest useful life | Compare against Wi-Fi 7 with a 6 GHz radio | Wi-Fi 7 includes 6 GHz and adds features for Wi-Fi 7 devices |
 | Existing Wi-Fi 6 router works and still gets updates | Keep it | Upgrade when devices or congestion give you a reason |
 
-We have not included prices; we only publish a price with the date we checked it. If you are weighing Wi-Fi 6E against Wi-Fi 7, see our [Wi-Fi 6E vs. Wi-Fi 7 guide]({{< relref "/guides/wifi-6e-vs-wifi-7" >}}).
+We have not included prices; we only publish a price with the date we checked it. If you are weighing Wi-Fi 6E against Wi-Fi 7, see our [Wi-Fi 6E vs. Wi-Fi 7 guide]({{< relref "/guides/wifi-6e-vs-wifi-7" >}}). If you already own a Wi-Fi 6 router and are deciding whether to skip straight to Wi-Fi 7, see [Wi-Fi 6 vs. Wi-Fi 7]({{< relref "/guides/wifi-6-vs-wifi-7" >}}).
 
 ## What should I check on the box?
 
