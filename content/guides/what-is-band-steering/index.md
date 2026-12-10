@@ -1,7 +1,7 @@
 ---
 title: "Band Steering: Should It Be On or Off?"
 date: 2026-10-14
-lastmod: 2026-11-14
+lastmod: 2026-12-10
 description: "Should band steering be on or off? Most homes should leave it on. When turning it off helps, and how to do it on ASUS, NETGEAR, TP-Link and eero."
 authors: ["Tehseen Arbab"]
 topics: ["routers", "how-to-fixes"]
@@ -76,7 +76,9 @@ Band steering should be on in most homes. Apple recommends a single network name
 | One device keeps dropping or switching bands | On; check that device's own band-preference setting first | ASUS says phone band preferences can make steering ineffective |
 | You have eero or Google Nest Wifi | On (no permanent off setting) | eero can hide 5 and 6 GHz for 30 minutes during setup |
 
-## What does band steering do?
+## What is band steering, and what does it do?
+
+Band steering is a router feature that puts your 2.4 GHz, 5 GHz and (on tri-band routers) 6 GHz bands under one network name and moves dual-band devices to the band the router judges best. Many brands call it Smart Connect.
 
 Without band steering, a dual-band router broadcasts two networks, such as "Home" and "Home-5G," and you pick one on each device. With it, you see a single name.
 

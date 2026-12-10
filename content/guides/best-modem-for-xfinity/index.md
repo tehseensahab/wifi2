@@ -1,5 +1,5 @@
 ---
-title: "Best Modem for Xfinity in 2026: Picks by Plan"
+title: "Modems Compatible With Xfinity: Best Picks by Plan (2026)"
 date: 2026-10-27T05:00:00Z
 description: "The best modem for Xfinity depends on your plan: a DOCSIS 3.1 model for Gigabit, a 2.5G port for faster tiers, a voice modem for Xfinity Voice."
 authors: ["Tehseen Arbab"]
