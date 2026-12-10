@@ -50,6 +50,8 @@ Bing sends more search traffic than Google right now. Its two biggest clusters a
 - xb10 specs / what bands does my xb10 have / xb10 best port / is xb9 a modem (pos 1 to 9) -> add an "XB10 specs at a glance" table and "Is the XB9 a modem?" FAQ to guides/xfinity-xb10-vs-xb8, from Xfinity's own pages
 - why is my upload speed so slow family (pos 3 to 10, no clicks) -> tighten guides/why-is-my-upload-speed-slow opening and add the exact question as an FAQ
 - double NAT / old router as access point (pos 2 to 7, no clicks) -> check titles and first paragraphs of guides/bridge-mode-double-nat-own-router and guides/use-old-router-as-access-point answer the question directly
+- how to fix wifi dead zones (Bing demand ~290 a quarter; our page barely shows) -> guides/find-and-fix-wifi-dead-zones: answer the exact question in the first paragraph, add an FAQ with that wording, and link to it from the mesh, extender-placement and large-house guides
+- Bing demand check (Keyword Research, 3 months, Dec 10): band steering ~1.3K, modems compatible with xfinity ~740, how to fix wifi dead zones ~290, band steering wifi ~210, what is band steering ~110. Prefer topics with measured demand.
 - Ignore: queries that look like device serial strings (xb9.cwa438...), and long pasted prompts with -site: operators (AI or scraper traffic)
 
 ## Monthly routine
