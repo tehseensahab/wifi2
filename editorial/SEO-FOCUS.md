@@ -42,5 +42,15 @@ Follow `content-plan/2026-W50.md`. The site publishes Mon, Wed and Fri: the plan
 - docsis 3.0 vs 3.1 (pos 40) -> title done; "DOCSIS 3.0 max speed" section added 2026-11-14
 - how to change wifi channel (pos 40-74), wifi dead zones (pos 49-78): add internal links from new posts
 
+## Bing quick wins (Bing keyword report, 2026-12-10)
+Bing sends more search traffic than Google right now. Its two biggest clusters are band steering (about a third of impressions, positions 1 to 5) and Xfinity modems and gateways (about a quarter of impressions and the most clicks).
+- modems compatible with xfinity (pos 7.9, no clicks) -> done: guides/best-modem-for-xfinity retitled 2026-12-10
+- what is band steering / band steering meaning (pos 3 to 5) -> done: H2 "What is band steering, and what does it do?" 2026-12-10
+- band steering on ISP and brand gear: Rogers, Optimum, Cox, Telus, ASUS, Netgear, UniFi, eero, TP-Link (pos 1 to 9) -> add a "How to turn band steering on or off by brand" section with steps sourced from each maker's or ISP's own support page
+- xb10 specs / what bands does my xb10 have / xb10 best port / is xb9 a modem (pos 1 to 9) -> add an "XB10 specs at a glance" table and "Is the XB9 a modem?" FAQ to guides/xfinity-xb10-vs-xb8, from Xfinity's own pages
+- why is my upload speed so slow family (pos 3 to 10, no clicks) -> tighten guides/why-is-my-upload-speed-slow opening and add the exact question as an FAQ
+- double NAT / old router as access point (pos 2 to 7, no clicks) -> check titles and first paragraphs of guides/bridge-mode-double-nat-own-router and guides/use-old-router-as-access-point answer the question directly
+- Ignore: queries that look like device serial strings (xb9.cwa438...), and long pasted prompts with -site: operators (AI or scraper traffic)
+
 ## Monthly routine
 On the first of each month Tehseen sends the 28-day GSC export zip. Compare with this file, update the baseline, the works / not works lists and the quick-win queries, then commit to editorial/SEO-FOCUS.md.
