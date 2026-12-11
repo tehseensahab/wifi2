@@ -41,18 +41,18 @@ SUPPORTING (published)
 - [x] news/fcc-router-conditional-approvals-status (news, sample-era)
 - [x] reviews/asus-rt-be92u-review (research-based, noindex)
 - [x] guides/wifi-6-vs-wifi-7 (commercial, 2026-12-09)
+- [x] guides/wifi-7-router-devices-wont-connect (troubleshooting, 2026-12-11; folds in the RSN Override 'shows as Wi-Fi 6' row)
 
 SUPPORTING (planned)
-- [ ] Older devices can't connect to a Wi-Fi 7 router: how to fix it (troubleshooting; W50 plan #1; CableLabs, TP-Link FAQ 5068, ASUS 1042500, NETGEAR 000066695)
-- [ ] Is Wi-Fi 7 backward compatible? (informational; only if not folded into the "older devices" fix; shares sources)
+- [ ] Is Wi-Fi 7 backward compatible? (DROP unless SERP shifts: covered by wifi-7-router-devices-wont-connect + pillar; would cannibalize)
 - [ ] Which phones and laptops support Wi-Fi 7? (informational; Apple deployment guide, Microsoft, Intel, Samsung spec pages)
 - [ ] 320 MHz channels: on or off, and which devices use them (informational; must not repeat 160mhz-on-or-off)
 - [ ] What do router speed ratings mean (AX1800, BE3600, BE9300, BE19000)? (informational; ASUS/TP-Link spec sheets; wifi-6-vs-wifi-7 has a short AX1800 vs BE3600 example, go deeper)
 - [ ] Wi-Fi 7 range: does it reach farther than Wi-Fi 6? (informational)
 - [ ] Best Wi-Fi 7 router by home size (commercial; only once the large-house money pages rank on page 1, per SEO-FOCUS)
+- [ ] WPA3 compatibility mode / RSN Override explained for home users (informational; SERP 2026-12-11: only enterprise blogs cover it; CableLabs, mrncciew, Cisco; must go deeper than wifi-7-router-devices-wont-connect)
 - [ ] MLO vs. band steering vs. Smart Connect (informational; links what-is-band-steering, asus-smart-connect-rules)
 - [ ] Does iPhone support Wi-Fi 7? iPhone Wi-Fi by model (informational; SERP gap 2026-12-09: Apple's deployment table lists Wi-Fi 7 iPhones at 2,400 Mbps / 160 MHz / MCS 11; no top result explains it)
-- [ ] Wi-Fi 7 device shows as Wi-Fi 6: RSN Override / WPA3 compatibility mode (troubleshooting; CableLabs 2026-08-18; could fold into the 'older devices' fix)
 
 ## 2. Mesh Wi-Fi
 Head query: "mesh wifi" / "do I need mesh wifi"
@@ -145,6 +145,7 @@ SUPPORTING (published)
 SUPPORTING (planned)
 - [ ] Wi-Fi connected but no internet: fix order (troubleshooting)
 - [ ] Router keeps rebooting / overheating (troubleshooting; maker KBs)
+- [ ] Printer won't connect after a new router (troubleshooting; SERP 2026-12-11 shows NETGEAR/TP-Link/HP forum threads only; must not repeat wifi-7-router-devices-wont-connect: cover IP change, re-adding, WPS/Wi-Fi Direct, guest isolation)
 
 ## 5. Gaming, streaming and latency
 Head query: "how to reduce lag on wifi"

@@ -217,7 +217,7 @@ The exception is security. Because Wi-Fi 7 certification requires WPA3, some rou
 5. **Last resort: turn off the router's Wi-Fi 7 or MLO switch** for the main network. On ASUS, the Wi-Fi 7 mode toggle is "enabled by default." Our [Wi-Fi 7 mode guide](/guides/wifi-7-mode-on-or-off/) explains what turning it off costs.
 6. **Update the device's firmware or replace it** if nothing else works. CableLabs' post is aimed at device makers for this reason: the long-term fix is on the device side.
 
-For a console-specific version of this problem, see [this network's settings are not supported on Switch](/guides/switch-network-settings-not-supported/). If 6 GHz specifically is missing from a device's network list, see [6 GHz Wi-Fi not showing up](/guides/6ghz-wifi-not-showing/).
+For the full fix order and router-by-router settings, see [devices that won't connect to a Wi-Fi 7 router](/guides/wifi-7-router-devices-wont-connect/). For a console-specific version of this problem, see [this network's settings are not supported on Switch](/guides/switch-network-settings-not-supported/). If 6 GHz specifically is missing from a device's network list, see [6 GHz Wi-Fi not showing up](/guides/6ghz-wifi-not-showing/).
 
 ## Is Wi-Fi 7 worth it? A decision table
 

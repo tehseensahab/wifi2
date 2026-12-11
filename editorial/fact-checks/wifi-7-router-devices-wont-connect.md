@@ -1,0 +1,44 @@
+# Fact-check record: guides/wifi-7-router-devices-wont-connect (2026-12-11)
+
+Internal only (outside content/). Research log with quotes as returned by WebFetch on 2026-12-11 (some pages served from stored copies retrieved 2026-12-09/10 UTC; WebFetch paraphrased some long passages, marked "paraphrase").
+
+## Research log
+
+| # | Claim | Quote (verbatim unless marked) | Source | Date | Geo | Qualifications |
+|---|---|---|---|---|---|---|
+| 1 | Legacy devices misinterpret new elements | "Rather than ignoring information elements and features they don't recognize, these devices misinterpret them." ; legacy devices "may fail to connect to the access point (AP)." | cablelabs.com/blog/wi-fi-7-wpa3-security-compatibility-device-manufacturers | 2026-08-18 (mod 2026-09-01) | US/global | authors Lili Hervieu, Darshak Thakore |
+| 2 | WPA3-PCM structure | "WPA3-PCM places the WPA3 security and Wi-Fi 7–specific security information in separate elements." | same | | | |
+| 3 | Non-RSNO clients → Wi-Fi 6 + WPA2 | clients without RSNO support "can still connect to the network but can only operate in" Wi-Fi 6 mode "and use the legacy WPA2-Personal security." | same | | | |
+| 4 | Recommendations | manufacturers should "prioritize RSNO elements support to ensure that their products can fully operate in Wi-Fi 7 networks"; devices "should correctly process larger management frames, including longer beacons and probe responses." | same | | | no consumer advice on page |
+| 5 | RSN Override in WPA3 v3.4; WPA2 clients can't parse extra RSNE entries | paraphrase: "RSN Override was introduced in version 3.4 of the Wi-Fi Alliance WPA3 Specification"; "Older WPA2-Personal clients may not be built to parse the extra RSNE entries. Some of them then refuse to associate" | mrncciew.com/2025/09/24/wpa3-personal-compatibility-mode-overview/ | 2025-09-24 | | independent blog: Qualified |
+| 6 | NETGEAR default + problem devices | "best blend of compatibility and security available" (default WPA2-PSK + WPA3-Personal, summary); problem: printers, smart (IoT) devices, older devices can't connect to WiFi 7 network using WPA3-Personal (summary) | kb.netgear.com/000066695 | Last Updated 07/07/2025 | US | ~51 models incl. RBE770-773, RS100-RS700S |
+| 7 | Orbi IoT network | BASIC > Wireless, IoT network, WPA2-PSK [AES] recommended (summary) | same | | | |
+| 8 | Nighthawk options | no dedicated IoT network yet; turn off Smart Connect and set 2.4/5 GHz to WPA-Personal + WPA2-Personal; or guest network with WPA-Personal + WPA2-Personal (summary) | same | | | page does not mention MLO/disable Wi-Fi 7 |
+| 9 | ASUS steps | restart IoT device and router; IoT name with [IoT] appended e.g. ASUS-test_IOT; password at [Network] > [IoT WiFi name] / app [Setting] > [Network]; update network card driver if device supports 802.11be; disable WiFi 7 mode under [Network] > main profile (enabled by default) and MLO under [Wireless] > [MLO] (enabled by default) for devices that can't be upgraded; then update router firmware; check WPA3 support with maker or Wi-Fi Alliance Product Finder | asus.com/us/support/FAQ/1054763 | Last Update 2025/06/03 | US page | summary of steps |
+| 10 | ASUS legacy compatibility | "some legacy devices might not compatible with WiFi 7 nor GCMP-256 encryption"; "IoT (Internet of Things) Network: 2.4GHz +5GHz with WPA2-personal AES encryption."; "We recommend using the IoT network to ensure compatibility."; "click [WPA encrytion] to modify into AES"; "go to [Wireless] > [MLO], and click [Enable MLO] to disable this feature (enabled by default)."; "If MLO is enabled on AiMesh Primary router, the node without MLO will not broadcast 6GHz WiFi."; "Your existing phones and laptops can still connect to the traditional 2.4GHz or 5GHz bands." | asus.com/us/support/FAQ/1053365 | Last Update 2025/05/13 | | |
+| 11 | eero encryption | path Settings > Network settings > Encryption; Standard (WPA2), Hybrid (WPA2 + WPA3) "Allows both WPA3-capable and WPA2-only devices to connect.", Enhanced (WPA3); 2.4/5 default Standard, 6 GHz Enhanced fixed; legacy symptoms "not getting an IP address or disconnecting intermittently" (summary); Hybrid/Enhanced may affect roaming; Device information > Security | eero.com/support/articles/what-is-wpa3 | undated | | models not listed |
+| 12 | TP-Link FAQ 3594 | older phones/laptops can work with Wi-Fi 7 router/Deco over 2.4/5 GHz; clients made before 2022 unlikely to support Wi-Fi 7; older Deco can join; MLO only on Wi-Fi 7 Deco, compatible firmware needed (summary; no WPA3/IoT entries) | omadanetworks.com/us/support/faq/3594/ | "Last updated: February 23, 2023" (content mentions Wi-Fi 7 Deco) | US | |
+| 13 | Apple security setting | "Set to WPA3 Personal for better security, or set to WPA2/WPA3 Transitional for compatibility with older devices."; "Set to a single, unique name (case-sensitive) for all bands." | support.apple.com/102766 | Published 2026-07-14 | global | |
+| 14 | Cisco Wi-Fi 7 security | WPA3-Personal: GCMP256 with SAE-EXT-KEY and/or FT+SAE-EXT-KEY (AKM 24/25); PMF and Beacon Protection required regardless of type (paraphrase); "clients that connect using WPA2 cannot use MLO or Wi-Fi 7." | cisco.com ...223061-migrate-to-wi-fi-7-and-6ghz.pdf | undated | enterprise | Qualified |
+| 15 | Arista fallback | "Wi-Fi 7 mandates the use of WPA3 on all the bands"; "Clients that do not support the new security features can still associate with a Wi-Fi 7 AP" ... "will have to fall back to using older Wi-Fi protocols e.g., 802.11ax." | arista.com Unlocking-Wi-Fi-7 white paper | 2026-06-10 | enterprise | Qualified |
+| 16 | Intel 24.70.0 | supported: BE213/211/202/201/200, AX411/211/210, AX231/203/201/101, 9560, 9461/9462, 9260; AX200 "removed in release 24.30.1" (summary) | downloadmirror.intel.com/926939/ReleaseNotes_WiFi_24.70.0.pdf | September 2026 | | |
+
+## SERP + gap check (2026-12-11)
+Queries: "devices can't connect to wifi 7 router fix", "new wifi 7 router printer smart plug won't connect", "is wifi 7 backward compatible with older devices". Top results: ASUS FAQ 1054763 copies (single brand), NETGEAR/TP-Link/HP community threads, Quantum Fiber explainer (Nov 24, 2025: says backward compatible; no WPA3, IoT network or printers), meter.com. Gaps filled: cross-brand fix order with cost of each step; mechanism (beacon/RSN Override, GCMP-256, WPA3 required for Wi-Fi 7) explained; worked 4-device scenario; Wi-Fi 7 device shows Wi-Fi 6 tie-in; myths; guest-network isolation for printers.
+
+## Fetch failures
+- eero.com/support/articles/what-is-wi-fi-7 (from a 302 of support.eero.com): PROVENANCE_REQUIRED approval timeout; skipped.
+
+## Independent fact-check (separate subagent, 2026-12-11)
+6 re-fetches (CableLabs, NETGEAR 000066695, ASUS 1054763, Cisco PDF, eero, mrncciew), all succeeded. Core claims confirmed. Corrections applied:
+- ASUS: firmware advice was wrong; ASUS says "After updating the firmware of the ASUS router, it is recommended to reset the router to the factory default." (log row 9 corrected by this note)
+- NETGEAR: incompatibility is with the default WPA2-PSK + WPA3-Personal ("are not compatible with this level of encryption"), not WPA3-only (log row 6 corrected by this note). Nighthawk guest steps leave "Allow guests to see each other and access my local network" unchecked; IoT network for Nighthawk planned in future firmware.
+- ASUS model families removed from heading (FAQ says only "ASUS BE Series routers"); quote "cannot be upgraded to WiFi 7"; app path [Setting] > [Network] > [IoT WiFi name].
+- Cisco: exact wording "Regardless of the selected security type, Protected Management Frames (PMF) and Beacon Protection are required"; WPA2 sentence is about a network that also lists WPA2 alongside SAE-EXT-KEY. Kept Qualified, backed by CableLabs "Wi-Fi CERTIFIED 7™ devices are required to use WPA3 security." and Arista.
+- "All three big router makers" overstated → ASUS and NETGEAR; eero = Standard (WPA2).
+- CableLabs RSNO recommendation reworded to Key Points text: "should prioritize support for WPA3-Personal Compatibility Mode (PCM) and RSNO elements".
+- eero symptom row reworded (roaming is a separate warning). Firmware-update-restores-defaults claim replaced with ASUS's reset recommendation.
+- Hedges: "often", "more likely", "more than one band", "many older devices", "suggests".
+- Added Microsoft source (fetched 2026-12-11): "Wi-Fi 7 is available starting with Windows 11, version 24H2."; "A router that supports Wi-Fi 7, Wi-Fi 6/6E, and WPA3."; "A wireless network adapter that supports Wi-Fi 7, Wi-Fi 6/6E, and WPA3."
+- iPhone 16 Wi-Fi 7: cites Apple deployment guide as logged in fact-checks/wifi-6-vs-wifi-7.md (2026-11-03 publish date); Qualified via internal link.
+Verdict tally (published text): 48 verified, 34 qualified, 0 not verified remaining (8 NOT VERIFIED items rewritten or removed).
