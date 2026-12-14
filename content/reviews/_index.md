@@ -1,4 +1,4 @@
 ---
 title: "Reviews"
-description: "Research-based looks at routers and mesh systems, built from manufacturer specifications. Nothing here is scored until we have physically tested it."
+description: "Research-based looks at Wi-Fi routers and mesh systems, built from manufacturer specs and docs. Nothing here gets a score until we have physically tested it."
 ---

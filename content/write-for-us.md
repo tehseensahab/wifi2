@@ -1,6 +1,6 @@
 ---
 title: "Write for us"
-description: "Pitch a guest post or sponsored post to WiFi Weekly. What we accept, our standards, how sponsored posts are labeled, and how to pitch."
+description: "Pitch a guest post or sponsored post to WiFi Weekly. What networking topics we accept, our standards, how sponsored posts are labeled and how to pitch."
 layout: static
 updated: 2026-10-15
 ---
