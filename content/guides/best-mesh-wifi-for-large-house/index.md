@@ -34,7 +34,7 @@ This guide is for people with a big or multi-story house who already know a sing
 
 Four things, in this order.
 
-**Backhaul.** This is the connection between mesh units. If you can connect units with Ethernet, the system doesn't need to spend radio capacity relaying your traffic. If you can't, the quality of the wireless link becomes the deciding factor.
+**Backhaul.** This is the connection between mesh units (our [mesh Wi-Fi explainer](/guides/what-is-mesh-wifi/) shows how it works). If you can connect units with Ethernet, the system doesn't need to spend radio capacity relaying your traffic. If you can't, the quality of the wireless link becomes the deciding factor.
 
 **Reach at the far end.** In a large house, the number that matters is how a unit performs in the room farthest from it, not how fast it is beside the router.
 

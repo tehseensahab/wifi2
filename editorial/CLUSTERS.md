@@ -8,9 +8,9 @@ Rules (from the daily prompt):
 - Pick order: focus cluster's pillar if missing; otherwise its highest-value unchecked [ ] supporting topic. Alternate commercial and informational.
 - Mark published rows `[x] <path>`; planned rows `[ ]`. Existing posts are listed under the cluster they most belong to (one cluster each).
 
-**Current focus cluster: 1. Wi-Fi 7 and 6 GHz.** Next pillar to build when that cluster's planned rows thin out: 2. Mesh Wi-Fi (pillar missing).
+**Current focus cluster: 2. Mesh Wi-Fi** (switched 2026-12-14: Wi-Fi 7 has its pillar + 25 supporting posts; the mesh pillar was the biggest gap). Cluster 1 rows stay open for later runs.
 
-## 1. Wi-Fi 7 and 6 GHz (FOCUS)
+## 1. Wi-Fi 7 and 6 GHz
 Head query: "what is wifi 7" / "is wifi 7 worth it"
 
 PILLAR
@@ -54,11 +54,11 @@ SUPPORTING (planned)
 - [ ] MLO vs. band steering vs. Smart Connect (informational; links what-is-band-steering, asus-smart-connect-rules)
 - [ ] Does iPhone support Wi-Fi 7? iPhone Wi-Fi by model (informational; SERP gap 2026-12-09: Apple's deployment table lists Wi-Fi 7 iPhones at 2,400 Mbps / 160 MHz / MCS 11; no top result explains it)
 
-## 2. Mesh Wi-Fi
+## 2. Mesh Wi-Fi (FOCUS)
 Head query: "mesh wifi" / "do I need mesh wifi"
 
 PILLAR
-- [ ] Mesh Wi-Fi explained: how it works, when you need it, how many nodes (planned; best-mesh-wifi-for-large-house is the commercial money page, not the hub)
+- [x] guides/what-is-mesh-wifi (2026-12-14; hub linking every Cluster 2 post; best-mesh-wifi-for-large-house stays the commercial money page)
 
 SUPPORTING (published)
 - [x] guides/best-mesh-wifi-for-large-house (commercial money page)
@@ -97,6 +97,10 @@ SUPPORTING (planned)
 - [ ] Where to place mesh nodes (how-to; maker placement guidance)
 - [ ] eero Pro 7 vs. eero Max 7 (commercial; W50 refresh R3 may cover it as a section first)
 - [ ] TP-Link Deco Wi-Fi 7 lineup compared (commercial; Deco BE US spec pages)
+- [ ] Mesh Wi-Fi roaming: 802.11k/v/r and sticky clients across brands (informational; SERP 2026-12-14: no top result explains client-decided roaming; Apple support 102002; must go deeper than the pillar and device-not-connecting-to-closest-eero)
+- [ ] ISP mesh extenders vs. your own mesh: Xfinity WiFi Extenders, Spectrum/AT&T equivalents (commercial; Xfinity xfi-pods-faqs updated 2026-12-11; gateway-only, not in bridge mode)
+- [ ] Mesh Wi-Fi with an ISP gateway: bridge mode vs. access point mode by brand (how-to; must not repeat bridge-mode-double-nat-own-router, go brand-specific)
+- [ ] Is mesh Wi-Fi worth it? Pros and cons (DROP unless SERP shifts: covered by the pillar's myths/costs sections + wifi-router-vs-mesh)
 
 ## 3. Choosing a router (by home type and plan)
 Head query: "what router should I buy"

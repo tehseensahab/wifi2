@@ -147,6 +147,7 @@ How covers are used:
 | `content/guides/wifi-7-explained/` | [Person at a cafe table holding a smartphone while typing on a laptop](https://unsplash.com/photos/person-using-phone-and-laptop-gUIJ0YszPig) | Austin Distel |
 | `content/guides/wifi-6-vs-wifi-7/` | [Over-the-shoulder view of hands typing on a white laptop with a dark screen (cropped to landscape)](https://unsplash.com/photos/a-man-laying-on-a-couch-using-a-laptop-computer-2sf9fPr5tzU) | Inka Kapturewska |
 | `content/guides/wifi-7-router-devices-wont-connect/` | [Home office desk with a monitor, keyboard, a gray Brother laser printer and a sticker-covered PC case (cropped to 16:9)](https://unsplash.com/photos/a-desk-with-a-computer-and-printer-on-it-5Tebpx2JEr4) | Qi Li |
+| `content/guides/what-is-mesh-wifi/` | [Two-story home entryway with an open wooden staircase, console table and abstract painting](https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-staircase-NIrcsgkU0JA) | Steven Ungermann |
 
 ## Adding a cover for a new post
 
