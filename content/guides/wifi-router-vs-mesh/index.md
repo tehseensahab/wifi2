@@ -32,7 +32,7 @@ The catch is that many people buy mesh before testing whether a cheaper fix work
 
 A router is one box that broadcasts Wi-Fi from one spot. Signal fades with distance and with every wall and floor in the way.
 
-A mesh system is a main unit plus one or more nodes that act as one network. Your phone connects to the closest one, and Tom's Guide notes the system hands your connection off automatically as you move around the house. There's one network name and no manual switching.
+A mesh system is a main unit plus one or more nodes that act as one network. Your phone connects to the closest one, and Tom's Guide notes the system hands your connection off automatically as you move around the house. There's one network name and no manual switching. Our [mesh Wi-Fi explainer](/guides/what-is-mesh-wifi/) covers how the units link up and how devices decide when to switch.
 
 A Wi-Fi extender is a third option. It picks up your router's signal and rebroadcasts it. Tom's Guide says most extenders create a separate network you have to switch to, and they're less capable than mesh satellites. One reviewer of ASUS's ZenWiFi BT10 noted that old-style repeaters suffered a severe drop in bandwidth because they used the same radio to talk to the router and to your devices. Mesh systems with a dedicated link, or an Ethernet cable between units, avoid that.
 

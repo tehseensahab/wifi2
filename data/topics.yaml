@@ -15,6 +15,7 @@
   desc: "Whole-home coverage systems, compared on specs, backhaul and setup."
   meta: "Mesh Wi-Fi guides: how to cover a large or multi-floor home, eero vs Orbi compared on specs, wired vs wireless backhaul, and where to place nodes."
   featured:
+    - "/guides/what-is-mesh-wifi"
     - "/guides/best-mesh-wifi-for-large-house"
     - "/guides/google-nest-wifi-support-status"
     - "/guides/access-point-vs-extender-vs-mesh"

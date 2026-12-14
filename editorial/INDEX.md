@@ -138,3 +138,4 @@ One row per post. Update with every daily run.
 | guides/wifi-7-explained | Wi-Fi 7 Explained: What It Is and Do You Need It? | 2026-12-07 | wifi-6e-7, routers, how-to-fixes | what is wifi 7 |
 | guides/wifi-6-vs-wifi-7 | Wi-Fi 6 vs. Wi-Fi 7: Is It Worth Upgrading Your Router? | 2026-12-09 | wifi-6e-7, routers | wifi 6 vs wifi 7 |
 | guides/wifi-7-router-devices-wont-connect | Devices Won't Connect to a Wi-Fi 7 Router? How to Fix It | 2026-12-11 | wifi-6e-7, how-to-fixes, smart-home-iot | devices won't connect to wifi 7 router |
+| guides/what-is-mesh-wifi | What Is Mesh Wi-Fi? How It Works and When You Need It | 2026-12-14 | mesh-wifi, routers, how-to-fixes | what is mesh wifi |
