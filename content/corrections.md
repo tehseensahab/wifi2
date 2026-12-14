@@ -1,6 +1,6 @@
 ---
 title: "Corrections"
-description: "How to report an error on WiFi Weekly, how we check and fix it, and our public corrections log listing what changed on each article and when."
+description: "How to report an error on WiFi Weekly, how we verify and fix mistakes in our router and Wi-Fi guides, and the public corrections log of what changed and when."
 layout: static
 updated: 2026-10-02
 ---

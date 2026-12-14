@@ -5,6 +5,6 @@
   {{- $t := partial "topic.html" .Data.Term -}}
   {{- if $t }}{{ $title = $t.name }}{{ $desc = cond (ne $t.meta "") $t.meta $t.desc }}{{ end -}}
 {{- end -}}
-{{- if and (eq .Kind "term") (eq .Data.Plural "authors") }}{{ $desc = printf "Router, mesh Wi-Fi and home internet guides and news by %s at %s, each dated, sourced and labeled research-based or explainer." .Title site.Title }}{{ end -}}
+{{- if and (eq .Kind "term") (eq .Data.Plural "authors") }}{{ $desc = printf "Router, mesh Wi-Fi and home internet guides and news by %s at %s, each dated, sourced and clearly labeled research-based or explainer." .Title site.Title }}{{ end -}}
 {{- if not $desc }}{{ $desc = site.Params.description }}{{ end -}}
 {{- return (dict "title" $title "description" $desc) -}}

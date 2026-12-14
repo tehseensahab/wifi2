@@ -1,6 +1,6 @@
 ---
 title: "Editorial policy"
-description: "How WiFi Weekly researches, labels, sources, corrects and pays for what we publish, including sponsored posts."
+description: "How WiFi Weekly researches, labels, sources and corrects its router and Wi-Fi coverage, how tested and research-based reviews differ, and sponsored posts."
 layout: static
 updated: 2026-10-15
 ---
