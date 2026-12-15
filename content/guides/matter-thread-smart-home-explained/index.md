@@ -85,7 +85,7 @@ Thread is a separate network from your Wi-Fi. It needs a **Thread border router*
 
 Using Google Home as the example, Google lists these requirements:
 
-1. **A Matter-enabled hub for Google Home,** such as a Nest speaker or display. Some hubs, including the Nest Hub (2nd gen), Nest Hub Max, Nest Wifi Pro and Google TV Streamer, also work as Thread border routers.
+1. **A Matter-enabled hub for Google Home,** such as a Nest speaker or display. Some hubs, including the Nest Hub (2nd gen), Nest Hub Max, Nest Wifi Pro and Google TV Streamer, also work as Thread border routers. If yours is an older Google router, check its [update status](/guides/google-nest-wifi-support-status/) first.
 2. **IPv6 turned on in your home Wi-Fi router.** Google says IPv6 on the Wi-Fi network lets Matter devices on Thread and Wi-Fi communicate. Our guide to [whether you should enable IPv6](/guides/should-you-enable-ipv6/) shows how to check.
 3. **A phone with Bluetooth Low Energy 4.2 or later,** used to add the device to your network.
 4. **A Matter-certified device.** Google says to look for the Matter logo on the package.

@@ -116,7 +116,7 @@ Netgear says that, in general, end of service "occurs three years after the last
 
 ### Think twice: Google Nest Wifi Pro
 
-Google's policy promises Nest devices automatic security updates for at least five years from the date it starts selling them on the US Google Store. For Nest Wifi Pro, Google lists a release date of October 27, 2022 and a guarantee running until at least October 27, 2027. Buy one today and you get about one year of guaranteed updates, plus the one-year limited warranty listed on Google's US store page. Google may keep updating it after that date, but it has not committed to doing so. Google's spec page also notes that Nest Wifi Pro can't mesh with older Nest Wifi or Google Wifi units, so it won't extend an existing Google network.
+Google's policy promises Nest devices automatic security updates for at least five years from the date it starts selling them on the US Google Store. For Nest Wifi Pro, Google lists a release date of October 27, 2022 and a guarantee running until at least October 27, 2027. Buy one today and you get about one year of guaranteed updates, plus the one-year limited warranty listed on Google's US store page. Google may keep updating it after that date, but it has not committed to doing so. Google's spec page also notes that Nest Wifi Pro can't mesh with older Nest Wifi or Google Wifi units, so it won't extend an existing Google network. For the older models, see our [Google Wifi and Nest Wifi firmware history](/guides/google-nest-wifi-support-status/).
 
 ## How to get more years out of any mesh system
 

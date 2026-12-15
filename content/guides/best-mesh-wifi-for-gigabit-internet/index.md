@@ -97,7 +97,7 @@ Coverage figures are the makers' own estimates; treat them as a rough ceiling, n
 
 If your plan is 1 Gbps or slower, gigabit ports aren't a bottleneck worth paying to remove. **TP-Link Deco X55** is a dual-band Wi-Fi 6 system with three gigabit ports per unit, and TP-Link lists its 5 GHz radio at a 2,402 Mbps link rate using 160 MHz channels. It is the simplest fit for a 1 Gbps plan, especially if you can wire the units together.
 
-**Google Nest Wifi Pro** suits the same plan if you want to manage Wi-Fi in the Google Home app or need a Thread border router for smart-home devices; Google lists one built in. Google's spec page says its two Ethernet ports "support 1 Gbps wired speeds per router," so it will not pass more than gigabit wired. Nest Wifi Pro was listed from $199.99 on the US Google Store on October 24, 2026. Check its update window before buying: our [Nest Wifi replacement guide](/guides/google-nest-wifi-replacement/) covers Google's guaranteed-update date.
+**Google Nest Wifi Pro** suits the same plan if you want to manage Wi-Fi in the Google Home app or need a Thread border router for smart-home devices; Google lists one built in. Google's spec page says its two Ethernet ports "support 1 Gbps wired speeds per router," so it will not pass more than gigabit wired. Nest Wifi Pro was listed from $199.99 on the US Google Store on October 24, 2026. Check its update window before buying: our [Nest Wifi replacement guide](/guides/google-nest-wifi-replacement/) covers Google's guaranteed-update date, and our [Nest Wifi support tracker](/guides/google-nest-wifi-support-status/) lists every recent firmware release.
 
 ### 1 Gbps now, faster later: eero 7
 

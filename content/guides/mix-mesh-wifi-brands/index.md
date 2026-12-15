@@ -97,7 +97,7 @@ ASUS's answer to whether AiMesh works with other brands starts with "No." Within
 
 ### Google Nest Wifi Pro
 
-Google's support page says Nest Wifi Pro "isn't backwards compatible with earlier generations of Nest Wifi or Google Wifi mesh systems," because the older units "don't have compatible hardware to support Wi-Fi 6E." To expand a Nest Wifi Pro network, you add more Nest Wifi Pro units. Owners of older Nest Wifi or Google Wifi can keep expanding with those devices. If you're moving off older Google hardware, our [Nest Wifi replacement guide](/guides/google-nest-wifi-replacement/) covers the options.
+Google's support page says Nest Wifi Pro "isn't backwards compatible with earlier generations of Nest Wifi or Google Wifi mesh systems," because the older units "don't have compatible hardware to support Wi-Fi 6E." To expand a Nest Wifi Pro network, you add more Nest Wifi Pro units. Owners of older Nest Wifi or Google Wifi can keep expanding with those devices, but check [whether your Google Wifi or Nest Wifi still gets firmware updates](/guides/google-nest-wifi-support-status/) before you spend more on them. If you're moving off older Google hardware, our [Nest Wifi replacement guide](/guides/google-nest-wifi-replacement/) covers the options.
 
 ## What about EasyMesh?
 

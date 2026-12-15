@@ -92,7 +92,7 @@ Apple's list is titled as Thread-enabled Apple devices rather than border router
 - **Amazon's Thread versions:** Amazon says its devices "support Thread version 1.1 or 1.3," with only the Echo (4th Gen) listed under 1.1. Its page was last modified on October 22, 2026.
 - **Google's credentials:** Google says Thread credentials are "typically generated and shared automatically," and that on Android they sync to your Google Account by default.
 
-If you're replacing an older Google mesh system and want to keep a border router in the house, our [Nest Wifi replacement guide]({{< relref "/guides/google-nest-wifi-replacement" >}}) covers the options.
+If you're replacing an older Google mesh system and want to keep a border router in the house, our [Nest Wifi replacement guide]({{< relref "/guides/google-nest-wifi-replacement" >}}) covers the options. Not sure you need to replace it yet? Check [which Google Wifi and Nest Wifi models still get updates](/guides/google-nest-wifi-support-status/).
 
 ## Mixing brands: one Thread network or several?
 

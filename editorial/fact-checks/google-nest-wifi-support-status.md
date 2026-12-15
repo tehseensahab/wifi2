@@ -23,3 +23,13 @@ Qualified -> fixed: table row "Nest Wifi (router and point)" -> "Nest Wifi" (Goo
 Not verified -> rewritten: "Google has not announced an end date" -> "security-update table gives no end date"; router-risk statements labeled as our view; WPA3 advice conditioned on router support; "Google's app exposes fewer settings" removed.
 Image: Unsplash "White Google wifi system" by Andres Urena; viewed before use, shows a round white Google Wi-Fi unit with cables, top view. Portrait 2000x3000 cropped to 2000x1050.
 Status: PASS
+
+
+## Upgrade, 2026-12-15 (read in a browser on Google's live pages)
+- Release notes (support.google.com/googlehome/answer/13800967): Nest Wifi Pro 3.78.561416, Dec 10 2026; router 14150.883.1264 and point 1.56.539812, Oct 20 2026; Google Wifi 14150.376.32, Sept 2022.
+- Entries after Sept 2022. Pro: Nov 14 2022, May 15 2023, Oct 2023, Apr 2024, Aug 21 2024, Dec 18 2024, Jul 1 2025, Feb 23 2026, Dec 10 2026 (9, excluding launch). Point: Sept 2023, Oct 21 2024, May 5 2025, Apr 24 2026, Oct 20 2026 (5). Router: Aug 2023, Oct 21 2024, Apr 24 2026, Oct 20 2026 (4). Google Wifi: 0.
+- May and Oct 2023 Pro entries both show 1.63.377847.
+- Security table (answer/10231940): all three rows still "Yes"; dates unchanged.
+- Compare page (answer/6300732): three mesh systems, none Wi-Fi 7.
+- US Google Store: Nest Wifi Pro from $129.99, struck-through $199.99.
+- Not retested: Nest Secure wording, UK spec page.
