@@ -1,5 +1,6 @@
 ---
 title: "Privacy policy"
+seoTitle: "Privacy Policy: Data, Cookies and Ads"
 description: "What information WiFi Weekly collects when you visit, how Google AdSense and Google Analytics use cookies on this site, and the privacy choices you have."
 layout: static
 updated: 2026-10-22

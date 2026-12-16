@@ -1,5 +1,6 @@
 ---
 title: "How we test"
+seoTitle: "How We Test Routers and Mesh Wi-Fi Systems"
 description: "The method WiFi Weekly will use when we physically test routers and mesh systems: wired baseline, speed by room, latency under load, backhaul and setup."
 layout: static
 updated: 2026-10-02

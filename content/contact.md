@@ -1,5 +1,6 @@
 ---
 title: "Contact"
+seoTitle: "Contact the Editor: Tips and Corrections"
 description: "Contact WiFi Weekly at editorial@wifiweekly.com to send a news tip, report an error in an article, ask a home networking question, or reach the editor."
 layout: static
 updated: 2026-10-02

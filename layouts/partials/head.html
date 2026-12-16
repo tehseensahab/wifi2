@@ -1,6 +1,8 @@
 {{- $m := partial "meta.html" . -}}
 {{- $isArticle := and .IsPage (in (slice "reviews" "news" "guides" "deals") .Section) -}}
-{{- $title := cond .IsHome (site.Params.homeTitle | default (printf "%s: %s" site.Title site.Params.tagline)) (printf "%s | %s" $m.title site.Title) -}}
+{{- $title := cond .IsHome (site.Params.homeTitle | default (printf "%s: %s" site.Title site.Params.tagline)) (printf "%s | %s" $m.seoTitle site.Title) -}}
+{{- /* Drop the brand suffix when the full title would run past 65 characters. */ -}}
+{{- if and (not .IsHome) (gt (strings.RuneCount $title) 65) }}{{ $title = $m.seoTitle }}{{ end -}}
 {{- $iso := "2006-01-02T15:04:05Z07:00" -}}
 {{- /* Share image: page cover, else optional site default. Always 1200x630. */ -}}
 {{- $img := "" -}}
