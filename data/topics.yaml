@@ -2,6 +2,7 @@
 # `topics` front matter value (Deals is a section, so its url is /deals/).
 - slug: routers
   name: Routers
+  seoTitle: "Home Router Guides: Buying, Setup, Settings"
   icon: router
   desc: "Best picks, reviews, and setup help for home routers."
   meta: "Home router guides from WiFi Weekly: what to buy for your home and internet plan, owning vs renting ISP gear, and which router settings to turn on or turn off."
@@ -11,6 +12,7 @@
     - "/guides/what-is-band-steering"
 - slug: mesh-wifi
   name: Mesh WiFi
+  seoTitle: "Mesh Wi-Fi Guides: Buying, Setup, Placement"
   icon: mesh
   desc: "Whole-home coverage systems, compared on specs, backhaul and setup."
   meta: "Mesh Wi-Fi guides: how to cover a large or multi-floor home, eero vs Orbi compared on specs, wired vs wireless backhaul, and where to place your mesh nodes."
@@ -64,6 +66,7 @@
     - "/guides/best-wifi-router-for-large-house"
 - slug: how-to-fixes
   name: How-To & Fixes
+  seoTitle: "How to Fix Wi-Fi: Step-by-Step Guides"
   icon: wrench
   desc: "Troubleshooting, speed tests, and dead-zone fixes."
   meta: "Step-by-step WiFi fixes: slow WiFi, dropping connections, dead zones, changing Wi-Fi channels and DNS, port forwarding, and how to safely reset your router."

@@ -1,5 +1,6 @@
 ---
 title: "Corrections"
+seoTitle: "Corrections Policy and Public Log"
 description: "How to report an error on WiFi Weekly, how we verify and fix mistakes in our router and Wi-Fi guides, and the public corrections log of what changed and when."
 layout: static
 updated: 2026-10-02
