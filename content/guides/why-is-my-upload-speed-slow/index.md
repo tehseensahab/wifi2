@@ -1,7 +1,8 @@
 ---
-title: "Why Is My Upload Speed So Slow? Causes and Fixes"
+title: "Why Is My Upload Speed So Slow When Download Is Fast?"
 date: 2026-10-19
-description: "Slow upload is often built into your plan, especially on cable and 5G home internet. Here's how to check, how to test properly, and what to fix at home."
+lastmod: 2026-12-17
+description: "Upload is usually slow because your plan is built that way, mostly on cable and 5G. How to tell if it's your plan, your Wi-Fi or your provider."
 authors: ["Tehseen Arbab"]
 topics: ["internet-plans-isps", "how-to-fixes"]
 tags: ["upload-speed", "speed-test", "cable-internet", "fiber", "5g-home-internet", "troubleshooting"]
@@ -15,6 +16,8 @@ takeaways:
   - "Test with a wired computer and any VPN turned off. If the wired result matches your plan but Wi-Fi doesn't, the bottleneck is in your home network."
   - "Cameras and backups add up. Ring's guidance is about 2 Mbps of upload per 1080p camera and 15 Mbps per 4K camera."
 faq:
+  - q: "Why is my upload speed so slow?"
+    a: "Most often because your plan includes far less upload than download, which is normal on cable and 5G home internet. Run a wired test with any VPN off. If it matches your plan, the plan is the limit. If only Wi-Fi is slow, the problem is in your home. If the wired test falls well short, contact your provider."
   - q: "Why is my upload speed so much lower than my download speed?"
     a: "Usually because your plan is built that way. Many cable and 5G home internet plans have much lower upload than download speeds: T-Mobile, for example, lists typical 5G Home Internet uploads of 12 to 55 Mbps. On cable, CableLabs lists DOCSIS 3.1 upstream capacity at 1 to 2 Gbps, shared across many homes, versus up to 6 Gbps for DOCSIS 4.0. Fiber plans are often symmetrical; AT&T says its fiber delivers equal upload and download speeds."
   - q: "What is a good upload speed?"
@@ -55,6 +58,13 @@ sources:
 ---
 
 Upload speed is usually slow because your internet plan was built that way. Many cable and 5G home internet plans send data far more slowly than they receive it; fiber plans are more often symmetrical, with equal upload and download speeds. So the first step is to find your plan's upload figure. If a wired speed test matches it, your connection is working as sold, and the fix is a different plan or less competition for the upload you have. If a wired test falls well short, the problem is your equipment or your provider.
+
+| What you see | Likely cause | What to do |
+|---|---|---|
+| Wired upload matches your plan | The plan's upload is low by design | Cut competing uploads, or change plan |
+| Wired is fine, Wi-Fi is slow | Signal, band or router placement | Move closer, change band, or wire the device |
+| Wired upload is far below your plan | Equipment or the provider's network | Restart the modem, then contact your provider |
+| Slow only with a VPN on | The VPN's route | Test with it off, or change VPN server |
 
 Upload is the data you send: your camera on a video call, photos backing up to the cloud, a live stream, footage from security cameras. Download is the data you receive. This guide covers how to tell which kind of "slow upload" you have and what to do about each. It draws on provider, FCC and manufacturer documentation.
 

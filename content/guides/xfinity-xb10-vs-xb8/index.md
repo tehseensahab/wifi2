@@ -1,6 +1,7 @@
 ---
 title: "Xfinity XB10 vs. XB8 (and XB9): Which Gateway Fits You?"
 date: 2026-11-12T05:00:00Z
+lastmod: 2026-12-17
 description: "Xfinity XB10 vs. XB8: the XB10 has Wi-Fi 7, DOCSIS 4.0 and two 10 Gbps ports; the XB8 is Wi-Fi 6E, rated 2.5 Gbps, with Voice battery backup capability."
 authors: ["Tehseen Arbab"]
 topics: ["internet-plans-isps", "wifi-6e-7", "routers"]
@@ -15,6 +16,10 @@ takeaways:
   - "If you have Xfinity Voice and want battery backup for your phone line, note that Xfinity lists battery backup capability for the XB8 but not the XB10."
   - "All three work with the Xfinity Pro WiFi Extender. Renters can check upgrade options at xfinity.com/equipmentupdate."
 faq:
+  - q: "Is the Xfinity XB9 a modem or a router?"
+    a: "Both in one box. Xfinity calls the XB9 a DOCSIS 3.1 Wi-Fi 7 gateway: it connects to the cable line like a modem and runs your home Wi-Fi like a router. The XB8 and XB10 are gateways too."
+  - q: "Which port on the XB10 is the fastest?"
+    a: "The XB10 has four Ethernet ports, and two of them are rated at 10 Gbps. The other two are 1 Gbps. Plug your fastest wired device or your own mesh system into a 10 Gbps port."
   - q: "How do I know which Xfinity gateway I have?"
     a: "Xfinity says to check the label on the bottom of the gateway, the Devices page on xfinity.com, or the Xfinity app. Model numbers help too: the XB8 is CGM4981COM, the XB9 is CWA438TCOM, and the XB10 is SG417DBCT, CGM601TCOM or CGM601TCM."
   - q: "Is the XB10 faster than the XB8?"
@@ -54,7 +59,7 @@ sources:
 
 **The Xfinity XB10 is the gateway to want if your plan is faster than 1 Gbps, you have wired devices with multi-gig ports, or you own Wi-Fi 7 phones and laptops; on plans of 1 Gbps or slower, the Wi-Fi 6E XB8's lower ceiling matters less.** Xfinity rates the XB10 at 10 Gbps maximum throughput with two 10 Gbps Ethernet ports, and the XB8 at 2.5 Gbps. A third model, the XB9, is a Wi-Fi 7 gateway on DOCSIS 3.1 with no phone port, which matters if you have Xfinity Voice.
 
-This is a research-based guide built from Xfinity and Comcast pages checked on November 12, 2026. We haven't tested these gateways, and the speed figures below are Xfinity's ratings, not measurements.
+This is a research-based guide built from Xfinity and Comcast pages checked on November 12, 2026, with the gateway specs re-checked on December 17, 2026. We haven't tested these gateways, and the speed figures below are Xfinity's ratings, not measurements.
 
 ## XB10 vs. XB9 vs. XB8 at a glance
 
@@ -69,6 +74,26 @@ This is a research-based guide built from Xfinity and Comcast pages checked on N
 | Voice battery backup capability | No | No phone port | Yes |
 
 Source: Xfinity's gateway overview page, last modified October 29, 2026. "Maximum data throughput" is a device rating, not your plan speed; in our view, Wi-Fi speeds to any single device will typically be lower. The XB9's figure is listed as network bandwidth, not a throughput rating.
+
+## Xfinity XB10 specs
+
+| Spec | XB10 |
+|---|---|
+| Model numbers | SG417DBCT, CGM601TCOM, CGM601TCM |
+| What it is | Modem and Wi-Fi router in one box (a gateway) |
+| Wi-Fi | Wi-Fi 7 (802.11be) |
+| Wi-Fi bands | Tri-band: 2.4, 5 and 6 GHz |
+| Cable standard | DOCSIS 4.0 |
+| Maximum throughput (Xfinity's rating) | 10 Gbps |
+| Ethernet ports | Four: two 10 Gbps and two 1 Gbps |
+| Phone ports | One |
+| Battery backup for Xfinity Voice | No |
+
+**Which XB10 port should you use?** Put the device that moves the most data on a 10 Gbps port: a multi-gig PC, a network storage drive, or the main unit of your own mesh system. Consoles, TVs and printers are fine on the 1 Gbps ports. A link runs at the speed of its slower end, so a 1 Gbps device gains nothing from the faster port.
+
+## Is the Xfinity XB9 a modem or a router?
+
+It is both. Xfinity describes the XB9 as a DOCSIS 3.1 Wi-Fi 7 gateway, so it does the modem's job and the router's job. You don't need a separate modem with it. If you want to use your own router instead, see [bridge mode and double NAT](/guides/bridge-mode-double-nat-own-router/). For the basics, read [modem vs. router vs. gateway](/guides/modem-vs-router-vs-gateway/).
 
 ## How to tell which gateway you have
 
@@ -117,7 +142,7 @@ Yes. Xfinity says "the Xfinity Pro WiFi Extender works with Xfinity Gateways XB8
 
 | Important claim | Source | Status |
 |---|---|---|
-| XB10, XB9, XB8 model numbers, Wi-Fi standard, ports, throughput ratings | [Xfinity gateway overview](https://www.xfinity.com/support/articles/about-the-wireless-gateway) | Verified |
+| XB10, XB9, XB8 model numbers, Wi-Fi standard, bands, ports, throughput ratings | [Xfinity gateway overview](https://www.xfinity.com/support/articles/about-the-wireless-gateway) | Verified; re-checked December 17, 2026 |
 | XB10 combines DOCSIS 4.0 and Wi-Fi 7; XB9 is DOCSIS 3.1 Wi-Fi 7 | [Xfinity gateway overview](https://www.xfinity.com/support/articles/about-the-wireless-gateway) | Verified |
 | XB9 has no phone port and can't be used with Xfinity Voice | [Xfinity gateway overview](https://www.xfinity.com/support/articles/about-the-wireless-gateway) | Verified |
 | Voice battery backup capability: XB8 yes, XB10 no | [Xfinity gateway overview](https://www.xfinity.com/support/articles/about-the-wireless-gateway) | Verified |
