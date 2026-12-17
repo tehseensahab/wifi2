@@ -1,29 +1,24 @@
-# Keyword batch, December 2026 (written 2026-12-17, not scheduled)
+# Keyword batch, December 2026
 
-Daily runs: do not merge this branch or publish these drafts unless the owner asks. The publishing schedule is decided separately.
+Approved by the owner on 2026-12-17. The six guides are future-dated and go live with the daily rebuild. They are extra to the Mon/Wed/Fri article, which carries on as normal. Do not write a second page on these topics.
 
-## Suggested order
+| Date | Page |
+|---|---|
+| On merge | Refreshes: guides/eero-7-vs-eero-pro-7-vs-eero-max-7 (W50 item R3), guides/best-mesh-wifi-for-starlink, guides/best-travel-router |
+| 2026-12-19 | guides/router-for-spectrum |
+| 2026-12-22 | guides/spectrum-wifi-extender |
+| 2026-12-26 | guides/ps5-ethernet-cable |
+| 2026-12-29 | guides/starlink-mini-vs-standard |
+| 2027-01-02 | guides/starlink-cost |
+| 2027-01-05 | guides/smart-home-hub |
 
-| Order | Page | Type | Target keyword | Re-check on publish day |
-|---|---|---|---|---|
-| 1 | guides/eero-7-vs-eero-pro-7-vs-eero-max-7 | Refresh (W50 item R3) | eero pro 7 vs max 7 | eero.com prices; the page still shows 19 Oct prices |
-| 2 | guides/router-for-spectrum | New | router for spectrum | Advanced WiFi price and what each plan includes |
-| 3 | guides/spectrum-wifi-extender | New | spectrum wifi extender | $5 price; who gets the Wi-Fi 7 version |
-| 4 | guides/starlink-mini-vs-standard | New | starlink mini vs standard | Mini price (promo); V5 availability |
-| 5 | guides/starlink-cost | New | cost of starlink, starlink plans | Every price. Remove the holiday promotion after 26 Dec 2026 |
-| 6 | guides/ps5-ethernet-cable | New | ethernet cable for ps5 | Nothing time-sensitive |
-| 7 | guides/best-mesh-wifi-for-starlink | Refresh | starlink mesh nodes | Router Mini coverage figure |
-| 8 | guides/smart-home-hub | New | smart home hub | Platform hub lists |
-| 9 | guides/best-travel-router | Refresh | travel router, unifi travel router | UTR price and stock |
+## Re-check if a run has time
 
-## How to publish one
+- router-for-spectrum, spectrum-wifi-extender: Advanced WiFi $10 and extender $5 prices (checked 2026-12-17).
+- starlink-mini-vs-standard, starlink-cost: Mini price, Roam prices, reported Residential prices (checked 2026-12-17).
+- eero comparison: eero.com prices are from 2026-10-19; the site returned none on 2026-12-17.
 
-1. Take the page's folder from this branch. For a new page, remove `draft: true` and set `date` to the publish day. For a refresh, set `lastmod`.
-2. Do the re-check in the table.
-3. Take the matching link sentence added to an existing guide. Links to drafts show as plain text until the page is live, so they are safe to merge early.
+## Source limits
 
-## Source limits to know about
-
-- spectrum.net support pages returned 403 to our connection. Two claims rely on a search index copy and are marked Qualified.
-- starlink.com shows no national Residential price. List prices and ranges come from news reports and a price tracker, and are marked Qualified.
-- eero.com did not return prices on 17 Dec 2026, so the October prices keep their date.
+- spectrum.net support pages returned 403; those claims rely on a search index copy and are marked Qualified.
+- starlink.com shows no national Residential price; list prices and ranges are reported figures, marked Qualified.

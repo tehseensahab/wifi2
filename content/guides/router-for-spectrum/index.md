@@ -1,7 +1,6 @@
 ---
 title: "Router for Spectrum: Can You Use Your Own, and Which Kind?"
-date: 2026-12-17T05:00:00Z
-draft: true
+date: 2026-12-19T05:00:00Z
 description: "Yes, you can use your own router for Spectrum internet. What ports and Wi-Fi it needs for each plan, what you give up, and when it saves money."
 authors: ["Tehseen Arbab"]
 topics: ["routers", "internet-plans-isps"]

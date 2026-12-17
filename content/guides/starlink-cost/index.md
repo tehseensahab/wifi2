@@ -1,7 +1,6 @@
 ---
 title: "Starlink Cost in the US: Plans, Kit Prices and Extra Fees"
-date: 2026-12-17T05:00:00Z
-draft: true
+date: 2027-01-02T05:00:00Z
 description: "How much Starlink costs in the US: home plans priced by address, Roam plans from $55 a month, the kit, the demand surcharge and other fees."
 authors: ["Tehseen Arbab"]
 topics: ["internet-plans-isps"]
@@ -49,9 +48,6 @@ sources:
   - title: "How does pausing service work?"
     publisher: "Starlink Help Center"
     url: "https://starlink.com/support/article/37bb3b47-9525-7224-5f0a-6d016ce26975"
-  - title: "Holiday Residential Service Promotion"
-    publisher: "Starlink Help Center"
-    url: "https://starlink.com/support/article/dc3df3ec-0dd8-070f-5671-94d88e8bbf9e"
   - title: "What is the 12-Month Residential Service Option?"
     publisher: "Starlink Help Center"
     url: "https://starlink.com/support/article/3a6a481b-f039-c82d-fa60-9a41fca1d1cb"
@@ -135,7 +131,7 @@ Service only, at the reported list prices and with no promotion:
 
 Add your kit, shipping, taxes and any demand surcharge.
 
-**Current promotion:** Starlink is offering new Residential customers in select areas 50% off service for the first six months if they sign up by December 26, 2026. The discount covers service, not hardware, and the standard price applies afterward.
+Starlink runs limited-time offers for new customers. A discount on service may not cover the hardware, and the standard price applies once it ends.
 
 ## Is Starlink worth the cost?
 
@@ -167,7 +163,6 @@ It is easiest to justify where the alternatives are slow or don't exist.
 | When the demand surcharge applies and is refunded | [Starlink Help Center](https://starlink.com/support/article/63d885d3-c269-21f9-69d6-3ed1b2fd18e9) | Verified December 17, 2026 |
 | Surcharge up to about $1,500 | [Starlink invoice glossary](https://starlink.com/vc/support/article/28dcd007-a077-99d1-353b-8f1cc5fde1cd) | Qualified: read in a non-US edition of the page |
 | Standby Mode up to 500 Kbps for a small fee | [Starlink Help Center](https://starlink.com/support/article/37bb3b47-9525-7224-5f0a-6d016ce26975) | Verified; Starlink doesn't state the amount there |
-| 50% off for six months, sign-up by December 26, 2026 | [Starlink Help Center](https://starlink.com/support/article/dc3df3ec-0dd8-070f-5671-94d88e8bbf9e) | Verified; select areas, new customers |
 | Yearly totals | Our arithmetic: monthly price x 12 | Verified calculation |
 
 ## Bottom line

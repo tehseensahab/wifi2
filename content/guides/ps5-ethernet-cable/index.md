@@ -1,7 +1,6 @@
 ---
 title: "Ethernet Cable for PS5: Cat 5e, Cat 6 or Cat 8?"
-date: 2026-12-17T05:00:00Z
-draft: true
+date: 2026-12-26T05:00:00Z
 description: "The PS5 has a 1 Gbps Ethernet port, so a Cat 5e or Cat 6 cable is all it needs. What length to buy, how to connect it, and why Cat 8 won't help."
 authors: ["Tehseen Arbab"]
 topics: ["gaming-streaming", "how-to-fixes"]

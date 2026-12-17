@@ -1,7 +1,6 @@
 ---
 title: "Smart Home Hub: Do You Need One, and Which Type?"
-date: 2026-12-17T05:00:00Z
-draft: true
+date: 2027-01-05T05:00:00Z
 description: "You need a hub for smart home devices that use Zigbee, Z-Wave or Thread, and for Matter in Google Home. Wi-Fi devices usually don't. How to tell."
 authors: ["Tehseen Arbab"]
 topics: ["smart-home-iot"]

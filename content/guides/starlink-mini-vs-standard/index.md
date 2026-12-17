@@ -1,7 +1,6 @@
 ---
 title: "Starlink Mini vs. Standard: Which Kit Do You Need?"
-date: 2026-12-17T05:00:00Z
-draft: true
+date: 2026-12-29T05:00:00Z
 description: "Starlink Mini vs. Standard compared on size, power, Wi-Fi coverage, plans and price. Mini suits travel and backup; Standard suits a full-time home."
 authors: ["Tehseen Arbab"]
 topics: ["internet-plans-isps", "gaming-streaming"]

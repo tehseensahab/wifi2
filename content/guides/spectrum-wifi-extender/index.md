@@ -1,7 +1,6 @@
 ---
 title: "Spectrum WiFi Extender: Pay $5 a Month or Buy Your Own?"
-date: 2026-12-17T05:00:00Z
-draft: true
+date: 2026-12-22T05:00:00Z
 description: "A Spectrum WiFi extender costs $5 a month each and works with Advanced WiFi. What that adds up to, and when your own mesh or extender is the better buy."
 authors: ["Tehseen Arbab"]
 topics: ["mesh-wifi", "internet-plans-isps"]
