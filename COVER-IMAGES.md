@@ -148,6 +148,12 @@ How covers are used:
 | `content/guides/wifi-6-vs-wifi-7/` | [Over-the-shoulder view of hands typing on a white laptop with a dark screen (cropped to landscape)](https://unsplash.com/photos/a-man-laying-on-a-couch-using-a-laptop-computer-2sf9fPr5tzU) | Inka Kapturewska |
 | `content/guides/wifi-7-router-devices-wont-connect/` | [Home office desk with a monitor, keyboard, a gray Brother laser printer and a sticker-covered PC case (cropped to 16:9)](https://unsplash.com/photos/a-desk-with-a-computer-and-printer-on-it-5Tebpx2JEr4) | Qi Li |
 | `content/guides/what-is-mesh-wifi/` | [Two-story home entryway with an open wooden staircase, console table and abstract painting](https://unsplash.com/photos/a-living-room-filled-with-furniture-and-a-staircase-NIrcsgkU0JA) | Steven Ungermann |
+| `content/guides/router-for-spectrum/` | [Living room with a gray sectional sofa, small TV and fireplace](https://unsplash.com/photos/living-room-set-with-green-dumb-cane-plant-R-LK3sqLiBw) | Outsite Co |
+| `content/guides/spectrum-wifi-extender/` | [Modern two-story house at dusk with lit windows](https://unsplash.com/photos/landscape-photo-of-2-storey-house-yFV39g6AZ5o) | Stephan Bechert |
+| `content/guides/starlink-mini-vs-standard/` | [Motorhome beside a lake between mountains at dusk](https://unsplash.com/photos/camper-van-by-a-serene-lake-with-mountains-at-dusk-wQkV4QjmnCA) | danielsan |
+| `content/guides/starlink-cost/` | [Weathered white farmhouse with a silo in snow](https://unsplash.com/photos/an-old-house-with-a-satellite-dish-on-top-of-it-UIHOQN2Cjlk) | Roger Starnes Sr |
+| `content/guides/ps5-ethernet-cable/` | [PS5 console and DualSense controller on a wooden table (portrait, cropped)](https://unsplash.com/photos/a-playstation-5-console-with-a-controller-mth7yBmBQ84) | User_Pascal |
+| `content/guides/smart-home-hub/` | [Phone, smart bulbs and camera joined by dotted lines](https://unsplash.com/photos/a-cell-phone-is-connected-to-a-light-switch-We56jns_zLE) | Jakub Żerdzicki |
 
 ## Adding a cover for a new post
 

@@ -131,6 +131,8 @@ Bypass mode will not get around carrier-grade NAT. If you need inbound connectio
 
 Any router or mesh system that takes an Ethernet internet connection can sit behind Starlink. For picks by home size and setup, see our guide to the [best mesh Wi-Fi for Starlink]({{< relref "/guides/best-mesh-wifi-for-starlink" >}}). If you are covering a big home, the [best mesh Wi-Fi for a large house]({{< relref "/guides/best-mesh-wifi-for-large-house" >}}) guide compares systems by layout.
 
+Still choosing a kit or plan? See [Starlink Mini vs. Standard](/guides/starlink-mini-vs-standard/) and [what Starlink costs](/guides/starlink-cost/).
+
 ## Fact-check notes
 
 | Important claim | Source | Verification |
