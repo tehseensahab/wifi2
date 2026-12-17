@@ -1,7 +1,8 @@
 ---
 title: "Best Travel Routers in 2026: Picks by How You Travel"
 date: 2026-10-18
-description: "A research-based guide to five travel routers sold in the US, matched to hotel Wi-Fi, VPN use, cellular backup and ASUS home networks, with what the FCC's router rule means for buyers."
+lastmod: 2026-12-17
+description: "Six travel routers sold in the US, matched to hotel Wi-Fi, VPN use, 5G backup, and UniFi or ASUS home networks, plus what the FCC rule means."
 authors: ["Tehseen Arbab"]
 topics: ["routers", "security-privacy"]
 tags: ["travel-router", "gl-inet", "asus", "hotel-wifi", "vpn", "fcc", "buying-guide"]
@@ -25,7 +26,20 @@ faq:
     a: "Usually. GL.iNet's routers have a login mode for public hotspots and can copy (clone) your phone's Wi-Fi address. Some hotels with strict verification may still block it; GL.iNet suggests asking staff to approve the router's factory address."
   - q: "Is public Wi-Fi unsafe without a VPN?"
     a: "The FTC says connecting through public Wi-Fi is usually safe because most sites and apps encrypt traffic. A VPN adds privacy from the network operator but doesn't protect you from a scam website."
+  - q: "Is the UniFi Travel Router worth it?"
+    a: "Mainly if you already run UniFi at home, because it can copy your home Wi-Fi settings and connect back to your network. It works without a UniFi account, but it is limited to Wi-Fi 5 and gigabit ports."
 sources:
+  - title: "UniFi Travel Router (US store)"
+    publisher: "Ubiquiti"
+    url: "https://store.ui.com/us/en/products/utr"
+    date: 2026-12-17
+  - title: "Travel in Style. UniFi style. UniFi Travel Router."
+    publisher: "Ubiquiti"
+    url: "https://blog.ui.com/article/travel-in-style-unifi-style-unifi-travel-router"
+  - title: "Ubiquiti UTR UniFi Travel Router Review"
+    publisher: "Dong Knows Tech"
+    url: "https://dongknows.com/ubiquiti-utr-unifi-travel-router-review"
+    date: 2026-01-25
   - title: "Public Safety and Homeland Security Bureau Announces Addition of Routers Produced in Foreign Countries to FCC Covered List (DA 26-278)"
     publisher: "FCC Public Safety and Homeland Security Bureau"
     url: "https://docs.fcc.gov/public/attachments/DA-26-278A1.pdf"
@@ -80,9 +94,9 @@ sources:
     date: 2025-09-10
 ---
 
-For most people, a good starting point is a small, USB-C-powered model like the GL.iNet Beryl AX (GL-MT3000) or its Wi-Fi 7 successor, the Beryl 7 (GL-MT3600BE). Pick the Beryl 7 if you run a VPN, the Mudi 7 (GL-E5800) if you need built-in 5G, and the ASUS RT-BE58 Go if your home network is already ASUS. All five are sold in the US by their makers or major US retailers, though stock varies.
+For most people, a good starting point is a small, USB-C-powered model like the GL.iNet Beryl AX (GL-MT3000) or its Wi-Fi 7 successor, the Beryl 7 (GL-MT3600BE). Pick the Beryl 7 if you run a VPN, the Mudi 7 (GL-E5800) if you need built-in 5G, and the ASUS RT-BE58 Go if your home network is already ASUS. If your home network runs on UniFi, look at the UniFi Travel Router. All six are sold in the US by their makers or major US retailers, though stock varies.
 
-This is a research-based guide. We have not tested these routers. The picks come from manufacturer spec sheets, FCC records and setup documentation, matched to specific needs. We don't list prices because they change often and stock was patchy when we checked.
+This is a research-based guide. We have not tested these routers. The picks come from manufacturer spec sheets, FCC records and setup documentation, matched to specific needs. We list a price only where we confirmed it on the maker's US store.
 
 ## What a travel router does
 
@@ -123,6 +137,7 @@ The practical rule: buy a model that is already authorized and on sale in the US
 | Fast VPN on every device | GL.iNet Beryl 7 (GL-MT3600BE) | GL.iNet's fastest listed VPN speeds of these models; Wi-Fi 7; two 2.5G ports |
 | On-device status and controls | GL.iNet Slate 7 (GL-BE3600) | Touchscreen, two 2.5G ports, Wi-Fi 7 |
 | Internet where there's no Wi-Fi | GL.iNet Mudi 7 (GL-E5800) | Built-in 5G modem, battery, tri-band Wi-Fi 7 |
+| A match for a UniFi home network | UniFi Travel Router (UTR) | Copies your home Wi-Fi setup and connects back to it; 89 g; Wi-Fi 5 |
 | A match for an ASUS home network | ASUS RT-BE58 Go | AiMesh node support and ASUSWRT software; ASUS says its router line has Conditional Approval |
 
 ## The models, by need
@@ -161,6 +176,16 @@ GL.iNet claims "up to 13.5hrs" of battery life but doesn't say under what condit
 
 **Best for:** RVs, road trips and remote work where hotel or rental Wi-Fi isn't available or reliable. It's overkill if you only stay in hotels.
 
+### UniFi Travel Router (UTR): a match for a UniFi home network
+
+Ubiquiti's UniFi Travel Router is the smallest router here, at 89 g. Its main appeal is for people who already run UniFi at home. Ubiquiti says you can bind it to a UniFi site so it sets up your Wi-Fi and Teleport, its remote-access VPN, automatically. Your devices then join the same network name they use at home.
+
+You don't have to own UniFi gear. Ubiquiti's US store says no UniFi account is required, that it works as a stand-alone device, and that WireGuard VPN is supported. It listed the router at $79 on December 17, 2026, without showing stock. A Long-Range version with a foldable antenna is listed at $99.
+
+The trade-off is speed. The UTR is limited to Wi-Fi 5 and has two 1 Gbps Ethernet ports. In a January 2026 review, Dong Knows Tech measured Wi-Fi that was most often under 200 Mbps and found its range the shortest of the travel routers it had reviewed. That is still enough for most hotel connections. It has no battery or cellular modem, and the power adapter isn't included.
+
+**Best for:** UniFi owners who want their home network on the road. Others get faster Wi-Fi from the Beryl models.
+
 ### ASUS RT-BE58 Go: a match for an ASUS home network
 
 The RT-BE58 Go is ASUS's Wi-Fi 7 travel router, announced August 5, 2025. It has the same 688 Mbps and 2,882 Mbps link rates as the GL.iNet Wi-Fi 7 models, a 2.5G WAN port and a 1G LAN port, a USB-A port for phone tethering, and USB-C power. ASUS lists it at 232 g.
@@ -179,6 +204,7 @@ Wi-Fi figures are each maker's listed maximum link rates per band, not real-worl
 | GL.iNet Beryl 7 (GL-MT3600BE) | Wi-Fi 7, dual-band | 688 / 2,882 | 2x 2.5G | Up to 1,100 Mbps | 205 g |
 | GL.iNet Slate 7 (GL-BE3600) | Wi-Fi 7, dual-band | 688 / 2,882 | 2x 2.5G | Up to 490 Mbps | 295 g |
 | GL.iNet Mudi 7 (GL-E5800) | Wi-Fi 7, tri-band, plus 5G | 688 / 2,882 / 5,764 | 1x 2.5G | 600+ Mbps | 300 g |
+| UniFi Travel Router (UTR) | Wi-Fi 5, dual-band | 300 / 866 | 2x 1G | Not published | 89 g |
 | ASUS RT-BE58 Go | Wi-Fi 7, dual-band | 688 / 2,882 | 2.5G WAN, 1G LAN | Not published | 232 g |
 
 Wi-Fi 7 helps most when your laptop and phone also support it and the connection feeding the router is fast. If the hotel's connection is slower than your Wi-Fi link, the hotel sets the limit, whichever Wi-Fi standard you use. Our [Wi-Fi 6E vs. Wi-Fi 7 guide]({{< relref "/guides/wifi-6e-vs-wifi-7" >}}) explains when the newer standard pays off.
@@ -212,6 +238,8 @@ A travel router connects to networks you don't control, so firmware updates matt
 | ASUS consumer router portfolio has Conditional Approval | [ASUS, September 14, 2026](https://press.asus.com/news/press-releases/asus-fcc-approval-wifi-8-router-supply/) | Qualified: company statement |
 | FCC grant dates: MT3000 January 19, 2023; MT3600BE December 24, 2025; E5800 February 13, 2026 | FCC equipment authorization records for 2AFIW-MT3000, 2AFIW-MT3600BE and 2AFIW-E5800, via the [fccid.io](https://fccid.io/2AFIW) mirror | Verified |
 | Model specs, link rates and VPN figures | GL.iNet spec pages for [Beryl AX](https://www.gl-inet.com/en-us/products/gl-mt3000), [Slate 7](https://www.gl-inet.com/products/gl-be3600/), [Mudi 7](https://www.gl-inet.com/en-us/products/gl-e5800); [Beryl 7 datasheet](https://static.gl-inet.com/www/images/products/datasheet/mt3600be_datasheet_20260213.pdf); [ASUS RT-BE58 Go specs](https://www.asus.com/networking-iot-servers/wifi-7/all-series/rt-be58-go/techspec/) | Verified as manufacturer figures, not independently tested |
+| UniFi Travel Router: $79, no account required, stand-alone mode, WireGuard | [Ubiquiti US store](https://store.ui.com/us/en/products/utr) | Verified December 17, 2026; stock not shown |
+| UniFi Travel Router: link rates, measured speeds and range | [Dong Knows Tech, January 25, 2026](https://dongknows.com/ubiquiti-utr-unifi-travel-router-review) | Qualified: one reviewer's tests |
 | Captive-portal steps and login-mode warning | [GL.iNet Docs, August 24, 2026](https://docs.gl-inet.com/router/en/4/faq/connect_to_a_hotspot_with_captive_portal/) | Verified |
 | Public Wi-Fi is usually safe because of encryption | [FTC Consumer Advice](https://consumer.ftc.gov/node/298664) | Verified |
 
