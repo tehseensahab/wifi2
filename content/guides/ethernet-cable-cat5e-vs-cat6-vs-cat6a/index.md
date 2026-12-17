@@ -136,6 +136,8 @@ Only if the cable was the bottleneck. Replacing Cat 5e with Cat 6A on a 500 Mbps
 
 A damaged or badly made cable is different. A link that should run at 1 Gbps but connects at 100 Mbps can point to a faulty cable or plug, and swapping it is a cheap test. If wired speed is fine and wireless is slow, the cable isn't the issue; see [why Wi-Fi can be slow when your internet is fast]({{< relref "/guides/wifi-slow-but-internet-fast" >}}).
 
+Wiring a console? Our guide to the right [Ethernet cable for PS5](/guides/ps5-ethernet-cable/) covers the port speed and setup steps.
+
 ## Fact-check notes
 
 | Important claim | Source | Verification |

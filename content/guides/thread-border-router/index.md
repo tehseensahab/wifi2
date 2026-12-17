@@ -102,6 +102,8 @@ The Thread Group says Thread 1.4, released in September 2024, "allows device man
 
 The practical advice: if you're starting out, keep your Thread devices in one ecosystem's app where you can, and add border routers from that same ecosystem.
 
+Not sure you need a hub of any kind? Start with [do you need a smart home hub?](/guides/smart-home-hub/)
+
 ## Sources and verification
 
 | Important claim | Source | Status |

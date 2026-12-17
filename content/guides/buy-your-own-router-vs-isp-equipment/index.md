@@ -114,6 +114,8 @@ Buy your own router if your bill shows a monthly equipment fee, if coverage is p
 
 If you decide on a mesh system, our guides to [router vs. mesh]({{< relref "/guides/wifi-router-vs-mesh" >}}) and [mesh picks for large houses]({{< relref "/guides/best-mesh-wifi-for-large-house" >}}) cover the choice.
 
+Spectrum customers can check what their plan already includes in our guide to [choosing a router for Spectrum](/guides/router-for-spectrum/).
+
 ## Fact-check notes
 
 | Important claim | Source | Verification |
