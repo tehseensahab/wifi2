@@ -1,7 +1,8 @@
 ---
-title: "NAT Type Open vs. Moderate vs. Strict: What It Means"
+title: "NAT Type: Open vs. Moderate vs. Strict, and How to Fix Strict"
 date: 2026-11-26T05:00:00Z
-description: "NAT type Open, Moderate or Strict tells you who your console can connect to. Open usually reaches anyone; Strict often only reaches Open players."
+lastmod: 2026-12-17
+description: "Strict NAT limits who you can play with. What Open, Moderate and Strict (PS5 Type 1, 2, 3) mean, and four fixes to try in order, starting with UPnP."
 authors: ["Tehseen Arbab"]
 topics: ["gaming-streaming", "how-to-fixes"]
 tags: ["nat-type", "strict-nat", "moderate-nat", "open-nat", "xbox", "playstation", "upnp", "port-forwarding", "double-nat", "gaming"]
@@ -15,6 +16,8 @@ takeaways:
   - "PlayStation uses Type 1, 2 and 3 for roughly the same scale; Activision maps them to Open, Moderate and Strict. Type 1 or 2 is fine for most players."
   - "Common fixes, in order: turn on UPnP (eero, NETGEAR), avoid two routers in a row (NETGEAR prefers bridge mode over DMZ), then forward ports (eero)."
 faq:
+  - q: "How do I change my NAT type from Strict to Open?"
+    a: "Turn on UPnP in your router first. If that doesn't work, look for two routers in a row and put the provider's box in bridge mode. Then try forwarding the game's ports to your console. If your provider uses carrier-grade NAT, router settings alone generally can't get you to Open."
   - q: "Is Moderate NAT bad?"
     a: "Not for most games. Moderate NAT can usually connect to Open and Moderate players. The limit is players on Strict NAT: Activision says Strict NATs can only connect with players using Open NAT, so a Strict player usually can't connect with you on Moderate."
   - q: "What is the best NAT type for gaming?"
@@ -51,6 +54,8 @@ sources:
 ---
 
 **Your NAT type tells you how easily other players can reach your console or PC through your router. Open NAT can usually connect to anyone, Moderate NAT can usually connect to Open and Moderate players, and Strict NAT frequently has trouble connecting to anyone not on Open NAT.** That's how Microsoft describes the three types in its Xbox multiplayer networking documentation. If you see Strict, expect trouble joining friends, hosting matches or using in-game chat; if you see Moderate, you can usually still connect to most players.
+
+**To fix Strict NAT, try these in order:** turn on UPnP in your router, remove a second router from the chain, forward the game's ports to your console, then check whether your provider uses carrier-grade NAT. [The steps are below](#how-to-move-from-strict-to-moderate-or-open).
 
 PlayStation shows a similar scale as NAT Type 1, 2 or 3. Activision maps those to Open, Moderate and Strict, though sources differ on labels: NETGEAR counts both Type 1 and Type 2 as an open NAT.
 

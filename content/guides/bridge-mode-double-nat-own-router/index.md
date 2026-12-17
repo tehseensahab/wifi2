@@ -1,7 +1,8 @@
 ---
-title: "Bridge Mode and Double NAT: Own Router With an ISP Gateway"
+title: "Double NAT: How to Check for It and Fix It With Bridge Mode"
 date: 2026-10-12
-description: "Plugging your own router or mesh into a provider gateway can create double NAT. What that means, when it matters, and how bridge or AP mode fixes it."
+lastmod: 2026-12-17
+description: "Double NAT means two routers are in a row. Check your router's WAN address to spot it, then fix it with bridge mode or access point mode."
 authors: ["Tehseen Arbab"]
 topics: ["routers", "how-to-fixes"]
 tags: ["bridge-mode", "double-nat", "access-point-mode", "isp-gateway", "mesh-wifi", "nat"]
@@ -14,6 +15,8 @@ takeaways:
   - "Netgear, TP-Link and eero all recommend bridging a provider's modem-router combo when you add their router or mesh. If that isn't possible, Netgear says to turn off the gateway's Wi-Fi and put its router in AP mode."
   - "Bridging costs features. Xfinity says you lose network management and its WiFi Extenders, and eero says its advanced features stop working when the eero itself is bridged."
 faq:
+  - q: "How do I fix double NAT?"
+    a: "Let only one device route. Put your provider's gateway in bridge mode so your own router takes over. If the gateway can't be bridged, put your own router or mesh in access point mode instead."
   - q: "What is double NAT?"
     a: "It is when two routers in a row both perform Network Address Translation, creating two separate home networks. It usually happens when you plug your own router into a provider gateway that is still acting as a router."
   - q: "Is double NAT bad?"
@@ -49,7 +52,9 @@ sources:
     date: 1996-02-01
 ---
 
-When you plug your own router or mesh system into the gateway your internet provider supplied, you can end up with two routers doing the same job, which is called double NAT. It often goes unnoticed, but it can trigger game console warnings and make some features misbehave. The fix is to let only one device route: put the provider's gateway in bridge mode, or, if it can't be bridged, put your own router in access point mode.
+Double NAT means two routers in a row are both managing your home network, usually your own router plugged into your internet provider's gateway. To fix it, let only one of them route: put the provider's gateway in bridge mode, or, if it can't be bridged, put your own router in access point mode.
+
+To check for it, look at the internet (WAN) address in your router's app. If it starts with 192.168., 10. or 172.16. to 172.31., you probably have double NAT. It often goes unnoticed, but it can trigger game console warnings and make some features misbehave. If nothing is wrong, you can leave it alone.
 
 This is a how-to based on Xfinity, eero, Netgear and TP-Link support documentation. We have not tested these setups ourselves, and menu names vary between models.
 
