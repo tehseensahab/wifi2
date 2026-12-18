@@ -12,7 +12,7 @@ takeaways:
   - "The biggest factor for a large house is whether you can run Ethernet between mesh units; a wired link removes the wireless hop that slows far rooms."
   - "In Tom's Guide's distance tests, rankings flip with range: the eero Pro 7 was fastest at 50 feet (994 Mbps) but slowest at 90 feet (20.8 Mbps), while the budget Deco BE23 led at 75 and 90 feet."
   - "Netgear says three Orbi 770 units cover up to 8,000 sq ft; ASUS ZenWiFi BT10 adds dual 10 Gbps ports; eero Pro 7 is the simplest to set up."
-  - "As of mid-September 2026, eero, Netgear and ASUS hold FCC conditional approvals for new models; TP-Link does not. Models already authorized can still be sold and used."
+  - "As of December 18, 2026, eero, Netgear and ASUS hold FCC conditional approvals for new models; TP-Link does not. Models already authorized can still be sold and used."
 faq:
   - q: "How many mesh nodes do I need for a large house?"
     a: "Two units suit many medium homes; Tom's Guide suggests three for homes with more than three bedrooms or several floors. Start with two and add a third only if a dead spot remains."
@@ -113,7 +113,7 @@ ASUS lists it as a tri-band Wi-Fi 7 system with dual 10 Gbps ports on each unit.
 
 ### Other systems Tom's Guide tested
 
-Tom's Guide's top overall pick is the MSI Roamii BE Pro, which it sells only in two-packs (so adding a third node means buying another two-pack). The Acer Predator Connect T7 targets gamers and costs about $330 per unit with no multi-pack discount, according to Tom's Guide. We could not confirm the FCC status for either brand, so check before buying.
+Tom's Guide's top overall pick is the MSI Roamii BE Pro, which it sells only in two-packs (so adding a third node means buying another two-pack). The Acer Predator Connect T7 targets gamers and costs about $330 per unit with no multi-pack discount, according to Tom's Guide. MSI's FCC approval, dated October 21, 2026, covers its Radix GRBE94 and GRBE36 routers and does not name the Roamii. Acer is not on the FCC's list. Models authorized before March 23, 2026 can still be sold.
 
 ## How many nodes do I need, and where do they go?
 
@@ -131,7 +131,7 @@ Some rules of thumb:
 
 On March 23, 2026 the FCC added consumer routers produced in foreign countries to its Covered List, which blocks new models from receiving FCC authorization. Models already authorized can still be sold, and routers you own are unaffected. The FCC also moved the software-update cutoff for covered routers to January 1, 2029, according to CEPRO.
 
-Companies can request Conditional Approvals. Netgear and eero were approved in April 2026, and ASUS in early September, based on press reports. TP-Link had not been approved as of mid-September reporting. For this guide, that means the Deco BE23 and BE85 remain legal to buy and use, but TP-Link cannot introduce new models until it gets approval. Check the FCC's list before buying. Our large-house router guide covers this in more detail.
+Companies can request Conditional Approvals. Netgear and eero were approved in April 2026, and ASUS in September. TP-Link was not on the FCC's list when we checked on December 18, 2026. Our [FCC approval tracker]({{< relref "/news/fcc-router-conditional-approvals-status" >}}) lists each brand and its dates. For this guide, that means the Deco BE23 and BE85 remain legal to buy and use, but TP-Link cannot introduce new models until it gets approval. Check the FCC's list before buying. Our large-house router guide covers this in more detail.
 
 ## When is mesh the wrong answer?
 
