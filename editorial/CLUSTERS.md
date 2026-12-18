@@ -89,16 +89,18 @@ SUPPORTING (published)
 - [x] guides/are-powerline-adapters-worth-it
 - [x] guides/what-is-moca-ethernet-over-coax
 - [x] guides/best-moca-adapter
+- [x] guides/xfinity-wifi-extender (commercial, 2026-12-18)
 - [x] reviews/netgear-orbi-970-review (research-based, noindex)
 - [x] deals/eero-vs-tplink-deal, deals/tp-link-deco-x50-price-check (sample-era)
 
 SUPPORTING (planned)
-- [ ] How many mesh nodes do I need? (informational; W50 plan #2; eero help center, maker coverage figures)
+- [ ] How many mesh nodes do I need? (informational; W50 plan #2; eero help center, maker coverage figures) [40/mo, SD 19 on 2026-12-18: low demand]
 - [ ] Where to place mesh nodes (how-to; maker placement guidance)
 - [ ] eero Pro 7 vs. eero Max 7 (commercial; W50 refresh R3 may cover it as a section first)
-- [ ] TP-Link Deco Wi-Fi 7 lineup compared (commercial; Deco BE US spec pages)
+- [ ] TP-Link Deco Wi-Fi 7 lineup compared (commercial; Deco BE US spec pages) ['tp link deco wifi 7' 480/mo, SD 46 on 2026-12-18: hard]
 - [ ] Mesh Wi-Fi roaming: 802.11k/v/r and sticky clients across brands (informational; SERP 2026-12-14: no top result explains client-decided roaming; Apple support 102002; must go deeper than the pillar and device-not-connecting-to-closest-eero)
-- [ ] ISP mesh extenders vs. your own mesh: Xfinity WiFi Extenders, Spectrum/AT&T equivalents (commercial; Xfinity xfi-pods-faqs updated 2026-12-11; gateway-only, not in bridge mode)
+- [ ] AT&T WiFi extenders vs. your own mesh (commercial; Xfinity done 2026-12-18, Spectrum scheduled 2026-12-22)
+- [ ] Xfinity WiFi extender not working / blinking white (troubleshooting; 'blinking white' 320/mo SD 23, 'not working' 110/mo SD 24; must not repeat xfinity-pro-wifi-extender-lights, go deeper than xfinity-wifi-extender)
 - [ ] Mesh Wi-Fi with an ISP gateway: bridge mode vs. access point mode by brand (how-to; must not repeat bridge-mode-double-nat-own-router, go brand-specific)
 - [ ] Is mesh Wi-Fi worth it? Pros and cons (DROP unless SERP shifts: covered by the pillar's myths/costs sections + wifi-router-vs-mesh)
 

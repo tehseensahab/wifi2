@@ -154,6 +154,7 @@ How covers are used:
 | `content/guides/starlink-cost/` | [Weathered white farmhouse with a silo in snow](https://unsplash.com/photos/an-old-house-with-a-satellite-dish-on-top-of-it-UIHOQN2Cjlk) | Roger Starnes Sr |
 | `content/guides/ps5-ethernet-cable/` | [PS5 console and DualSense controller on a wooden table (portrait, cropped)](https://unsplash.com/photos/a-playstation-5-console-with-a-controller-mth7yBmBQ84) | User_Pascal |
 | `content/guides/smart-home-hub/` | [Phone, smart bulbs and camera joined by dotted lines](https://unsplash.com/photos/a-cell-phone-is-connected-to-a-light-switch-We56jns_zLE) | Jakub Żerdzicki |
+| `content/guides/xfinity-wifi-extender/` | [Hand plugging a white cord into a US wall outlet (portrait, cropped)](https://unsplash.com/photos/person-holding-white-electric-plug-fZirmwarM0E) | Kelly Sikkema |
 
 ## Adding a cover for a new post
 

@@ -228,7 +228,7 @@ Do these in order, because each step depends on the one before.
 
 Mesh kits cost more than a single router of the same Wi-Fi generation, because you're buying two or three radios. Some makers also sell optional subscriptions for security filtering, parental controls or VPN features. These aren't needed for basic operation; our guide to [whether eero Plus is worth it](/guides/is-eero-plus-worth-it/) covers what eero's adds and what you keep without it. Also check how long a system will get firmware updates: our [durable mesh Wi-Fi guide](/guides/most-durable-mesh-wifi/) compares makers' written warranty and support promises, and Google's older systems have their own [support status page](/guides/google-nest-wifi-support-status/).
 
-Your ISP may sell you its own mesh extenders (Xfinity sells its WiFi Extenders, for example). That's convenient, but they're tied to the ISP's gateway, so they won't come with you if you switch providers or buy your own router.
+Your ISP may sell you its own mesh extenders (the [Xfinity WiFi Extender](/guides/xfinity-wifi-extender/), for example). That's convenient, but they're tied to the ISP's gateway, so they won't come with you if you switch providers or buy your own router.
 
 ## When this advice doesn't apply
 
