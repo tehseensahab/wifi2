@@ -93,7 +93,9 @@ The device still has the last word on which band it joins. Routers influence tha
 
 ## Is band steering the same as Smart Connect?
 
-Yes, in practice. Netgear, ASUS and TP-Link call band steering Smart Connect, Google calls it band steering, and eero simply uses one network name for every band.
+Yes, in practice. Netgear, ASUS and TP-Link call band steering Smart Connect, Google calls it band steering, and eero simply uses one network name for every band. If you have an ASUS router, our guide to [ASUS Smart Connect rules]({{< relref "/guides/asus-smart-connect-rules" >}}) explains what each setting does.
+
+Band steering is not the same as Multi-Link Operation (MLO), the Wi-Fi 7 feature that lets one device connect over more than one band at once. See [Wi-Fi 7 MLO: on or off?]({{< relref "/guides/wifi-7-mlo" >}}) for that setting.
 
 | Router | Name | Can you turn it off? | Where |
 |---|---|---|---|
