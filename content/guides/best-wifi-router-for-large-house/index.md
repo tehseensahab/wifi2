@@ -10,7 +10,7 @@ imageAlt: "White Wi-Fi router with two antennas against a bright background"
 imageCredit: "Photo: Compare Fibre / [Unsplash](https://unsplash.com/photos/mhA3QOXME5M)"
 takeaways:
   - "Most large homes are better served by a 2-3 unit mesh system than by a single router, because a single box can't fix signal lost to distance, floors and walls."
-  - "RTINGS ranks the TP-Link Deco 7 Pro BE63 first for large homes, but TP-Link had no FCC conditional approval for new models as of mid-September 2026; eero, Netgear and ASUS do."
+  - "RTINGS ranks the TP-Link Deco 7 Pro BE63 first for large homes, but TP-Link had no FCC conditional approval for new models as of December 18, 2026; eero, Netgear and ASUS do."
   - "Routers you already own, and models the FCC authorized before March 23, 2026, are not banned; the FCC has waived its firmware-update cutoff for them until January 1, 2029."
   - "Wired Ethernet between units is the single biggest upgrade to any mesh system in a big house, and it costs less than a more expensive router."
 faq:
@@ -21,10 +21,10 @@ faq:
   - q: "Do I need Wi-Fi 7 for a large house?"
     a: "No. Coverage and placement matter more than the Wi-Fi generation, and most devices in a typical home still use older standards. Wi-Fi 7 is worth it mainly if it comes at little extra cost."
   - q: "Can I still buy a TP-Link Deco?"
-    a: "Models the FCC authorized before March 23, 2026 can still be sold. New TP-Link models cannot be authorized unless TP-Link receives a conditional approval, which it had not as of mid-September 2026."
+    a: "Models the FCC authorized before March 23, 2026 can still be sold. New TP-Link models cannot be authorized unless TP-Link receives a conditional approval, which it had not as of December 18, 2026."
 ---
 
-For most large U.S. homes, the best Wi-Fi router is really a mesh system: two or three matching units spread around the house instead of one powerful box in a corner. Independent testing site RTINGS ranks the TP-Link Deco 7 Pro BE63 first for large homes, but a 2026 FCC rule means TP-Link, unlike eero, Netgear and ASUS, did not have approval to sell new models as of mid-September reporting.
+For most large U.S. homes, the best Wi-Fi router is really a mesh system: two or three matching units spread around the house instead of one powerful box in a corner. Independent testing site RTINGS ranks the TP-Link Deco 7 Pro BE63 first for large homes, but a 2026 FCC rule means TP-Link, unlike eero, Netgear and ASUS, does not have approval to sell new models.
 
 That regulatory wrinkle is new this year and most "best router" lists haven't caught up with it. Below: how to decide between a router and mesh, what to look for, which systems fit which houses, and where to put them.
 
@@ -108,7 +108,7 @@ ASUS received a conditional approval covering its full router lineup in early Se
 
 On March 23, 2026, the FCC added consumer-grade routers produced in foreign countries to its Covered List, which bars new models from getting FCC authorization. The FCC says this does not affect routers people already own, and does not stop retailers from selling models authorized before that date.
 
-Companies can apply for an exemption called a Conditional Approval from the Department of War or Department of Homeland Security. Netgear and eero were approved in April 2026, and ASUS followed in September. TP-Link had not been approved as of the reporting we reviewed, and says it is a U.S.-headquartered company.
+Companies can apply for an exemption called a Conditional Approval from the Department of War or Department of Homeland Security. Netgear and eero were approved in April 2026, and ASUS followed in September. TP-Link was not on the FCC's list when we checked on December 18, 2026, and says it is a U.S.-headquartered company. Our [FCC approval tracker]({{< relref "/news/fcc-router-conditional-approvals-status" >}}) lists each brand and its dates.
 
 On firmware, the FCC's engineering bureau issued a waiver on May 8, 2026, moving the cutoff for software updates on covered routers from March 1, 2027 to January 1, 2029, according to CEPRO's report.
 
