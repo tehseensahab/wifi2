@@ -1,0 +1,38 @@
+# Fact-check record: guides/xfinity-wifi-extender (2026-12-18)
+
+Cluster 2 Mesh Wi-Fi, supporting, commercial.
+
+## Keyword data (Ubersuggest, US, 2026-12-18)
+xfinity wifi extender | 27,100/mo | SD 28 | stable (last 3 months 33,100 / 27,100 / 27,100; same as late 2025) | transactional.
+Secondary: xfinity wifi extender free 880/SD36; xfinity wifi extender pod 720/SD34; setup 260/SD41; reviews 210/SD34; not working 110/SD24; cost 50/SD33; is it worth it 30/SD26; xfi pods 2,900/SD45.
+Rejected: how many mesh nodes do i need 40/SD19; tp link deco wifi 7 480/SD46; deco be63 vs be85 10/SD19.
+
+## Plan
+Reader: Xfinity customer with weak rooms choosing between Comcast's extender and own mesh. Sub-questions: which product, compatibility, speed, cost, vs mesh, how many, setup, won't come online, free?, returns.
+SERP gaps filled: (1) the units cannot be wired to the gateway, so no Ethernet backhaul; (2) 500 Mbps lab cap + AC3000 label read against gigabit plans; (3) month-by-month cost vs Xfinity Pro; (4) XER10 uncertainty; (5) sources linked.
+
+## Research log (claim | verbatim quote | source | date)
+1. Prices | "One Xfinity WiFi Extender for $119." "Two Xfinity WiFi Extenders for $199." "Shipping and handling charges apply to online orders." | xfinity.com/support/articles/xfi-pods-faqs | modified 2026-12-11
+2. Compatibility | "Xfinity WiFi Extenders work with most Xfinity Gateway." "They are not compatible with the Cisco DPC3939 Gateway." "Xfinity WiFi Extenders require a compatible Xfinity Gateway that is not in Bridge Mode." | same
+3. Count | "One 2nd Generation Xfinity WiFi Extender works well for many homes with three to four bedrooms" "Two 2nd Generation Xfinity WiFi Extenders may provide better coverage in larger homes" "Using too many extenders can reduce performance, so start with fewer and add more only if needed." | same. Product page: "1 Extender: Helps solve connectivity issues in 1-2 story homes with 3-4 bedrooms" "2 Extenders: Better for larger homes with 5+ bedrooms"
+4. Mixing | "Yes. Both generations can work on the same network." "activate your 2nd Generation extenders first and allow up to 48 hours for the network to optimize." | same FAQ
+5. Ethernet for devices; indoor; halfway | "You can use the Ethernet port to connect supported devices directly for a wired connection." "Xfinity WiFi Extenders are designed for indoor use only." "Place the extender about halfway between your gateway and the area with weak WiFi coverage." | same FAQ
+6. Specs | "WiFi: Tri-Band Radio" "WiFi Capacity: AC3000" "Ethernet: Dual GB Ethernet" "Maximum throughput of 500 Mbps over WiFi connection in laboratory setting." "Available for purchase only. Requires Xfinity Internet subscription with a compatible Xfinity Gateway." "Price is for one-time purchase." | xfinity.com/learn/internet-service/wifi/xfi-pod | undated, fetched 2026-12-18
+7. No wired link | "Don't connect your WiFi Extenders directly to your xFi Gateway using the Ethernet port on the bottom of the WiFi Extender." "The WiFi Extenders connect wirelessly to the xFi Gateway." "You won't be able to activate your WiFi Extenders if one is connected directly to the Gateway." | xfinity.com/support/articles/xfi-pods-error-pods-not-coming-online | modified 2026-08-31. Same page (paraphrase): replug, wait about a minute, small light on front, contact Xfinity if none; avoid switch-controlled outlets
+8. Setup | "You must use one WiFi name and password." "This means you can't set separate names or passwords for the 2.4 GHz, 5 GHz, or 6 GHz bands" "Your xFi Gateway must not be in Bridge Mode." "Don't plug your WiFi Extenders into power outlets that are controlled by a wall switch." "Don't place WiFi Extenders near metal objects." "Once your WiFi Extenders are activated, the light on them should stop flashing and stay off." "Tap the Services tab from the bottom left corner of the app." "Scroll to the Activate more devices section. Then, tap WiFi Extenders." "Turn on Bluetooth on your phone (recommended)." | xfinity.com/support/articles/activate-xfi-pod-with-xfi-app | modified 2026-08-31
+9. Bridge Mode | "you won't be able to manage and personalize your network or use WiFi Extenders." "disable Router functionality of Gateway and turn off the private WiFi network." ; (paraphrase) can't enable Bridge Mode if extenders activated; CyberSecure not accessible | xfinity.com/support/articles/wireless-gateway-enable-disable-bridge-mode | modified 2026-08-31
+10. Xfinity Pro | "Add it to any Xfinity Internet plan for just $15/mo." "If needed, you get up to two WiFi extenders to further expand your network signal." "Max. up to 2 WiFi extenders (if recommended). Battery Backup $60 one-time charge." | xfinity.com/learn/internet-service/xpro | stored copy 2026-10-27
+11. Pro extender | "works with Xfinity Gateways XB8, XB9, and XB10 devices." "backup internet speeds of up to 30 Mbps download and 7 Mbps upload." "The optional Backup Battery is sold separately for $60." ; up to four hours; not sold alone (paraphrase) | xfinity.com/support/articles/storm-ready-faqs | modified 2026-11-10. "Remove any 1st Generation Xfinity WiFi Extenders from your network." | xfinity.com/support/articles/install-storm-ready (quoted in our guides/xfinity-pro-wifi-extender-lights, fetched 2026-11-14)
+12. Returns, warranty | "within 30 days of purchase for a full refund." "Xfinity Retail Store: Return your WiFi Extender at an Xfinity Retail Store"; any UPS Store (paraphrase) | return-exchange-xfi-pods, modified 2026-12-11. "lasts for a period of one (1) year from the date of receipt." | xfi-pod-warranty, modified 2026-08-31
+13. Health check | WiFi > Troubleshoot > Test your whole home network; "checks for outages in your area," "verifies your internet connection," "tests the WiFi signal strength for your connected devices." "Rent a compatible Xfinity Gateway" | xfinity.com/support/articles/wifi-boost-guarantee | modified 2026-10-21
+14. XER10 | XfinityAbby (Official Employee): "Specifically our Xfinity Pro Wi-Fi extender is compatible with the XER10 gateway." ; visitor user_379jfs: "No they are not. I purchased them and the network will add them to the network by Bluetooth paring" but "the Wi-Fi does not talk to them." | forums.xfinity.com ... 69f3988c6c9365620285ea5f | thread 2026-04-30
+15. xFi Complete | XfinityEva (Official Employee): can qualify a customer for extenders "at no additional cost." "We do offer the single extender for $119 or in a two pack for $199." | forums.xfinity.com ... 68addaffe127b572a11b78af | thread 2025-08-26
+16. Wi-Fi 5 = 802.11ac | "Wi-Fi 5 to identify devices that support 802.11ac technology" | wi-fi.org/node/35672 | 2018-10-03. Generation inferred from "AC3000" label: QUALIFIED
+17. eero wired or wireless | "Yes. eeros can be connected together via Ethernet backhaul, or they can connect wirelessly." | eero.com/support/articles/can-i-connect-my-eeros-with-ethernet | undated
+
+Calculations: 2x119-199=39; 199-119=80; 15x12=180; 15x24=360; 15x7=105, 15x8=120>119; 15x13=195, 15x14=210>199; 500/3=167 (about 165); 165/25=6.6.
+
+## Independent fact-check result
+One fresh agent, 6 re-fetches. Before fixes: 50 verified, 17 qualified, 6 not verified. All calculations correct.
+Applied: all 6 NOT VERIFIED items rewritten, attributed or labelled as general advice; table row on 'several floors' corrected; Pro price dated to its saved copy; troubleshooting attribution and light wording fixed; XER10, two-pack and Pro caveats added.
+Not added: product page fine print 'Must activate Advanced Security through Xfinity App' (unclear whether it conditions the extender).

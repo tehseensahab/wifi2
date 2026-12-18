@@ -88,7 +88,7 @@ Usually yes, but check compatibility first. A router plugged in behind the provi
 
 **Responsibility.** Xfinity says that with your own equipment you are responsible for "keeping your device updated and secure," "troubleshooting problems with your device" and "setting up and managing your WiFi security." Our [router hardening checklist]({{< relref "/guides/router-hardening-checklist" >}}) covers the security side.
 
-**Features tied to rented equipment.** Xfinity lists several benefits of its rented gateway: app controls such as pausing devices, its Xfinity CyberSecure security service, its WiFi Extenders, and access to Xfinity WiFi hotspots away from home. Check which of these you use before returning the gateway.
+**Features tied to rented equipment.** Xfinity lists several benefits of its rented gateway: app controls such as pausing devices, its Xfinity CyberSecure security service, its [WiFi Extenders](/guides/xfinity-wifi-extender/), and access to Xfinity WiFi hotspots away from home. Check which of these you use before returning the gateway.
 
 **Fiber and fixed wireless.** Options on fiber and 5G home internet differ by provider, and we couldn't open those providers' support pages for this guide. Xfinity notes that in communities where internet reaches each unit over fiber, "any standard router compatible with your speed tier can be used." Check your own provider's support pages before buying.
 
