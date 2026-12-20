@@ -112,7 +112,7 @@ A modem's DOCSIS version is one of the specs that limits which plans it can hand
 2. **Check the provider's list for your speed tier.** Use Xfinity's My Device Info, Cox's certified list or your provider's equivalent. At Xfinity, check whether your area has the upgraded upload tiers you want.
 3. **Check what else the rental does.** Phone service needs a compatible voice modem; a gateway also provides your Wi-Fi.
 4. **Buy the modem, plus a router if needed.** A new unit avoids Cox's warning about used modems still tied to another account.
-5. **Install and activate it.** Cox says, "It's easy to install and activate your modem yourself." Follow your own provider's activation instructions.
+5. **Install and activate it.** Cox says, "It's easy to install and activate your modem yourself." Follow your own provider's activation instructions; for Xfinity, our [guide to replacing your Xfinity modem](/guides/replace-xfinity-modem/) has the app steps and the return process.
 6. **Return the rental and keep the receipt.** Federal law bars rental charges after you return the equipment, except for the time you had it.
 7. **Check your next bill.** Confirm the equipment fee is gone. If it isn't, ask the provider to remove it.
 

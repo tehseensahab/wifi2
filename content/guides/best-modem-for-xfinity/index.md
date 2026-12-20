@@ -112,7 +112,7 @@ NETGEAR backs it with a "limited 1-year Hardware Warranty," half the length ARRI
 
 ## What else you'll need
 
-You'll need a router or mesh system: ARRIS and Motorola list no Wi-Fi on the SB8200, S34 and MB8611, and the CM2050V is sold as a modem, not a gateway. If your plan is faster than 1 Gbps, that router needs a WAN port faster than gigabit too, or the modem's 2.5 Gbps port won't help. Our guide to [whether you need a multi-gig router]({{< relref "/guides/do-you-need-a-multi-gig-router" >}}) explains the port math, and our [best mesh Wi-Fi for gigabit internet]({{< relref "/guides/best-mesh-wifi-for-gigabit-internet" >}}) covers what to pair with a 1 Gbps plan.
+You'll need a router or mesh system: ARRIS and Motorola list no Wi-Fi on the SB8200, S34 and MB8611, and the CM2050V is sold as a modem, not a gateway. If your plan is faster than 1 Gbps, that router needs a WAN port faster than gigabit too, or the modem's 2.5 Gbps port won't help. Our guide to [whether you need a multi-gig router]({{< relref "/guides/do-you-need-a-multi-gig-router" >}}) explains the port math, and our [best mesh Wi-Fi for gigabit internet]({{< relref "/guides/best-mesh-wifi-for-gigabit-internet" >}}) covers what to pair with a 1 Gbps plan. Once you have the modem, our [guide to replacing your Xfinity modem](/guides/replace-xfinity-modem/) walks through activation in the Xfinity app and returning the gateway.
 
 ## Sources and verification
 

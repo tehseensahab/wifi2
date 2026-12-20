@@ -140,3 +140,5 @@ One row per post. Update with every daily run.
 | guides/wifi-7-router-devices-wont-connect | Devices Won't Connect to a Wi-Fi 7 Router? How to Fix It | 2026-12-11 | wifi-6e-7, how-to-fixes, smart-home-iot | devices won't connect to wifi 7 router |
 | guides/what-is-mesh-wifi | What Is Mesh Wi-Fi? How It Works and When You Need It | 2026-12-14 | mesh-wifi, routers, how-to-fixes | what is mesh wifi |
 | guides/xfinity-wifi-extender | Xfinity WiFi Extender: Worth It or Buy Your Own Mesh? | 2026-12-18 | mesh-wifi, internet-plans-isps | xfinity wifi extender |
+| guides/xfinity-gateway-login | Xfinity Gateway Login: How to Use 10.0.0.1 (Admin Tool) | 2026-12-20 | internet-plans-isps, how-to-fixes, routers | 10.0.0.1 xfinity gateway login |
+| guides/replace-xfinity-modem | Replace Your Xfinity Modem With Your Own: Steps and Catches | 2026-12-20 | internet-plans-isps, routers, how-to-fixes | replace xfinity modem |

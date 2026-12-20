@@ -219,6 +219,10 @@ SUPPORTING (published)
 - [x] guides/xfinity-x-class
 - [x] guides/xfinity-voice-modem
 - [x] guides/xfinity-storm-ready-wifi
+- [x] guides/xfinity-gateway-login (informational, 2026-12-20, growth log A2)
+- [x] guides/replace-xfinity-modem (how-to, 2026-12-20, growth log A2)
+- [ ] Xfinity gateway bridge mode, brand-specific ('xfinity gateway bridge mode' 480/mo SD 30; must not repeat bridge-mode-double-nat-own-router)
+- [ ] Xfinity setup without the app ('set up xfinity gateway without app' 390/mo SD 23; 'xfinity modem set up' 1,900 SD 7)
 - [x] guides/t-mobile-home-internet-plans
 - [x] guides/t-mobile-home-internet-backup
 - [x] guides/starlink-bypass-mode
