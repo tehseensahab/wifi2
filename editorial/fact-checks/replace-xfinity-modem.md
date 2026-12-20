@@ -13,4 +13,4 @@ Written for growth log action A2 (Xfinity cluster), owner pick 2026-12-20. Check
 
 ## Notes
 - Wi-Fi name reuse tip and wired-first speed test labeled as our advice.
-- No cover image yet: this session couldn't download from images.unsplash.com.
+- Cover added 2026-12-20 (Unsplash, fetched by a one-off branch workflow because this session could not reach images.unsplash.com; workflow not merged).

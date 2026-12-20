@@ -6,8 +6,8 @@ authors: ["Tehseen Arbab"]
 topics: ["internet-plans-isps", "how-to-fixes", "routers"]
 tags: ["xfinity", "comcast", "xfinity-gateway", "admin-tool", "10.0.0.1", "xb8", "xb7", "xb10", "bridge-mode", "port-forwarding"]
 summary: "To log in to an Xfinity gateway, connect to your home network, go to http://10.0.0.1 and sign in with the username admin. On the XB6, XB7, XB8 and XB10, Xfinity keeps the Admin Tool switched off until you allow it in the Xfinity app, where you also set a new admin password the first time. For your Wi-Fi name and password on those gateways, Xfinity points you to the app instead; the Admin Tool is where you turn on bridge mode or change the firewall level."
-imageAlt: ""
-imageCredit: ""
+imageAlt: "Hands typing on a silver laptop at a wooden table, with a teal mug, a potted plant and a gray sofa in the background"
+imageCredit: "Photo: Vitaly Gariev / [Unsplash](https://unsplash.com/photos/person-typing-on-a-laptop-at-a-wooden-desk-tnikNZcsQjk)"
 takeaways:
   - "The Admin Tool lives at http://10.0.0.1 and only opens from a device on your home network. The username is admin."
   - "On the XB6, XB7, XB8 and XB10, turn it on first in the Xfinity app: WiFi > View WiFi equipment > Advanced settings > Admin Tool online access. The first time, you create a new admin password there."

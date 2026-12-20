@@ -155,6 +155,8 @@ How covers are used:
 | `content/guides/ps5-ethernet-cable/` | [PS5 console and DualSense controller on a wooden table (portrait, cropped)](https://unsplash.com/photos/a-playstation-5-console-with-a-controller-mth7yBmBQ84) | User_Pascal |
 | `content/guides/smart-home-hub/` | [Phone, smart bulbs and camera joined by dotted lines](https://unsplash.com/photos/a-cell-phone-is-connected-to-a-light-switch-We56jns_zLE) | Jakub Żerdzicki |
 | `content/guides/xfinity-wifi-extender/` | [Hand plugging a white cord into a US wall outlet (portrait, cropped)](https://unsplash.com/photos/person-holding-white-electric-plug-fZirmwarM0E) | Kelly Sikkema |
+| `content/guides/xfinity-gateway-login/` | [Hands typing on a silver laptop at a wooden table, mug and plant beside it](https://unsplash.com/photos/person-typing-on-a-laptop-at-a-wooden-desk-tnikNZcsQjk) | Vitaly Gariev |
+| `content/guides/replace-xfinity-modem/` | [Small gray Wi-Fi 6 router with fold-up antennas and cables on a wooden desk](https://unsplash.com/photos/a-wireless-router-sits-on-a-wooden-table-mTm0YLorp1Y) | User_Pascal |
 
 ## Adding a cover for a new post
 
