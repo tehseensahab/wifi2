@@ -115,7 +115,7 @@ Things Xfinity says to know first:
 - Bridge mode doesn't turn off the Xfinity WiFi Home Hotspot feature on gateways that have it.
 - To turn bridge mode off later, the device you use must be connected to the gateway by Ethernet.
 
-Other providers' gateways may work differently. Check your provider's help pages.
+If 10.0.0.1 won't open, our [Xfinity gateway login guide](/guides/xfinity-gateway-login/) covers allowing Admin Tool access and the password. Other providers' gateways may work differently. Check your provider's help pages.
 
 ## When would I bridge my own router instead?
 
