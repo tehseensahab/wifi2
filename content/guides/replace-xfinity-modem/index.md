@@ -6,8 +6,8 @@ authors: ["Tehseen Arbab"]
 topics: ["internet-plans-isps", "routers", "how-to-fixes"]
 tags: ["xfinity", "comcast", "customer-owned-modem", "cable-modem", "xfinity-gateway", "activation", "equipment-return", "xfinity-voice", "x-class"]
 summary: "Replacing an Xfinity gateway with your own modem takes four steps: confirm the modem works with your service in Xfinity's My Device Info, activate it in the Xfinity app (about 10 minutes), set up your own Wi-Fi router, then return the rented gateway at an Xfinity store or by UPS. Check first that it saves money: Xfinity says its latest plans include the gateway at no extra cost, its symmetrical speed tiers (formerly listed as X-Class) don't work with customer-owned modems, and Xfinity Voice needs a compatible voice modem."
-imageAlt: ""
-imageCredit: ""
+imageAlt: "A small gray Wi-Fi 6 router with two fold-up antennas and a blue status light on a wooden desk, with green and white cables plugged in and a laptop blurred behind it"
+imageCredit: "Photo: User_Pascal / [Unsplash](https://unsplash.com/photos/a-wireless-router-sits-on-a-wooden-table-mTm0YLorp1Y)"
 takeaways:
   - "Check the bill first. Xfinity says 'the latest Xfinity Internet plans include the Xfinity Gateway at no extra cost,' so on those plans your own modem saves nothing."
   - "Check the exact model in Xfinity's My Device Info. Xfinity says, 'If your device isn't supported, it won't work with Xfinity.'"

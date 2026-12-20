@@ -15,4 +15,4 @@ Written for growth log action A2 (Xfinity cluster), owner pick 2026-12-20. Check
 ## Notes
 - A1 and A2 differ on XB2/XB3 (A2: only XB2/XB3 can use the Admin Tool for Wi-Fi name; A1: XB3 doesn't support the app toggle). Article presents both as Xfinity says; no claim beyond them.
 - Troubleshooting items 2 and 4 are labeled as our checklist.
-- No cover image yet: this session couldn't download from images.unsplash.com.
+- Cover added 2026-12-20 (Unsplash, fetched by a one-off branch workflow because this session could not reach images.unsplash.com; workflow not merged).
