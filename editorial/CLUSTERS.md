@@ -90,18 +90,19 @@ SUPPORTING (published)
 - [x] guides/what-is-moca-ethernet-over-coax
 - [x] guides/best-moca-adapter
 - [x] guides/xfinity-wifi-extender (commercial, 2026-12-18)
+- [x] guides/xfinity-bridge-mode (how-to/troubleshooting, 2026-12-21)
 - [x] reviews/netgear-orbi-970-review (research-based, noindex)
 - [x] deals/eero-vs-tplink-deal, deals/tp-link-deco-x50-price-check (sample-era)
 
 SUPPORTING (planned)
 - [ ] How many mesh nodes do I need? (informational; W50 plan #2; eero help center, maker coverage figures) [40/mo, SD 19 on 2026-12-18: low demand]
-- [ ] Where to place mesh nodes (how-to; maker placement guidance)
+- [ ] Where to place mesh nodes (how-to; maker placement guidance) ['where to place mesh wifi nodes' 20/mo, SD 34 on 2026-12-21: low demand]
 - [ ] eero Pro 7 vs. eero Max 7 (commercial; W50 refresh R3 may cover it as a section first)
 - [ ] TP-Link Deco Wi-Fi 7 lineup compared (commercial; Deco BE US spec pages) ['tp link deco wifi 7' 480/mo, SD 46 on 2026-12-18: hard]
-- [ ] Mesh Wi-Fi roaming: 802.11k/v/r and sticky clients across brands (informational; SERP 2026-12-14: no top result explains client-decided roaming; Apple support 102002; must go deeper than the pillar and device-not-connecting-to-closest-eero)
+- [ ] Mesh Wi-Fi roaming: 802.11k/v/r and sticky clients across brands (informational; 'mesh wifi roaming' 10/mo SD 13 on 2026-12-21: low demand; SERP 2026-12-14: no top result explains client-decided roaming; Apple support 102002; must go deeper than the pillar and device-not-connecting-to-closest-eero)
 - [ ] AT&T WiFi extenders vs. your own mesh (commercial; Xfinity done 2026-12-18, Spectrum scheduled 2026-12-22)
-- [ ] Xfinity WiFi extender not working / blinking white (troubleshooting; 'blinking white' 320/mo SD 23, 'not working' 110/mo SD 24; must not repeat xfinity-pro-wifi-extender-lights, go deeper than xfinity-wifi-extender)
-- [ ] Mesh Wi-Fi with an ISP gateway: bridge mode vs. access point mode by brand (how-to; must not repeat bridge-mode-double-nat-own-router, go brand-specific)
+- [ ] Xfinity WiFi extender not working / blinking white (troubleshooting; 'blinking white' 320/mo SD 23, 'not working' 110/mo SD 24; blinking white re-checked 2026-12-21: stable, 320-390/mo; must not repeat xfinity-pro-wifi-extender-lights, go deeper than xfinity-wifi-extender)
+- [ ] Mesh Wi-Fi with an ISP gateway: bridge mode vs. access point mode by brand (how-to; Xfinity done 2026-12-21 as guides/xfinity-bridge-mode; next AT&T/Verizon/Cox only if keyword data supports it; must not repeat bridge-mode-double-nat-own-router, go brand-specific)
 - [ ] Is mesh Wi-Fi worth it? Pros and cons (DROP unless SERP shifts: covered by the pillar's myths/costs sections + wifi-router-vs-mesh)
 
 ## 3. Choosing a router (by home type and plan)
@@ -221,7 +222,7 @@ SUPPORTING (published)
 - [x] guides/xfinity-storm-ready-wifi
 - [x] guides/xfinity-gateway-login (informational, 2026-12-20, growth log A2)
 - [x] guides/replace-xfinity-modem (how-to, 2026-12-20, growth log A2)
-- [ ] Xfinity gateway bridge mode, brand-specific ('xfinity gateway bridge mode' 480/mo SD 30; must not repeat bridge-mode-double-nat-own-router)
+- [x] Xfinity gateway bridge mode: published 2026-12-21 as guides/xfinity-bridge-mode (listed under Cluster 2)
 - [ ] Xfinity setup without the app ('set up xfinity gateway without app' 390/mo SD 23; 'xfinity modem set up' 1,900 SD 7)
 - [x] guides/t-mobile-home-internet-plans
 - [x] guides/t-mobile-home-internet-backup

@@ -154,7 +154,7 @@ Two things stand out:
 | You may move or switch provider within a year or two | Your own mesh | It isn't tied to one company's gateway |
 | Weak signal in many rooms of a large home, or in a detached building | Mesh sized for the home, or outdoor-rated gear | Xfinity suggests two extenders for homes with five or more bedrooms and warns against too many; its units are for indoor use only |
 
-Buying your own mesh doesn't force you to return the gateway. You can keep it as a modem in Bridge Mode and let the mesh run your network. You do give up Xfinity's app controls for the network and its CyberSecure feature while it's bridged.
+Buying your own mesh doesn't force you to return the gateway. You can keep it as a modem in Bridge Mode and let the mesh run your network; our [Xfinity bridge mode guide](/guides/xfinity-bridge-mode/) has the steps. You do give up Xfinity's app controls for the network and its CyberSecure feature while it's bridged.
 
 If you go that way, start with [best mesh Wi-Fi for a large house](/guides/best-mesh-wifi-for-large-house/) or [mesh for gigabit internet](/guides/best-mesh-wifi-for-gigabit-internet/). If mesh itself is new to you, read [what mesh Wi-Fi is and when you need it](/guides/what-is-mesh-wifi/). Spectrum handles this differently, charging monthly; we compare that in our [Spectrum WiFi extender](/guides/spectrum-wifi-extender/) guide.
 
