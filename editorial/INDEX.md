@@ -142,3 +142,4 @@ One row per post. Update with every daily run.
 | guides/xfinity-wifi-extender | Xfinity WiFi Extender: Worth It or Buy Your Own Mesh? | 2026-12-18 | mesh-wifi, internet-plans-isps | xfinity wifi extender |
 | guides/xfinity-gateway-login | Xfinity Gateway Login: How to Use 10.0.0.1 (Admin Tool) | 2026-12-20 | internet-plans-isps, how-to-fixes, routers | 10.0.0.1 xfinity gateway login |
 | guides/replace-xfinity-modem | Replace Your Xfinity Modem With Your Own: Steps and Catches | 2026-12-20 | internet-plans-isps, routers, how-to-fixes | replace xfinity modem |
+| guides/xfinity-bridge-mode | Xfinity Bridge Mode: Turn It On or Fix a Missing Toggle | 2026-12-21 | mesh-wifi, internet-plans-isps, how-to-fixes | xfinity bridge mode |

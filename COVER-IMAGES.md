@@ -157,6 +157,7 @@ How covers are used:
 | `content/guides/xfinity-wifi-extender/` | [Hand plugging a white cord into a US wall outlet (portrait, cropped)](https://unsplash.com/photos/person-holding-white-electric-plug-fZirmwarM0E) | Kelly Sikkema |
 | `content/guides/xfinity-gateway-login/` | [Hands typing on a silver laptop at a wooden table, mug and plant beside it](https://unsplash.com/photos/person-typing-on-a-laptop-at-a-wooden-desk-tnikNZcsQjk) | Vitaly Gariev |
 | `content/guides/replace-xfinity-modem/` | [Small gray Wi-Fi 6 router with fold-up antennas and cables on a wooden desk](https://unsplash.com/photos/a-wireless-router-sits-on-a-wooden-table-mTm0YLorp1Y) | User_Pascal |
+| `content/guides/xfinity-bridge-mode/` | [Bearded man in a gray polo using a silver laptop at a wooden table, gray sofa behind](https://unsplash.com/photos/man-working-on-a-laptop-at-a-desk-E3GshXtONKQ) | Vitaly Gariev |
 
 ## Adding a cover for a new post
 
