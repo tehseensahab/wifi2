@@ -158,6 +158,7 @@ How covers are used:
 | `content/guides/xfinity-gateway-login/` | [Hands typing on a silver laptop at a wooden table, mug and plant beside it](https://unsplash.com/photos/person-typing-on-a-laptop-at-a-wooden-desk-tnikNZcsQjk) | Vitaly Gariev |
 | `content/guides/replace-xfinity-modem/` | [Small gray Wi-Fi 6 router with fold-up antennas and cables on a wooden desk](https://unsplash.com/photos/a-wireless-router-sits-on-a-wooden-table-mTm0YLorp1Y) | User_Pascal |
 | `content/guides/xfinity-bridge-mode/` | [Bearded man in a gray polo using a silver laptop at a wooden table, gray sofa behind](https://unsplash.com/photos/man-working-on-a-laptop-at-a-desk-E3GshXtONKQ) | Vitaly Gariev |
+| `content/guides/att-wifi-extender/` | [Woman sitting on an orange rug against a cream sofa, typing on a laptop](https://unsplash.com/photos/woman-sitting-on-floor-and-leaning-on-couch-using-laptop-Nv-vx3kUR2A) | Thought Catalog |
 
 ## Adding a cover for a new post
 
