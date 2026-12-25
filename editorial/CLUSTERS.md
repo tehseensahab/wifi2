@@ -91,6 +91,7 @@ SUPPORTING (published)
 - [x] guides/best-moca-adapter
 - [x] guides/xfinity-wifi-extender (commercial, 2026-12-18)
 - [x] guides/xfinity-bridge-mode (how-to/troubleshooting, 2026-12-21)
+- [x] guides/att-wifi-extender (commercial, 2026-12-25; 'at&t wifi extender' 8,100/mo SD 44)
 - [x] reviews/netgear-orbi-970-review (research-based, noindex)
 - [x] deals/eero-vs-tplink-deal, deals/tp-link-deco-x50-price-check (sample-era)
 
@@ -100,7 +101,9 @@ SUPPORTING (planned)
 - [ ] eero Pro 7 vs. eero Max 7 (commercial; W50 refresh R3 may cover it as a section first)
 - [ ] TP-Link Deco Wi-Fi 7 lineup compared (commercial; Deco BE US spec pages) ['tp link deco wifi 7' 480/mo, SD 46 on 2026-12-18: hard]
 - [ ] Mesh Wi-Fi roaming: 802.11k/v/r and sticky clients across brands (informational; 'mesh wifi roaming' 10/mo SD 13 on 2026-12-21: low demand; SERP 2026-12-14: no top result explains client-decided roaming; Apple support 102002; must go deeper than the pillar and device-not-connecting-to-closest-eero)
-- [ ] AT&T WiFi extenders vs. your own mesh (commercial; Xfinity done 2026-12-18, Spectrum scheduled 2026-12-22)
+- [x] AT&T WiFi extenders vs. your own mesh: published 2026-12-25 as guides/att-wifi-extender
+- [ ] AT&T Fiber IP Passthrough with your own mesh, step by step (how-to; 'at&t wifi extender set up' 260/mo SD 6; only Sonic + forums returned 2026-12-25, eero links to an AT&T page; must go deeper than att-wifi-extender and bridge-mode-double-nat-own-router)
+- [ ] AT&T Smart Wi-Fi Extender lights / not working (troubleshooting; AT&T 4971 lights PDF returned 2026-12-25; keyword unchecked; must go deeper than att-wifi-extender's light table)
 - [ ] Xfinity WiFi extender not working / blinking white (troubleshooting; 'blinking white' 320/mo SD 23, 'not working' 110/mo SD 24; blinking white re-checked 2026-12-21: stable, 320-390/mo; must not repeat xfinity-pro-wifi-extender-lights, go deeper than xfinity-wifi-extender)
 - [ ] Mesh Wi-Fi with an ISP gateway: bridge mode vs. access point mode by brand (how-to; Xfinity done 2026-12-21 as guides/xfinity-bridge-mode; next AT&T/Verizon/Cox only if keyword data supports it; must not repeat bridge-mode-double-nat-own-router, go brand-specific)
 - [ ] Is mesh Wi-Fi worth it? Pros and cons (DROP unless SERP shifts: covered by the pillar's myths/costs sections + wifi-router-vs-mesh)

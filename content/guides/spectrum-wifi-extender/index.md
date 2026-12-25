@@ -84,7 +84,7 @@ Compare that with a one-time purchase. At $240 a year, a $250 mesh system pays f
 | You plan to move or change provider soon | Depends on timing | Rented gear goes back; your own moves with you |
 | You can run Ethernet to the weak area | Your own access point or wired mesh | A wired link avoids the wireless hop |
 
-If you decide to buy, our guides to the [best Wi-Fi extenders](/guides/best-wifi-extenders/) and [best mesh Wi-Fi for a large house](/guides/best-mesh-wifi-for-large-house/) cover the options. For the main router itself, see [which router works with Spectrum](/guides/router-for-spectrum/).
+If you decide to buy, our guides to the [best Wi-Fi extenders](/guides/best-wifi-extenders/) and [best mesh Wi-Fi for a large house](/guides/best-mesh-wifi-for-large-house/) cover the options. For the main router itself, see [which router works with Spectrum](/guides/router-for-spectrum/). For how AT&T prices the same choice, see our [AT&T WiFi extender guide](/guides/att-wifi-extender/).
 
 ## Do I need an extender at all?
 
