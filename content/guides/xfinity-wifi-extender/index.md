@@ -191,7 +191,7 @@ Work through these in order:
 4. Confirm that Bridge Mode is off and the bands share one name.
 5. Check the [gateway's own light](/guides/xfinity-gateway-lights/). If the gateway is offline, the extender will be too.
 
-Steps 1 and 2 and the wall-switch advice come from Xfinity's troubleshooting page, and step 4 comes from its activation page. Trying a closer outlet and checking the gateway light are our additions.
+Steps 1 and 2 and the wall-switch advice come from Xfinity's troubleshooting page, and step 4 comes from its activation page. Trying a closer outlet and checking the gateway light are our additions. For a longer fix order, with the app's error messages decoded, see our guide to an [Xfinity WiFi Extender blinking white](/guides/xfinity-wifi-extender-blinking-white/).
 
 ## Sources and verification
 

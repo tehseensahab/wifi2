@@ -76,6 +76,8 @@ If the gateway is off too, you have a power outage. With a working Battery Backu
 
 **During setup**, blinking white on the extender and Battery Backup with a solid white gateway is the activation pattern. Xfinity activates the extender in the Xfinity app: sign in with the primary or manager Xfinity ID, then go to **Services > Activate More Devices > Pro WiFi Extender > Get Started**.
 
+If you have the standard Xfinity WiFi Extender (an xFi Pod) rather than the Pro, its blinking white light means something else; see our [standard extender blinking white guide](/guides/xfinity-wifi-extender-blinking-white/).
+
 **After setup**, a blinking white extender with the Battery Backup off is what Xfinity's chart labels "needs attention." Xfinity's lights page doesn't say what triggers it. Start with the app's troubleshooter, then check the setup requirements on Xfinity's [activation page](https://www.xfinity.com/support/articles/install-storm-ready):
 
 - "Make sure your Xfinity Gateway is not in Bridge Mode."

@@ -103,8 +103,10 @@ SUPPORTING (planned)
 - [ ] Mesh Wi-Fi roaming: 802.11k/v/r and sticky clients across brands (informational; 'mesh wifi roaming' 10/mo SD 13 on 2026-12-21: low demand; SERP 2026-12-14: no top result explains client-decided roaming; Apple support 102002; must go deeper than the pillar and device-not-connecting-to-closest-eero)
 - [x] AT&T WiFi extenders vs. your own mesh: published 2026-12-25 as guides/att-wifi-extender
 - [ ] AT&T Fiber IP Passthrough with your own mesh, step by step (how-to; 'at&t wifi extender set up' 260/mo SD 6; only Sonic + forums returned 2026-12-25, eero links to an AT&T page; must go deeper than att-wifi-extender and bridge-mode-double-nat-own-router)
-- [ ] AT&T Smart Wi-Fi Extender lights / not working (troubleshooting; AT&T 4971 lights PDF returned 2026-12-25; keyword unchecked; must go deeper than att-wifi-extender's light table)
-- [ ] Xfinity WiFi extender not working / blinking white (troubleshooting; 'blinking white' 320/mo SD 23, 'not working' 110/mo SD 24; blinking white re-checked 2026-12-21: stable, 320-390/mo; must not repeat xfinity-pro-wifi-extender-lights, go deeper than xfinity-wifi-extender)
+- [ ] AT&T Fiber IP Passthrough keyword: 'att ip passthrough' 170/mo SD 33 stable (checked 2026-12-28); fold into the IP Passthrough row above
+- [ ] Xfinity 1st generation pods on XB8/XB10 gateways: still supported? (informational; only one employee forum reply 2026-12-28; needs an xfinity.com page before drafting)
+- [ ] AT&T Smart Wi-Fi Extender lights / not working ['att smart wifi extender lights' 0/mo on 2026-12-28: drop unless another phrasing shows demand] (troubleshooting; AT&T 4971 lights PDF returned 2026-12-25; keyword unchecked; must go deeper than att-wifi-extender's light table)
+- [x] guides/xfinity-wifi-extender-blinking-white (troubleshooting, 2026-12-28; 'xfinity wifi extender blinking white' 320/mo SD 23 rising)
 - [ ] Mesh Wi-Fi with an ISP gateway: bridge mode vs. access point mode by brand (how-to; Xfinity done 2026-12-21 as guides/xfinity-bridge-mode; next AT&T/Verizon/Cox only if keyword data supports it; must not repeat bridge-mode-double-nat-own-router, go brand-specific)
 - [ ] Is mesh Wi-Fi worth it? Pros and cons (DROP unless SERP shifts: covered by the pillar's myths/costs sections + wifi-router-vs-mesh)
 
