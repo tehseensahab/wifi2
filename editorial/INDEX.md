@@ -144,3 +144,4 @@ One row per post. Update with every daily run.
 | guides/replace-xfinity-modem | Replace Your Xfinity Modem With Your Own: Steps and Catches | 2026-12-20 | internet-plans-isps, routers, how-to-fixes | replace xfinity modem |
 | guides/xfinity-bridge-mode | Xfinity Bridge Mode: Turn It On or Fix a Missing Toggle | 2026-12-21 | mesh-wifi, internet-plans-isps, how-to-fixes | xfinity bridge mode |
 | guides/att-wifi-extender | AT&T WiFi Extender: $12 a Month, Free, or Your Own Mesh? | 2026-12-25 | mesh-wifi, internet-plans-isps | at&t wifi extender |
+| guides/xfinity-wifi-extender-blinking-white | Xfinity WiFi Extender Blinking White: Causes and Fixes | 2026-12-28 | how-to-fixes, mesh-wifi | xfinity wifi extender blinking white |
