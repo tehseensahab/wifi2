@@ -1,16 +1,17 @@
 ---
 title: "5G Home Internet vs. Cable: Which Is Better?"
 date: 2026-11-18T04:30:00Z
+lastmod: 2026-12-31T19:55:00Z
 description: "5G home internet vs. cable: cable is better for fast uploads and steady evening speeds; 5G suits lighter use, and T-Mobile offers a 15-day trial."
 authors: ["Tehseen Arbab"]
 topics: ["internet-plans-isps"]
 tags: ["5g-home-internet", "cable-internet", "t-mobile-home-internet", "verizon-5g-home", "xfinity", "upload-speed", "latency"]
-summary: "Cable is the better choice if you upload a lot, need steady speeds at busy times or host games and cameras that need port forwarding (confirm with any provider first). 5G home internet is a good fit for streaming and browsing households, and T-Mobile lets you try it with a 15-day Test Drive. The carriers' own figures show the gap is biggest on upload: T-Mobile's typical 5G upload range tops out at 56 Mbps, while Xfinity's upgraded cable tiers measured around 114 to 209 Mbps up."
+summary: "Cable is the better choice if you upload a lot, need steady speeds at busy times or host games and cameras that need port forwarding (confirm with any provider first). 5G home internet is a good fit for streaming and browsing households, and T-Mobile lets you try it with a 15-day Test Drive. The carriers' own figures show the gap is biggest on upload: T-Mobile's typical 5G upload range tops out at 55 Mbps, while Xfinity's upgraded cable tiers measured around 114 to 209 Mbps up."
 imageAlt: "Top of a red and white cellular tower with white panel antennas and cabling against a deep blue sky"
 imageCredit: "Photo: Dena Skulskaya / [Unsplash](https://unsplash.com/photos/a-cell-phone-tower-with-a-blue-sky-in-the-background-_-PY-2WQl10)"
 takeaways:
   - "Pick cable if upload speed or peak-hour consistency matters to you (and confirm port forwarding with any provider); pick 5G home internet if your household mostly streams and browses and the signal at your address is strong."
-  - "T-Mobile says its main 5G Home Internet plans typically deliver 133 to 415 Mbps down and 12 to 55 Mbps up, with 16 to 28 ms latency (roughly the 25th to 75th percentile of tests)."
+  - "T-Mobile says its 5G Home Internet typically delivers 170 to 498 Mbps down on Amplified and All-In, 133 to 415 Mbps on Rely, and 12 to 55 Mbps up on all three, with 16 to 28 ms latency (roughly the 25th to 75th percentile of tests)."
   - "Verizon's 5G Home Plus (up to 500 Mbps) lists 200 to 500 Mbps down, 20 to 35 Mbps up and 35 to 55 ms latency; its 5G Home Ultimate (up to 1 Gig) lists 300 to 1,000 Mbps down and 25 to 75 Mbps up."
   - "Comcast's own published medians for upgraded (mid-split) Xfinity cable tiers show about 114 to 209 Mbps up, depending on the tier."
   - "T-Mobile gives Home Internet the same network priority as its mobile heavy data users, and Verizon says it may prioritize data behind other traffic on certain plans; Comcast says it currently has no separate congestion-management system."
@@ -29,7 +30,7 @@ faq:
 sources:
   - title: "What speeds and performance can T-Mobile-branded Broadband Internet Access Services customers expect?"
     publisher: "T-Mobile"
-    url: "https://www.t-mobile.com/home-internet/policies/internet-service/network-speed-performance-metrics.html"
+    url: "https://www.t-mobile.com/home-internet/policies/internet-service/network-speed-performance-metrics"
   - title: "Network management practices"
     publisher: "T-Mobile"
     url: "https://www.t-mobile.com/home-internet/policies/internet-service/network-management-practices.html"
@@ -49,7 +50,7 @@ sources:
     date: 2024-12-18
 ---
 
-Cable is the better choice if you upload a lot, or need steady speeds in the evening; if you host games or cameras that need port forwarding, confirm what any provider gives you first. 5G home internet is the better fit if your household mostly streams and browses and the signal at your address is strong, and T-Mobile lets you try it with a 15-day Test Drive. The biggest gap in the providers' own figures is upload: T-Mobile's typical 5G upload range tops out at 56 Mbps, while Comcast's published medians for its upgraded Xfinity cable tiers are about 114 to 209 Mbps up.
+Cable is the better choice if you upload a lot, or need steady speeds in the evening; if you host games or cameras that need port forwarding, confirm what any provider gives you first. 5G home internet is the better fit if your household mostly streams and browses and the signal at your address is strong, and T-Mobile lets you try it with a 15-day Test Drive. The biggest gap in the providers' own figures is upload: T-Mobile's typical 5G upload range tops out at 55 Mbps, while Comcast's published medians for its upgraded Xfinity cable tiers are about 114 to 209 Mbps up.
 
 This guide compares the two using the speed, latency and network-management disclosures that T-Mobile, Verizon and Comcast (Xfinity) publish. It is research-based: we have not measured these services ourselves. If fiber is also offered at your address, start with our [fiber vs. cable vs. 5G home internet guide](/guides/fiber-vs-cable-vs-5g-home-internet/) instead.
 
@@ -57,7 +58,7 @@ This guide compares the two using the speed, latency and network-management disc
 
 | Your situation | Better fit | Why |
 |---|---|---|
-| You upload big files, back up to the cloud or live stream | Cable | Typical 5G upload ranges run about 10 to 56 Mbps on most plans (up to 75 Mbps on Verizon's top plan); upgraded cable tiers measure over 100 Mbps up |
+| You upload big files, back up to the cloud or live stream | Cable | Typical 5G upload ranges run about 10 to 55 Mbps on most plans (up to 75 Mbps on Verizon's top plan); upgraded cable tiers measure over 100 Mbps up |
 | You need steady speed at 8 p.m. | Cable | T-Mobile gives Home Internet heavy-data-user priority; Verizon may prioritize data behind other traffic on certain plans |
 | You host game servers, run a camera system or need port forwarding | Cable (check first) | Neither 5G carrier's disclosure says whether you get a public IP address |
 | You mostly stream, browse and make video calls | Either; 5G is worth a trial | Typical 5G download ranges on most plans run into the hundreds of Mbps |
@@ -70,8 +71,8 @@ These are the providers' own figures. T-Mobile and Verizon publish typical range
 
 | Plan | Download | Upload | Latency |
 |---|---|---|---|
-| T-Mobile 5G Home Internet, All-In and Amplified plans | 133–415 Mbps | 12–55 Mbps | 16–28 ms |
-| T-Mobile 5G Home Internet, Rely plans | 87–318 Mbps | 14–56 Mbps | 18–36 ms |
+| T-Mobile 5G Home Internet, All-In and Amplified plans | 170–498 Mbps | 12–55 Mbps | 16–28 ms |
+| T-Mobile 5G Home Internet, Rely plans | 133–415 Mbps | 12–55 Mbps | 16–28 ms |
 | T-Mobile 5G Home Internet, Lite plans | 52–241 Mbps | 11–30 Mbps | 18–36 ms |
 | Verizon 5G Home (up to 100 Mbps, mid-band) | 25–85 Mbps | 5–10 Mbps | 50–70 ms |
 | Verizon 5G Home (up to 300 Mbps) | 85–300 Mbps | 10–20 Mbps | 35–55 ms |
@@ -140,7 +141,7 @@ Verizon says it streams video "at 1080p to devices with larger screens and on th
 
 | Important claim | Source | Status |
 |---|---|---|
-| T-Mobile 5G Home Internet typical speeds and latency by plan (All-In/Amplified, Rely, Lite), based on roughly the 25th to 75th percentile of tests | [T-Mobile performance metrics](https://www.t-mobile.com/home-internet/policies/internet-service/network-speed-performance-metrics.html) | Qualified: page undated; carrier projections, not independent tests |
+| T-Mobile 5G Home Internet typical speeds and latency by plan (All-In/Amplified, Rely, Lite), based on roughly the 25th to 75th percentile of tests | [T-Mobile performance metrics](https://www.t-mobile.com/home-internet/policies/internet-service/network-speed-performance-metrics) | Qualified: page undated, re-checked December 31, 2026; carrier projections, not independent tests |
 | T-Mobile Home Internet gets the same prioritization as mobile heavy data users; above 1.2 TB per cycle is prioritized last (as of May 8, 2024) | [T-Mobile network management practices](https://www.t-mobile.com/home-internet/policies/internet-service/network-management-practices.html) | Verified |
 | T-Mobile 15-day Test Drive: bill credit on cancel, return within 45 days, non-return fee up to $370, one per account | [T-Mobile 15-Day Test Drive](https://www.t-mobile.com/support/home-internet/15-day-test-drive) | Verified |
 | Verizon 5G Home, Home Plus and Home Ultimate speed and latency ranges; possible prioritization "on certain plans"; Home Internet Lite slows after 150 GB; 1080p/4K video | [Verizon broadband services](https://www.verizon.com/support/broadband-services/) | Qualified: page last updated October 29, 2025 |
