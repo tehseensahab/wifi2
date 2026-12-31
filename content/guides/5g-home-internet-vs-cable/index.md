@@ -61,7 +61,7 @@ This guide compares the two using the speed, latency and network-management disc
 | You need steady speed at 8 p.m. | Cable | T-Mobile gives Home Internet heavy-data-user priority; Verizon may prioritize data behind other traffic on certain plans |
 | You host game servers, run a camera system or need port forwarding | Cable (check first) | Neither 5G carrier's disclosure says whether you get a public IP address |
 | You mostly stream, browse and make video calls | Either; 5G is worth a trial | Typical 5G download ranges on most plans run into the hundreds of Mbps |
-| You want to test before committing | 5G | T-Mobile's 15-day Test Drive refunds service charges if you cancel |
+| You want to test before committing | 5G | T-Mobile's 15-day Test Drive refunds service charges if you cancel. See [which T-Mobile plan to pick](/guides/t-mobile-home-internet-plans/) |
 | The 5G signal at your address is weak | Cable | 5G speed depends on your address and the cell site you connect to |
 
 ## How do 5G home internet and cable speeds compare?

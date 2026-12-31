@@ -1,7 +1,9 @@
 ---
 title: "T-Mobile Home Internet Plans: Rely vs. Amplified vs. All-In"
 date: 2026-11-19T05:00:00Z
-description: "T-Mobile Home Internet plans: Rely suits light users, Amplified adds faster typical speeds for $10 more, All-In adds mesh, support and a 10-year guarantee."
+lastmod: 2026-12-31T15:00:00Z
+seoTitle: "T-Mobile Home Internet Plans: $50, $60 or $70 a Month?"
+description: "T-Mobile Home Internet plans cost $50 (Rely), $60 (Amplified) or $70 (All-In) a month with AutoPay. Compare speeds, extras and which one you need."
 authors: ["Tehseen Arbab"]
 topics: ["internet-plans-isps"]
 tags: ["t-mobile-home-internet", "5g-home-internet", "fixed-wireless", "internet-plans"]
@@ -44,9 +46,9 @@ sources:
     url: "https://www.t-mobile.com/support/home-internet/15-day-test-drive"
 ---
 
-Start with Rely if your household mostly streams, browses and makes video calls: it is the cheapest of T-Mobile's three main unlimited 5G plans and has the same listed upload speed and latency as the pricier plans. Pick Amplified, $10 a month more, if you regularly need more download speed; T-Mobile lists its typical download range at 170 to 498 Mbps against Rely's 133 to 415 Mbps. Pick All-In, another $10, only if you want the extras: a mesh extender when the gateway alone won't cover your home, live tech support, security software and a 10-year price guarantee.
+T-Mobile Home Internet plans cost $50 a month for Rely, $60 for Amplified and $70 for All-In with AutoPay, plus taxes and fees, or $10 more each without it. Start with Rely if your household mostly streams, browses and makes video calls: it is the cheapest of T-Mobile's three main unlimited 5G plans and has the same listed upload speed and latency as the pricier plans. Pick Amplified, $10 a month more, if you regularly need more download speed; T-Mobile lists its typical download range at 170 to 498 Mbps against Rely's 133 to 415 Mbps. Pick All-In, another $10, only if you want the extras: a mesh extender when the gateway alone won't cover your home, live tech support, security software and a 10-year price guarantee.
 
-This comparison uses T-Mobile's own plan pages, Broadband Facts labels and speed disclosures, checked on November 19, 2026. It is research-based: we have not measured these plans ourselves, and the speeds are T-Mobile's projections, not our tests. Prices change often, so confirm them at checkout. T-Mobile also sells other plans (such as Lite and Backup) that are outside this comparison. If you are still deciding between 5G and a wired connection, read our [5G home internet vs. cable guide](/guides/5g-home-internet-vs-cable/) first.
+This comparison uses T-Mobile's own plan pages, Broadband Facts labels and speed disclosures, checked on November 19, 2026, with the AutoPay prices re-checked on December 30, 2026 (no change). It is research-based: we have not measured these plans ourselves, and the speeds are T-Mobile's projections, not our tests. Prices change often, so confirm them at checkout. T-Mobile also sells other plans (such as Lite and Backup) that are outside this comparison. If you are still deciding between 5G and a wired connection, read our [5G home internet vs. cable guide](/guides/5g-home-internet-vs-cable/) first.
 
 ## T-Mobile Home Internet plans compared
 
@@ -71,7 +73,7 @@ This comparison uses T-Mobile's own plan pages, Broadband Facts labels and speed
 
 On November 19, 2026, T-Mobile's Broadband Facts labels listed single-line monthly prices of $60 for Rely, $70 for Amplified and $80 for All-In. Those labels say the price "does not include AutoPay or other discounts." With AutoPay the plans page showed $50, $60 and $70. The AutoPay discount requires a bank account or debit card; "otherwise $10 more/line/mo."
 
-Adding a T-Mobile phone line lowers the price further, but the bundle offers on T-Mobile's pages were not consistent with one another when we checked. The All-In plan page, for example, said "Get All-In for just $55/month with AutoPay & any T-Mobile phone plan," calling it "a $15/month savings when you bundle." Check the price for your own account at checkout.
+Adding a T-Mobile phone line lowers the price further, but the bundle offers on T-Mobile's pages were not consistent with one another when we checked. The All-In plan page, for example, said "Get All-In for just $55/month with AutoPay & any T-Mobile phone plan," calling it "a $15/month savings when you bundle." On December 30, the plans page still showed two sets of voice-line prices: $35, $45 and $55 in one table, and $30, $40 and $50 in another (Rely, Amplified, All-In, with AutoPay). Check the price for your own account at checkout.
 
 Other charges on every plan, per the Broadband Facts labels: a $35 device connection charge, a $0 early termination fee, government taxes that vary by location, and a 0.749% recovery fee in Texas only.
 
