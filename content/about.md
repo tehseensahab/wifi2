@@ -13,7 +13,7 @@ We write reviews, buying guides, how-to fixes, and news in plain English. Every 
 - **Honest labels.** Every product article says whether it was physically tested, built from manufacturer specs and outside test results, or is an explainer. See our [editorial policy]({{< relref "editorial-policy" >}}) and [how we test]({{< relref "how-we-test" >}}).
 - **Dates on everything.** Articles show when they were published and updated. Tested reviews also show the test date.
 - **Sources you can check.** Specs, FCC filings, and outside data are linked at the bottom of each article.
-- **Honest money.** The site is paid for by display ads (Google AdSense) and affiliate links. Neither changes a score or a pick. Read the [affiliate disclosure]({{< relref "affiliate-disclosure" >}}).
+- **Honest money.** The site is paid for by display ads (Google AdSense), affiliate links and labeled paid posts and links. None of them changes a score or a pick. Read the [affiliate disclosure]({{< relref "affiliate-disclosure" >}}).
 
 ## Who writes it
 
