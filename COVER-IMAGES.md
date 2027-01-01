@@ -160,6 +160,7 @@ How covers are used:
 | `content/guides/xfinity-bridge-mode/` | [Bearded man in a gray polo using a silver laptop at a wooden table, gray sofa behind](https://unsplash.com/photos/man-working-on-a-laptop-at-a-desk-E3GshXtONKQ) | Vitaly Gariev |
 | `content/guides/att-wifi-extender/` | [Woman sitting on an orange rug against a cream sofa, typing on a laptop](https://unsplash.com/photos/woman-sitting-on-floor-and-leaning-on-couch-using-laptop-Nv-vx3kUR2A) | Thought Catalog |
 | `content/guides/xfinity-wifi-extender-blinking-white/` | [Man on a gray sofa looking at a smartphone in a brick-walled living room](https://unsplash.com/photos/man-sitting-on-couch-using-a-smartphone-h2FIDYqL_SA) | Vitaly Gariev |
+| `content/guides/verizon-wifi-extender/` | [Two women on a beige sofa in front of a white brick wall, one holding a remote, one a jar of popcorn](https://unsplash.com/photos/two-women-watching-television-on-a-couch-E6cs7zEBZWc) | Vitaly Gariev |
 
 ## Adding a cover for a new post
 

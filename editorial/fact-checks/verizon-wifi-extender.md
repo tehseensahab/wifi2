@@ -1,0 +1,45 @@
+# Fact-check record: guides/verizon-wifi-extender
+
+Run: 2027-01-01 (Friday). Internal; not published.
+
+## Keyword data (Ubersuggest, US, en)
+- Primary: verizon wifi extender | 9,900/mo | SD 37 | stable (Oct-Dec 2026 avg 10,633 vs Dec 2025 12,100; 12-mo avg ~10,700) | transactional
+- verizon fios extender | 3,600 | SD 28 | stable/slightly down YoY (Oct 2025 5,400 vs Oct 2026 3,600) | transactional
+- Secondary used: verizon wifi extender free (210, SD 28), verizon fios extender e3200 (480, SD 28), verizon wifi extender ce1000a (480, SD 24), verizon wifi extender blinking yellow (390, SD 24), how to set up verizon wifi extender (590, SD 30), verizon wifi extender mini (880, SD 29)
+- Rejected: eero pro 7 vs max 7 (320, SD 30; cannibalizes guides/eero-7-vs-eero-pro-7-vs-eero-max-7); verizon router bridge mode (90, SD 29); spectrum router bridge mode (90); cox panoramic bridge mode (50); AT&T IP passthrough (no att.com source, third time)
+
+## SERP gap (2026-01-01)
+Top results are Verizon's own product/support pages split across three similarly named products; third-party pages (pcguide, Verizon community threads, now sunset) don't map extender model to router model. Gaps filled: router-to-extender compatibility table incl. 5G Home gateways; the two-E3200 naming trap; cost table by plan with break-even worked examples; wired-only features (guest Wi-Fi, TV One Mini); own-mesh path with Fios TV vs internet-only.
+
+## Research log (claim | verbatim quote | source | date)
+1. Whole-Home Wi-Fi contents | "it includes the applicable Fios router and up to one (1) Fios extender." | verizon.com/support/residential/internet/connectivity/whole-home-wifi-plus-legal/ | "Updated October 2026"
+2. Plus contents | "Verizon Whole-Home Wi-Fi Plus includes the applicable Fios router and up to three (3) Fios extenders." | same
+3. 1 Gig+ included | "Customers who subscribe to our 1 Gig or higher Fios Home Internet plan will receive Verizon Whole-Home Wi-Fi" (continues "at no additional cost" per fetch summary) | same
+4. 2 Gig / 5 Gig Plus | "Customers who subscribed to a Verizon 2 Gig Fios Home Internet plan prior to June 26, 2024, received" ; "Customers who subscribed to a Verizon 5 Gig Fios Home Internet plan on or after September 3, 2026," | same (sentence ends cut by 125-char limit; summary: Plus at no additional cost)
+5. $10 add-on | "Customers on other eligible Fios Home Internet plans can purchase Verizon Whole-Home Wi-Fi for a cost of $10/month" | same
+6. Plus $5 | "Customers on a Fios 1 Gig or Fios 2 Gig plan can purchase Whole-Home Wi-Fi Plus for $5/month." | same
+7. Plus $15 | "Customers on any other eligible Fios Home Internet Plan can purchase Whole-Home Wi-Fi Plus or for $15/month." | same
+8. Return | "you will be required to return all Verizon router(s) and Fios extender units within 30 days" | same
+9. Frontier | "Whole Home Wi-Fi includes one and up to two Wi-Fi devices in addition to the router provided with the service." ; "not available in former Frontier areas" | same
+10. CE1000A price/spec | "Model: CE1000A" ; "$249.99/each" ; "Note: This product is only compatible with the Verizon Router (Model#CR1000A/CR1000B) and Fios Router (Model#G3100)," ; "and many features, including SON feature will not work as designed when paired with a different router." ; "One 2.5 Gigabit LAN port" ; "One 1.0 Gigabit LAN port" ; "Coax port supporting MoCA 2.5 LAN" ; "2.4 GHz 11ax 4x4," "5 GHz 11ax 4x4," "6 GHz 11ax 4x4" | verizon.com/home/accessories/verizon-wi-fi-extender/ | 2027-01-01
+11. E3200 Fios price/spec | "Model: E3200" ; "$199.99/each" ; "Fios Extender is ONLY compatible with" "Verizon Router (CR1000A/B) or Fios Router (G3100)*" ; "Wi-Fi 6 (802.11 ax)" ; "Two 1 Gigabit LAN ports" ; "Coax port supporting MoCA 2.5 LAN" | verizon.com/home/accessories/fios-extender/ | 2027-01-01
+12. E3200 FAQ | "Fios Extender will exclusively work with the latest Fios Router." ; "Fios Extender supports a direct connection from the router to the extender via Ethernet or Coax." ; "Data from the Fios Extender is passed to the router over a dedicated 5GHz Wi-Fi connection." ; "You need to reboot the device by removing and reinserting the power cable of your Fios Extender." ; "Manual pairing requires the Unified Button to be depressed on both devices." ; light turns solid white "within a few minutes" ; BHR2/3/4 "compatible with the existing Fios Network Extender" | verizon.com/support/residential/internet/equipment/fios-extender-faqs | stored copy 2027-01-01
+13. CE1000A FAQ PDF | "802.11 ax Wireless Tri Band Extender"; pairing 3 s / 2 min / blue (PARAPHRASED by fetch: re-check); backhaul 6 GHz to Verizon Router, 5 GHz to Fios Router (paraphrased); lights (paraphrased); placement 10 ft (paraphrased) | verizon.com/content/dam/.../verizon-wi-fi-extender-faqs.pdf | undated
+14. Wi-Fi extender support page: guest Wi-Fi fully supported only when wired; TV One Minis wireless only when extender wired (PARAPHRASED) | verizon.com/support/residential/internet/equipment/wi-fi-extender
+15. 5G Home E3200 FAQ | gateways ARC-XCI55AX, ASK-NCQ1338, ASK-NCQ1338FA; "doesn't work with Verizon Internet Gateway WNC-CR200A." ; guests only via wired extender (paraphrased) | verizon.com/support/e3200-wifi-extender-faqs/ | stored 2026-12-26
+16. 5G Home E3200 product | "Verizon E3200 Wi-Fi Extender for 5G Home" ; "$199.99" ; "Wi-Fi 6 extender for the Verizon Internet Gateway." ; "Dual Gigabit LAN connections." | verizon.com/products/verizon-e3200-wi-fi-extender-for-5g-home | 2027-01-01
+17. Mini | "Verizon 5G Home Internet Wi-Fi Extender Mini" ; "This product is no longer available." | verizon.com/products/verizon-wi-fi-extender-mini | stored 2026-12-31 ; FAQ PDF: "only supports a Wi-Fi connection (backhaul) to the Verizon Router" ; "dedicated Wi-Fi 6E backhaul"
+18. 5G/LTE Whole-Home | "or rent additional Wi-Fi extenders for just $7 per month." ; "Whole-Home Wi-Fi on select 5G, LTE, Verizon Home Internet Lite Extra, and Fios home internet plans" ; "Verizon Whole-Home Wi-Fi includes one Wi-Fi extender." ; "Last Reviewed: 10.30.2025" | verizon.com/home/internet/guides/what-is-whole-home-wi-fi/
+19. Verizon Router | "Verizon Router (CR1000A and CR1000B models)" ; "This router broadcasts on the 2.4, 5 and 6 GHz bands." ; SON "Yes, it is supported by default and can be managed within the My Verizon app." | verizon.com/support/residential/internet/equipment/routers/verizon-router | stored 2026-12-31
+20. G3100 | "Model G3100" ; "Wi-Fi 6 Certified (802.11 ax)" ; "One 2.4 GHz 11ax with 4x4 spatial stream" ; "Two 5 GHz 11ax with 4x4 spatial stream" ; "MoCA 2.5 LAN" | espanol.verizon.com .../fios-router-datasheet.pdf | undated
+21. eero | "you will need to set up your eeros behind your existing router (connected to the Fios router rather than the modem)." ; "Once your eero network is fully online, put your eeros in bridge mode." ; "The ONT converts optical signals to electrical signals for your router. It doesn't function as a modem or network bridge." ; "We recommend calling the Verizon Fiber Solutions Center to have them switch the ONT to Ethernet." ; power off two hours or call "1-800-VERIZON to break the lease." | eero.com/support/articles/how-do-i-set-up-eero-with-verizon-fios | release tag 2026-12-22
+
+## Calculations
+- 199.99/10 = 20.0 months; 249.99/10 = 25.0; 199.99/5 = 40.0; 300/10 = 30; $10 x 12 = $120.
+
+## Independent fact-check (fresh subagent, 2027-01-01)
+- 60 claims: 38 VERIFIED, 19 QUALIFIED, 3 NOT VERIFIED (+1 unsourced general statement). All applied before publish.
+- Re-fetches (4): CE1000A FAQ PDF (pairing "Press and hold the pair button on the Verizon Wi-Fi Extender for 3 seconds", "Then within 2 minutes", "The lights on both devices will blink blue while pairing", up to 8 minutes; "a dedicated Wi-Fi 6E backhaul to the Verizon Router or 5GHz to the Fios Router"; "At least 10 feet from cordless phones or microwaves"); wi-fi-extender support page ("Guest Wi-Fi is supported on the Fios Extender when the extender has a wired connection to the router." / "Fios TV One Minis can only connect wirelessly to a Fios Extender that has a wired connection to the router."; its light table has move advice reversed, not cited for actions); Whole-Home terms ("included at no additional cost" for 1 Gig+, Plus for 2 Gig pre-2024-06-26 and 5 Gig from 2026-09-03); 5G Home E3200 FAQ ("Guests can only connect through Wi-Fi if the extender is wired to the router.").
+- Removed: E3200 "up to 5 minutes" wait; E3200 "tri-band" band cell; Mini "still appears in router support pages"; "Xfinity and AT&T rent rather than sell".
+- Rewritten as qualified/attributed: SON warning (CE1000A page only), SON = mesh wording, guest Wi-Fi/TV One Mini scoped to Fios Extender, 2.5 GbE port, $50 difference, absence claims ("store pages we checked"), return rule for bought units, own-Wi-Fi advice marked as ours, break-even horizon "within 20 months".
+- Fast-changing facts: prices are from Verizon store pages fetched 2027-01-01 (router price not used).
