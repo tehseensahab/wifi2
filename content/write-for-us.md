@@ -1,11 +1,27 @@
 ---
 title: "Write for us"
 seoTitle: "Write for Us: Home Networking Guest Posts"
-description: "Pitch a guest post or sponsored post to WiFi Weekly. What networking topics we accept, our standards, how sponsored posts are labeled and how to pitch."
+description: "Publish a paid guest post on WiFi Weekly: prices, turnaround, the networking topics we accept, our standards, how paid posts are labeled and how to pitch."
 layout: static
-updated: 2026-10-15
+updated: 2027-01-01
 ---
-WiFi Weekly publishes practical, accurate coverage of home networking for readers in the US and other English-speaking countries. We accept guest posts and sponsored posts that help those readers.
+WiFi Weekly publishes practical, accurate coverage of home networking for readers in the US and other English-speaking countries. We accept paid guest posts that help those readers.
+
+## Prices and turnaround
+
+We only publish paid guest posts. We don't accept free guest posts, link exchanges or commission deals.
+
+| Option | Price | Turnaround |
+|---|---|---|
+| Standard guest post | $35 | 48 to 72 hours |
+| Express guest post | $70 | 12 hours |
+| Link insertion in an existing article | $10 per link | Agreed by email |
+
+Turnaround starts when we have both your payment and a final draft that meets our standards. Payment is by Wise or ACH, after we approve your topic and before publication. Paying doesn't guarantee approval: we review and edit every article.
+
+Every paid article is labeled "Sponsored" at the top, and its links are marked `rel="sponsored"`.
+
+**Link insertions** must be relevant to the article and useful to readers. They are marked `rel="sponsored"` and labeled as paid links. We don't add paid links to reviews, rankings or recommendations, and we don't change an article's facts or conclusions for a sponsor.
 
 ## What we publish
 
@@ -22,7 +38,7 @@ We're most interested in original experience and expertise: things you have set 
 
 ## Our standards
 
-Guest and sponsored posts meet the same [editorial policy]({{< relref "editorial-policy" >}}) as our own articles.
+Paid guest posts meet the same [editorial policy]({{< relref "editorial-policy" >}}) as our own articles.
 
 - **Original and unpublished.** No content published elsewhere, spun, or generated without human expertise and checking.
 - **Accurate and sourced.** Link to primary sources for specifications and technical claims, such as manufacturer pages, standards bodies or FCC documents.
@@ -34,7 +50,7 @@ We edit every submission for accuracy, clarity and style, and we may add sources
 
 ## Sponsored posts
 
-We accept sponsored posts. Every sponsored post:
+All guest posts on WiFi Weekly are paid, so we treat every one as a sponsored post. Each one:
 
 - is labeled "Sponsored" at the top of the article and names the sponsor;
 - is reviewed by our editors and must meet our accuracy standards;
@@ -59,6 +75,7 @@ Email [editorial@wifiweekly.com](mailto:editorial@wifiweekly.com) with:
 1. Your name and a one-line bio, including any networking or industry experience
 2. Two or three headline ideas, each with a sentence on who it helps and why
 3. Links to two published samples
-4. Whether the pitch is a **guest post** or a **sponsored post**; for sponsored posts, include the brand or company involved
+4. The brand or company involved, if any
+5. Your choice of standard ($35) or express ($70), and confirmation that you accept the fee. We don't reply to requests for free posts.
 
 Please don't send a finished article before we've agreed on the topic. We reply to pitches that fit, usually within a week.

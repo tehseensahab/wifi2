@@ -38,11 +38,12 @@ WiFi Weekly is paid for by display advertising, affiliate links and clearly labe
 
 - **Affiliate links.** If you buy through some links, we may earn a commission at no extra cost to you. Commissions never decide what we recommend. See our [affiliate disclosure]({{< relref "affiliate-disclosure" >}}).
 - **Advertising.** Ads are separate from editorial content, and advertisers have no say in our coverage.
-- **Sponsored posts.** We accept sponsored posts. Every one is labeled "Sponsored" at the top of the article and names the sponsor. Sponsored posts must still be accurate and useful to readers, and we don't sell editorial reviews, rankings or recommendations.
+- **Sponsored posts.** We accept sponsored posts, including all guest posts, which are paid. Every one is labeled "Sponsored" at the top of the article and names the sponsor. Sponsored posts must still be accurate and useful to readers, and we don't sell editorial reviews, rankings or recommendations.
+- **Paid links.** A company may pay to add a relevant link to an existing article. These links are labeled as paid and marked as sponsored for search engines. We don't add them to reviews, rankings or recommendations.
 
 ## Contributors and guest posts
 
-We publish articles from outside writers when they meet the same standards as our own work. See [write for us]({{< relref "write-for-us" >}}). Every article names its writer, and we don't use invented names or credentials.
+We publish paid articles from outside writers when they meet the same standards as our own work. See [write for us]({{< relref "write-for-us" >}}). Every article names its writer, and we don't use invented names or credentials.
 
 ## Corrections
 
