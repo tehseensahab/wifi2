@@ -194,7 +194,7 @@ The fast pulsing red/green state is the useful one: it's the extender telling yo
 - **How many extenders you need.** AT&T decides and gives no rule. Its 2025 All-Fi Pro announcement says the extenders can boost coverage by up to 1,000 square feet each, and the old 4921's store page made the same claim. That's a maximum, not a measurement.
 - **An official IP Passthrough guide we could check.** eero links to AT&T instructions, but we couldn't retrieve them; the steps above rely on Sonic's BGW320 page.
 
-Mesh prices change often, so we haven't quoted prices for third-party systems. The comparison guides linked from our [mesh Wi-Fi hub](/guides/what-is-mesh-wifi/), and our pages on the [Xfinity extender](/guides/xfinity-wifi-extender/) and [Spectrum extender](/guides/spectrum-wifi-extender/), cover how the other big providers handle the same choice.
+Mesh prices change often, so we haven't quoted prices for third-party systems. The comparison guides linked from our [mesh Wi-Fi hub](/guides/what-is-mesh-wifi/), and our pages on the [Xfinity extender](/guides/xfinity-wifi-extender/), [Spectrum extender](/guides/spectrum-wifi-extender/) and [Verizon WiFi extender](/guides/verizon-wifi-extender/), cover how the other big providers handle the same choice.
 
 ## Sources and verification
 
