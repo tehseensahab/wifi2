@@ -135,7 +135,9 @@ Companies can request Conditional Approvals. Netgear and eero were approved in A
 
 ## When is mesh the wrong answer?
 
-If your home is under about 2,500 square feet, one story and open, one good router placed near the center often does the job. If Wi-Fi is slow everywhere, including right next to the router, the problem may be your internet plan, modem or ISP, and mesh won't fix it. Test with a wired connection before spending anything.
+If your home is under about 2,500 square feet, one story and open, one good router placed near the center often does the job. If Wi-Fi is slow everywhere, including right next to the router, the problem may be your internet plan, modem or ISP, and mesh won't fix it. Test with a wired connection before spending anything. If the plan turns out to be the weak point, compare [5G home internet and cable](/guides/5g-home-internet-vs-cable/) before you buy hardware.
+
+If your mesh will replace the Wi-Fi in a rented Xfinity gateway, plan to put the gateway in [bridge mode](/guides/xfinity-bridge-mode/) so you don't end up running two routers.
 
 ## Bottom line
 

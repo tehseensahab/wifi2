@@ -113,7 +113,7 @@ It can, with limits. Some mesh systems use MLO on the link between units, not ju
 
 ## What MLO won't do
 
-MLO works between your router and your devices. It can't make your internet plan faster: eero says it won't increase your ISP speed and can only help the network use the throughput your provider delivers. Independent testing has also tempered expectations. RTINGS.com summarizes its own MLO testing, in a research article last updated February 18, 2026, as revealing "shallow implementations and marketing that oversells the hardware."
+MLO works between your router and your devices. It can't make your internet plan faster: eero says it won't increase your ISP speed and can only help the network use the throughput your provider delivers. If the plan itself is too slow, that's a provider question; our [5G home internet vs. cable comparison](/guides/5g-home-internet-vs-cable/) is a better place to start. Independent testing has also tempered expectations. RTINGS.com summarizes its own MLO testing, in a research article last updated February 18, 2026, as revealing "shallow implementations and marketing that oversells the hardware."
 
 ## Should I turn MLO on or off?
 
