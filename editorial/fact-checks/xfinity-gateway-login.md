@@ -16,3 +16,8 @@ Written for growth log action A2 (Xfinity cluster), owner pick 2026-12-20. Check
 - A1 and A2 differ on XB2/XB3 (A2: only XB2/XB3 can use the Admin Tool for Wi-Fi name; A1: XB3 doesn't support the app toggle). Article presents both as Xfinity says; no claim beyond them.
 - Troubleshooting items 2 and 4 are labeled as our checklist.
 - Cover added 2026-12-20 (Unsplash, fetched by a one-off branch workflow because this session could not reach images.unsplash.com; workflow not merged).
+
+## Recheck, January 3, 2027
+
+- Login details rechecked on Xfinity's Admin Tool access page (last modified August 31, 2026): address http://10.0.0.1, username admin, password created in the app, sticker password possible if access was allowed before February 2026, switch on XB6/XB7/XB8/XB10, home network only. No change.
+- Retitled and reopened for "10.0.0.1 admin login", with a login table at the top. Evidence: Bing Dec 26-31, 153 impressions, 0 clicks, position 8.1. Do not retitle again before mid-February 2027.

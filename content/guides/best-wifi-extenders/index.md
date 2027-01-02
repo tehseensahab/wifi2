@@ -125,7 +125,7 @@ On March 23, 2026, the FCC added "routers produced in a foreign country" to its 
 3. **Check the Ethernet port speed** against your internet plan if you'll ever wire it.
 4. **Plan to wire it if you can.** Access point mode over Ethernet is the biggest speed upgrade any of these offer.
 
-If you rent Spectrum's router, compare these with the [Spectrum WiFi extender](/guides/spectrum-wifi-extender/), which costs a monthly fee instead of a one-time price. If you rent Xfinity's gateway, see whether the [Xfinity WiFi Extender](/guides/xfinity-wifi-extender/) is worth it.
+If you rent Spectrum's router, compare these with the [Spectrum WiFi extender](/guides/spectrum-wifi-extender/), which costs a monthly fee instead of a one-time price. If you rent Xfinity's gateway, see whether the [Xfinity WiFi Extender](/guides/xfinity-wifi-extender/) is worth it; if you already have one that won't finish setup, our [blinking white light guide](/guides/xfinity-wifi-extender-blinking-white/) covers the fixes. AT&T and Verizon customers should check first too: the [AT&T WiFi extender](/guides/att-wifi-extender/) and the [Verizon WiFi extender](/guides/verizon-wifi-extender/) can be free or billed monthly, depending on your plan.
 
 ## Sources and verification
 

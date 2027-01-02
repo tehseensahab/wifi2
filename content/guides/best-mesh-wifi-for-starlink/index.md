@@ -111,7 +111,7 @@ There are two current mesh options, according to DishyTech's May 2025 report on 
 - **Gen 3 router as a mesh node:** tri-band Wi-Fi 6, covering about 3,200 square feet by DishyTech's figures. The extra band helps the link between mesh routers.
 - **Router Mini:** dual-band Wi-Fi 6, about 1,200 square feet, with one WAN and one LAN Ethernet port. It's the cheaper node, but the Gen 3 does better as a mesh point because of that extra band.
 
-Starlink has cut the Gen 3 router's price since launch and prices can change, so check the Starlink app or shop before you buy.
+Starlink has cut the Gen 3 router's price since launch and prices can change, so check the Starlink app or shop before you buy. Our [Starlink cost guide](/guides/starlink-cost/) lists current plan and kit prices.
 
 The limits matter. Starlink says, "We do not recommend using more than three Starlink Mesh routers," and that homes over 6,000 square feet may not get full coverage. Starlink Mesh also "cannot be used to form a mesh network with the Gen 1 or any third-party modems, routers, or mesh nodes," so you can't add one eero or Deco node to fill a gap. If you outgrow three nodes, you move to a third-party system.
 

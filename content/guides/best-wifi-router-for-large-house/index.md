@@ -130,6 +130,7 @@ A few rules of thumb follow from that:
 - Put units in open areas, off the floor, not inside cabinets or behind a TV.
 - Avoid placing a unit right next to a big metal object or a thick masonry wall.
 - If you can run Ethernet between units, do it. A wired link removes the wireless hop and is the most reliable upgrade for big or older houses. If your house has coax outlets, MoCA adapters can carry Ethernet-class links over them, though that is outside what we compared here.
+- Wire gear that never moves, such as a game console, when a cable can reach it. It frees up Wi-Fi for everything else, and an ordinary cable will do; our [PS5 Ethernet cable guide](/guides/ps5-ethernet-cable/) explains which one.
 - Don't buy more units than you need. Extra nodes placed too close together don't help.
 
 ## What this means for you
@@ -137,6 +138,8 @@ A few rules of thumb follow from that:
 If your house is one story and open, try a single router in the center first. If it has two or more floors, thick walls, or an odd shape, start with a two-unit mesh system and add a third only if a dead spot remains.
 
 If you have fast fiber or cable of 2 Gbps or more, or plan to wire your house, prioritize 2.5 Gbps-plus ports and wired backhaul over the Wi-Fi generation. If you have a modest plan, a cheaper system with the units placed well will feel the same.
+
+Check what your internet provider allows before you buy. Our guide to [using your own router with Spectrum](/guides/router-for-spectrum/) covers what Spectrum customers need, and [Xfinity bridge mode](/guides/xfinity-bridge-mode/) is the setting that hands routing over to your own system.
 
 And if you already have a mesh system that reaches everywhere, replacing it for the Wi-Fi 7 label alone is unlikely to change your day-to-day experience.
 

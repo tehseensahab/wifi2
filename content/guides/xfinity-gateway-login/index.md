@@ -1,7 +1,8 @@
 ---
-title: "Xfinity Gateway Login: How to Use 10.0.0.1 (Admin Tool)"
+title: "10.0.0.1 Admin Login: Xfinity Gateway Username and Password"
 date: 2026-12-20T04:00:00Z
-description: "Xfinity gateway login: go to http://10.0.0.1 on your home network and sign in as admin. On XB6 and newer, allow Admin Tool access in the Xfinity app first."
+lastmod: 2027-01-03T05:00:00Z
+description: "10.0.0.1 admin login for Xfinity: the username is admin and the password is the one you set in the Xfinity app. Allow Admin Tool access there first on XB6 or newer."
 authors: ["Tehseen Arbab"]
 topics: ["internet-plans-isps", "how-to-fixes", "routers"]
 tags: ["xfinity", "comcast", "xfinity-gateway", "admin-tool", "10.0.0.1", "xb8", "xb7", "xb10", "bridge-mode", "port-forwarding"]
@@ -56,9 +57,22 @@ sources:
     date: 2026-08-31
 ---
 
-**To log in to your Xfinity gateway, connect to your home network, go to http://10.0.0.1 and sign in with the username admin.** On the XB6, XB7, XB8 and XB10, Xfinity keeps that page, the Admin Tool, switched off until you allow it in the Xfinity app, and the first time you allow it you create the admin password there. Once you're in, the Admin Tool is where you turn on bridge mode or change the firewall level; for your Wi-Fi name and password on those gateways, Xfinity sends you to the app instead.
+**For the 10.0.0.1 admin login on an Xfinity gateway, the username is admin and the password is the one you created in the Xfinity app.** If the page won't open on an XB6, XB7, XB8 or XB10, Admin Tool access is probably still switched off: allow it in the app first, then go to http://10.0.0.1 from a device on your home network.
 
-This is a research-based guide built from Xfinity's support pages, checked on December 20, 2026. We haven't tested the gateways ourselves, and Xfinity can change these menus at any time.
+| | Xfinity 10.0.0.1 login |
+|---|---|
+| Address | http://10.0.0.1, typed in the browser's address bar |
+| Username | admin |
+| Password, access allowed in February 2026 or later | The admin password you created in the Xfinity app |
+| Password, access allowed before February 2026 | May still be the default on the sticker on the bottom of the gateway |
+| Turn access on (XB6, XB7, XB8, XB10) | Xfinity app: WiFi > View WiFi equipment > Advanced settings > Admin Tool online access |
+| Where it works | Only on your home network, not over mobile data |
+
+Source: Xfinity's [Admin Tool access page](https://www.xfinity.com/support/articles/admin-tool-access).
+
+Once you're in, the Admin Tool is where you turn on bridge mode or change the firewall level. For your Wi-Fi name and password on those gateways, Xfinity sends you to the app instead.
+
+This is a research-based guide built from Xfinity's support pages, checked on December 20, 2026; we rechecked the login details in the table above on January 3, 2027. We haven't tested the gateways ourselves, and Xfinity can change these menus at any time.
 
 ## Which tool does which job?
 
@@ -116,7 +130,7 @@ Bridge mode "turns off its routing capabilities while leaving the modem capabili
 - You can't turn on bridge mode if you've already activated WiFi Extenders, and Xfinity CyberSecure isn't available in bridge mode.
 - Only one device can be connected to the gateway while it's in bridge mode, so that should be your router.
 
-To turn it off again, the device you use must be connected to the gateway by Ethernet. Our [double NAT and bridge mode guide](/guides/bridge-mode-double-nat-own-router/) explains when bridge mode is worth it and how to check for double NAT. If you're replacing the gateway's Wi-Fi with your own system, our [router guide for large homes](/guides/best-wifi-router-for-large-house/) covers the options.
+To turn it off again, the device you use must be connected to the gateway by Ethernet. If the Bridge Mode option is missing or you lose internet afterward, see our [Xfinity bridge mode guide](/guides/xfinity-bridge-mode/). Our [double NAT and bridge mode guide](/guides/bridge-mode-double-nat-own-router/) explains when bridge mode is worth it and how to check for double NAT. If you're replacing the gateway's Wi-Fi with your own system, our [router guide for large homes](/guides/best-wifi-router-for-large-house/) covers the options.
 
 ### The firewall level
 

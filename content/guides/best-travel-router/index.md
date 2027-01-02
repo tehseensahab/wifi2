@@ -108,7 +108,7 @@ That solves three common problems:
 - **Devices without a browser.** A streaming stick or game console can't easily get past a portal page. On your own network, it doesn't have to.
 - **One VPN for everything.** Run the VPN on the router, and every device behind it uses it.
 
-What it can't do is make the hotel's internet faster. The Wi-Fi ratings below are maximum link rates between your devices and the router, not internet speed. If the hotel connection is slow, everything behind your router is slow too.
+What it can't do is make the hotel's internet faster. The Wi-Fi ratings below are maximum link rates between your devices and the router, not internet speed. If the hotel connection is slow, everything behind your router is slow too. It also needs a connection to share: for camping or places with no Wi-Fi at all, compare the [Starlink Mini and Standard kits](/guides/starlink-mini-vs-standard/).
 
 ## Do you actually need one?
 
